@@ -1,0 +1,101 @@
+{
+  "selected_reference": "R04 A02 (user blind #3)",
+  "reference_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+  "reference_text": "original synthesis prompt; transcript listening/ASR not yet verified",
+  "model_revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+  "models": {
+    "qwen-talker-1.7b-base-Q8_0.gguf": "4b9a33a236908dd9435a42f7a396e38038329d053b704342a6413c08544c4fda",
+    "qwen-tokenizer-12hz-Q8_0.gguf": "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+  },
+  "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+  "binary_sha256": "71c1234523c5581f9aad03379bf2e2d100690de5a300ada42e6a712c6e970c95",
+  "device": "CPU",
+  "pilot": {
+    "duration_s": 5.76,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak": 0.6390798091888428,
+    "clipping_samples": 0,
+    "sha256": "ffd602ed32f699dd2cae065731a85ec93262ab34f81f638ee658c34f2feda8a2",
+    "name": "PILOT",
+    "text": "봄바람이 지나갑니다. 마음에도 작은 온기가 찾아옵니다.",
+    "temp": 0.9,
+    "sub_temp": 0.9,
+    "seed": 5281,
+    "elapsed_s": 38.43055649600001
+  },
+  "candidates": [
+    {
+      "duration_s": 12.56,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.734703540802002,
+      "clipping_samples": 0,
+      "sha256": "9bb165ed58205377f83db8ba0ced95a0e5d8f1883866f44191d116b7e882195c",
+      "name": "R05_BASELINE",
+      "text": "낯선 길 끝에서 오래된 벚나무를 만났습니다. 봄바람이 스쳐 지나가자 작은 꽃잎이 천천히 떨어졌습니다. 그렇게 평범한 하루가 마음에 오래 남았습니다.",
+      "temp": 0.9,
+      "sub_temp": 0.9,
+      "seed": 5281,
+      "elapsed_s": 67.62364692599988,
+      "compare": {
+        "duration_s": 12.56,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak": 0.5094624757766724,
+        "clipping_samples": 0,
+        "sha256": "7276b258d4144cebd3012efb6fcc3ad1682413aa08beca8b24c8a65091d2f6c2"
+      },
+      "loudness": {
+        "input_i": "-20.01",
+        "input_tp": "-5.84",
+        "input_lra": "2.90",
+        "input_thresh": "-30.50",
+        "output_i": "-20.79",
+        "output_tp": "-7.32",
+        "output_lra": "3.40",
+        "output_thresh": "-31.25",
+        "normalization_type": "dynamic",
+        "target_offset": "0.79"
+      }
+    },
+    {
+      "duration_s": 13.12,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.7335658073425293,
+      "clipping_samples": 0,
+      "sha256": "7401059ab765fd7b1bbbe71f5e6fbb1157e9f705360393651ddde62c2b47083f",
+      "name": "R05_STABILITY",
+      "text": "낯선 길 끝에서 오래된 벚나무를 만났습니다. 봄바람이 스쳐 지나가자 작은 꽃잎이 천천히 떨어졌습니다. 그렇게 평범한 하루가 마음에 오래 남았습니다.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "elapsed_s": 73.75481038200019,
+      "compare": {
+        "duration_s": 13.12,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak": 0.5289797782897949,
+        "clipping_samples": 0,
+        "sha256": "e62bd574f0c807cb8c5ba95e85cd50c4eb73a759c2a5126da7065f7712606e43"
+      },
+      "loudness": {
+        "input_i": "-20.00",
+        "input_tp": "-5.51",
+        "input_lra": "3.80",
+        "input_thresh": "-30.44",
+        "output_i": "-20.52",
+        "output_tp": "-6.55",
+        "output_lra": "3.70",
+        "output_thresh": "-30.94",
+        "normalization_type": "dynamic",
+        "target_offset": "0.52"
+      }
+    }
+  ],
+  "target_lufs": -20,
+  "identity_and_pronunciation": "pending independent listening; no MASTER",
+  "additional_paid_api": false,
+  "commercial_rights": "research only, pending audit"
+}
