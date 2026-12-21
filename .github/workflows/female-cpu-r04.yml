@@ -1,0 +1,49 @@
+name: Female voice CPU R04 research test
+on:
+  push:
+    branches: [female-cpu-r04-test]
+    paths: [RUN_CPU_R04.txt]
+permissions:
+  contents: write
+jobs:
+  female-cpu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify public standard CPU runner and prerequisites
+        run: |
+          set -euo pipefail
+          test "$RUNNER_OS" = Linux
+          python3 run_cpu.py --preflight --work /tmp/qwen_cpu_r04
+          command -v cmake
+          command -v ffmpeg
+          command -v g++
+      - name: Download pinned open weights, build and synthesize
+        run: |
+          set -euo pipefail
+          python3 -u run_cpu.py --work /tmp/qwen_cpu_r04 --setup --run
+      - name: Commit small research results only (no Actions artifact or cache)
+        run: |
+          set -euo pipefail
+          result=$(find /tmp/qwen_cpu_r04 -maxdepth 1 -type d -name 'R03_RESULT_*' | sort | tail -n 1)
+          test -n "$result"
+          test -f "$result/BLIND_COMPARE.mp3"
+          test -f "$result/MANIFEST.json"
+          mkdir -p results
+          cp "$result"/BLIND_COMPARE.mp3 "$result"/BLIND_*.wav "$result"/*_RAW.wav "$result"/MEASURED.json "$result"/PILOT_METRICS.json "$result"/ENGINE_CONFIG.json "$result"/PROJECT_STATE.json "$result"/VOICE_PROFILE.json results/
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,hashlib
+          p=Path('results')
+          (p/'MANIFEST.json').write_text(json.dumps({f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(p.iterdir()) if f.is_file()},indent=2))
+          print((p/'MEASURED.json').read_text())
+          print('Published SHA manifest:',(p/'MANIFEST.json').read_text())
+          PY
+          du -sh results
+          test "$(du -sb results | cut -f1)" -lt 25000000
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add results
+          git commit -m 'Save original synthetic female voice research samples and QC'
+          git push origin HEAD:refs/heads/female-cpu-r04-test

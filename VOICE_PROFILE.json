@@ -1,0 +1,30 @@
+{
+  "candidates": [
+    {
+      "id": "A01",
+      "name": "따뜻함과 포근함",
+      "seed": 4197,
+      "traits": "둥근 공명·온기",
+      "instruct": "Original Korean female narrator, perceived age 35 to 45. Consistently warm natural low-middle register; round oral resonance, modal phonation, comfortable unhurried pace. Standard Korean pronunciation with clear consonants, complete final syllables and natural phrase grouping. Restrained emotion and gentle pitch motion. No impersonation, no whispering, no forced hoarseness. Prioritize a soft enveloping warmth and rounded vowels; comfortable natural vocal density, gentle emotional presence and spontaneous conversational tone."
+    },
+    {
+      "id": "A02",
+      "name": "깊은 울림과 중후함",
+      "seed": 5281,
+      "traits": "깊은 울림·밀도",
+      "instruct": "Original Korean female narrator, perceived age 35 to 45. Consistently warm natural low-middle register; round oral resonance, modal phonation, comfortable unhurried pace. Standard Korean pronunciation with clear consonants, complete final syllables and natural phrase grouping. Restrained emotion and gentle pitch motion. No impersonation, no whispering, no forced hoarseness. Prioritize a grounded resonant lower-middle register and richer vocal density, firm yet gentle phonation, calm dignity, no artificially darkened or breathy tone."
+    },
+    {
+      "id": "A03",
+      "name": "부드러움과 감성적 매력",
+      "seed": 6373,
+      "traits": "부드러운 질감·감성",
+      "instruct": "Original Korean female narrator, perceived age 35 to 45. Consistently warm natural low-middle register; round oral resonance, modal phonation, comfortable unhurried pace. Standard Korean pronunciation with clear consonants, complete final syllables and natural phrase grouping. Restrained emotion and gentle pitch motion. No impersonation, no whispering, no forced hoarseness. Prioritize a smooth velvety texture and delicate expressive phrasing, subtle melodic pitch contour, intimate heartfelt warmth, clear articulation without breathiness."
+    }
+  ],
+  "text": "우리는 살면서 수많은 계절을 지납니다. 어떤 날은 작은 위로가 필요하고, 어떤 날은 다시 시작할 용기가 필요합니다. 오늘 하루도 당신에게 따뜻한 기억으로 남기를 바랍니다.",
+  "model_revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+  "project_id": "FEMALE_CPU_R04_PUBLIC_TEST",
+  "engine": "qwentts.cpp VoiceDesign Q8_0",
+  "status": "RESEARCH_TEST_ONLY"
+}
