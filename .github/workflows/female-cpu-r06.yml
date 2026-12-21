@@ -1,0 +1,70 @@
+name: Female voice CPU R06 pronunciation and repeat test
+on:
+  push:
+    branches: [female-cpu-r06-test]
+    paths: [.github/workflows/female-cpu-r06.yml]
+permissions:
+  contents: write
+jobs:
+  refine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare free CPU prerequisites
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            sudo apt-get -qq update
+            sudo apt-get -qq install -y ffmpeg
+          fi
+          command -v cmake
+          command -v g++
+      - name: Generate continuous and segmented tests with locked voice settings
+        run: python3 -u refine_r06.py
+      - name: Optional CPU ASR diagnostic
+        run: |
+          set +e
+          python3 -m venv /tmp/female_asr
+          /tmp/female_asr/bin/pip -q install faster-whisper==1.1.1
+          timeout 600 /tmp/female_asr/bin/python - <<'PY'
+          from faster_whisper import WhisperModel
+          import json, pathlib, re, hashlib
+          p=pathlib.Path('r06_results')
+          qc=json.loads((p/'QC.json').read_text())
+          model=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=4)
+          def clean(t): return re.sub(r'[^가-힣a-zA-Z0-9]','',t)
+          def edit(a,b):
+           row=list(range(len(b)+1))
+           for i,x in enumerate(a,1):
+            new=[i]
+            for j,y in enumerate(b,1): new.append(min(row[j]+1,new[-1]+1,row[j-1]+(x!=y)))
+            row=new
+           return row[-1]
+          cases=[('R06_CONTINUOUS.wav',qc['script']),('R06_SEGMENTED.wav',qc['script'])]+[(x['name']+'.wav',x['text']) for x in qc['segments']]
+          result=[]
+          for n,t in cases:
+           s,info=model.transcribe(str(p/n),language='ko',beam_size=5,condition_on_previous_text=False)
+           raw=[dict(start=x.start,end=x.end,text=x.text,avg_logprob=x.avg_logprob) for x in s]
+           heard=' '.join(x['text'] for x in raw); a,b=clean(t),clean(heard)
+           result.append(dict(file=n,expected=t,transcript=heard,segments=raw,cer=edit(a,b)/max(len(a),1)))
+          (p/'ASR.json').write_text(json.dumps({'model':'faster-whisper 1.1.1 small CPU int8','limitation':'ASR estimates, not human pronunciation verification; automatic number spelling may change CER','results':result},ensure_ascii=False,indent=2))
+          PY
+          code=$?
+          if [ "$code" -ne 0 ]; then printf '{"status":"unverified","reason":"optional CPU ASR failed","exit_code":%s}\n' "$code" > r06_results/ASR.json; fi
+          python3 - <<'PY'
+          import pathlib,json,hashlib
+          p=pathlib.Path('r06_results')
+          (p/'MANIFEST.json').write_text(json.dumps({x.name:hashlib.sha256(x.read_bytes()).hexdigest() for x in sorted(p.iterdir()) if x.is_file() and x.name!='MANIFEST.json'},indent=2))
+          PY
+      - name: Save new test outputs on the isolated branch only
+        run: |
+          set -euo pipefail
+          test -f r06_results/R06_COMPARE.mp3
+          test -f r06_results/MANIFEST.json
+          test "$(du -sb r06_results | cut -f1)" -lt 20000000
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add r06_results
+          git commit -m 'Save selected voice pronunciation and repeat test outputs'
+          git push origin HEAD:refs/heads/female-cpu-r06-test
