@@ -1,0 +1,72 @@
+{
+  "status": "R13 targeted pitch structure diagnostic; R12 user reports pitch issue remaining, pronunciation not reported as remaining",
+  "method": "reuse selected R11 exact second sentence for paragraph 3; synthesize paragraph 4 second sentence with selected R11 anchor and decreased temperature comparison; original anchor low temperature control; no pitch postprocessing",
+  "selected_R11_sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+  "selected_R11_anchor_text": "곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+  "reference_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+  "models": {
+    "qwen-talker-1.7b-base-BF16.gguf": "7f4567113f3aa07e842fac6d17a10a98cf3d0068c0871ac245ac9befc63affa5",
+    "qwen-tokenizer-12hz-BF16.gguf": "cc04d7352ff4cb339435cdccf59cf38e6e92f3cf789bc94a6a1b467093bafa18"
+  },
+  "revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+  "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+  "protected_R12_sha256": {
+    "ASR.json": "1f023af8bac4a7ed3920268d72e29d1b4d42eaf802fffd5fe3714d880c9e3749",
+    "MID_CONTINUOUS_BF16.wav": "e51d7a84d3f53d0a7b1ecc086b50f99276ee5c44f9975f9ef967b246ce0ba7c0",
+    "QC.json": "3a3fb859423ec422da54011ce117190d165d99346a256aabc75a43e0e96605ad",
+    "S03_BF16.wav": "cbd517bf741cb42bdce8a2166459865c4806d49e5ae5db26bca222b61d9710b7",
+    "S04_BF16.wav": "35e1ffe255c5390b835d9f64899c83707d9736f7844dd650fa302dff31ad9b9c"
+  },
+  "candidates": [
+    {
+      "duration_s": 4.4,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.6168389320373535,
+      "clipping_samples": 0,
+      "sha256": "d89802423bbb4e839222edec6afda7ec115feeeb6dd21703e2ea984b24576f27",
+      "name": "SELECTED_ANCHOR_BASE",
+      "text": "그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "anchor_sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+      "elapsed_s": 27.803652500999988,
+      "precision": "BF16"
+    },
+    {
+      "duration_s": 4.48,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.6816388368606567,
+      "clipping_samples": 0,
+      "sha256": "d24084e7e58b1230083324994ddf9067bdecbf687bbdc2a659b8ce4f0d2712ed",
+      "name": "SELECTED_ANCHOR_LOW",
+      "text": "그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "temp": 0.55,
+      "sub_temp": 0.6,
+      "seed": 5281,
+      "anchor_sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+      "elapsed_s": 28.008183241999973,
+      "precision": "BF16"
+    },
+    {
+      "duration_s": 4.88,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.648144006729126,
+      "clipping_samples": 0,
+      "sha256": "22a7aeaed23e4735463d31cef3da0c75bb9a34d136fcb84a502d5beaa276dcdb",
+      "name": "ORIGINAL_ANCHOR_LOW",
+      "text": "그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "temp": 0.55,
+      "sub_temp": 0.6,
+      "seed": 5281,
+      "anchor_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+      "elapsed_s": 40.99718838699994,
+      "precision": "BF16"
+    }
+  ],
+  "paid_api_used": false,
+  "rights": "research only; no MASTER"
+}

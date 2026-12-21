@@ -1,0 +1,51 @@
+{
+  "model": "faster-whisper 1.1.1 small CPU int8",
+  "limitation": "ASR estimates, not human pronunciation verification; automatic number spelling may change CER",
+  "results": [
+    {
+      "file": "SELECTED_ANCHOR_BASE.wav",
+      "expected": "그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "transcript": " 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": " 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+          "avg_logprob": -0.2499544403769753
+        }
+      ],
+      "cer": 0.0,
+      "number_normalized_cer": 0.0
+    },
+    {
+      "file": "SELECTED_ANCHOR_LOW.wav",
+      "expected": "그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "transcript": " 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": " 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+          "avg_logprob": -0.23940078101374887
+        }
+      ],
+      "cer": 0.0,
+      "number_normalized_cer": 0.0
+    },
+    {
+      "file": "ORIGINAL_ANCHOR_LOW.wav",
+      "expected": "그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "transcript": " 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": " 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+          "avg_logprob": -0.24584608457305215
+        }
+      ],
+      "cer": 0.0,
+      "number_normalized_cer": 0.0
+    }
+  ]
+}
