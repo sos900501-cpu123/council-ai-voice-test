@@ -1,0 +1,62 @@
+name: R06 isolated ASR dependency repair
+on:
+  push:
+    branches: [female-cpu-r06-asr]
+    paths: [.github/workflows/female-cpu-r06-asr.yml]
+permissions:
+  contents: write
+jobs:
+  asr:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      HF_HUB_DISABLE_XET: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify original synthesis files and install missing dependency
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib,pathlib,json
+          p=pathlib.Path('r06_results')
+          for n,h in json.loads((p/'MANIFEST.json').read_text()).items():
+           assert hashlib.sha256((p/n).read_bytes()).hexdigest()==h,n
+          PY
+          python3 -m venv /tmp/female_asr
+          /tmp/female_asr/bin/pip -q install faster-whisper==1.1.1 requests==2.32.5
+          /tmp/female_asr/bin/python -c 'import requests; import faster_whisper'
+      - name: Run CPU recognition on existing WAV only
+        run: |
+          set -euo pipefail
+          timeout 600 /tmp/female_asr/bin/python - <<'PY'
+          from faster_whisper import WhisperModel
+          import json, pathlib, re, hashlib
+          p=pathlib.Path('r06_results')
+          qc=json.loads((p/'QC.json').read_text())
+          model=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=4)
+          def clean(t): return re.sub(r'[^가-힣a-zA-Z0-9]','',t)
+          def edit(a,b):
+           row=list(range(len(b)+1))
+           for i,x in enumerate(a,1):
+            new=[i]
+            for j,y in enumerate(b,1): new.append(min(row[j]+1,new[-1]+1,row[j-1]+(x!=y)))
+            row=new
+           return row[-1]
+          cases=[('R06_CONTINUOUS.wav',qc['script']),('R06_SEGMENTED.wav',qc['script'])]+[(x['name']+'.wav',x['text']) for x in qc['segments']]
+          result=[]
+          for n,t in cases:
+           s,info=model.transcribe(str(p/n),language='ko',beam_size=5,condition_on_previous_text=False)
+           raw=[dict(start=x.start,end=x.end,text=x.text,avg_logprob=x.avg_logprob) for x in s]
+           heard=' '.join(x['text'] for x in raw); a,b=clean(t),clean(heard)
+           result.append(dict(file=n,expected=t,transcript=heard,segments=raw,cer=edit(a,b)/max(len(a),1)))
+          (p/'ASR_RETRY.json').write_text(json.dumps({'model':'faster-whisper 1.1.1 small CPU int8','limitation':'ASR estimates, not human pronunciation verification; automatic number spelling may change CER','results':result},ensure_ascii=False,indent=2))
+          PY
+      - name: Save ASR diagnostic only
+        run: |
+          set -euo pipefail
+          test -s r06_results/ASR_RETRY.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add r06_results/ASR_RETRY.json
+          git commit -m 'Record repaired ASR diagnostics without resynthesis'
+          git push origin HEAD:refs/heads/female-cpu-r06-asr
