@@ -1,0 +1,83 @@
+{
+  "status": "R11 diagnostic only; R09 rejected by user; R10 not adopted",
+  "user_issue": "word breakup and pitch changes at 18–36 sec",
+  "canonical_script": "곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+  "phonetic_test_input": "겨테 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+  "control_reference": "R10 CONTROL_ORIGINAL_REF.wav",
+  "control_sha256": "6fb15602263c4ad1e30b7aafdc0cc668e9c771f4ae1a00dc39f4ab82ce29fbb0",
+  "original_reference_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+  "revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+  "q8_models": {
+    "qwen-talker-1.7b-base-Q8_0.gguf": "4b9a33a236908dd9435a42f7a396e38038329d053b704342a6413c08544c4fda",
+    "qwen-tokenizer-12hz-Q8_0.gguf": "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+  },
+  "bf16_models": {
+    "qwen-talker-1.7b-base-BF16.gguf": {
+      "sha256": "7f4567113f3aa07e842fac6d17a10a98cf3d0068c0871ac245ac9befc63affa5",
+      "lfs_header_verified": true,
+      "size_bytes": 3876199616
+    },
+    "qwen-tokenizer-12hz-BF16.gguf": {
+      "sha256": "cc04d7352ff4cb339435cdccf59cf38e6e92f3cf789bc94a6a1b467093bafa18",
+      "lfs_header_verified": true,
+      "size_bytes": 358980384
+    }
+  },
+  "candidates": [
+    {
+      "duration_s": 5.52,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.7382044792175293,
+      "clipping_samples": 0,
+      "sha256": "840516f2d7cca7466cb86fa0dd223ff07eec119c3122afc9d4cdc9e286822135",
+      "name": "Q8_PHONETIC",
+      "text": "곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "anchor_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+      "elapsed_s": 39.013522283000015,
+      "input_text": "겨테 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "precision": "Q8"
+    },
+    {
+      "duration_s": 4.88,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.594900369644165,
+      "clipping_samples": 0,
+      "sha256": "0f1e1cb7afa69b601544cc7e37f07400e964c931687b36564b673bd256490bc6",
+      "name": "BF16_CANONICAL",
+      "text": "곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "anchor_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+      "elapsed_s": 37.04902734200002,
+      "input_text": "곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "precision": "BF16"
+    },
+    {
+      "duration_s": 4.8,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.7071499824523926,
+      "clipping_samples": 0,
+      "sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+      "name": "BF16_PHONETIC",
+      "text": "곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "anchor_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+      "elapsed_s": 37.177244040000005,
+      "input_text": "겨테 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "precision": "BF16"
+    }
+  ],
+  "failures": [],
+  "method": "isolate grapheme input and quantization; same synthetic speaker anchor, seed, temperature; no pitch postprocessing",
+  "paid_api_used": false,
+  "rights": "research only; no MASTER"
+}

@@ -1,0 +1,51 @@
+{
+  "model": "faster-whisper 1.1.1 small CPU int8",
+  "limitation": "ASR estimates, not human pronunciation verification; automatic number spelling may change CER",
+  "results": [
+    {
+      "file": "Q8_PHONETIC.wav",
+      "expected": "곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "transcript": " 곁에 있는 사람의 따뜻한 말, 한 마디도 잊고 살아가지요.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "text": " 곁에 있는 사람의 따뜻한 말, 한 마디도 잊고 살아가지요.",
+          "avg_logprob": -0.28908556470504176
+        }
+      ],
+      "cer": 0.0,
+      "number_normalized_cer": 0.0
+    },
+    {
+      "file": "BF16_CANONICAL.wav",
+      "expected": "곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "transcript": " 결태 있는 사람의 따뜻한 말 한마디도 있고 살아가지요.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": " 결태 있는 사람의 따뜻한 말 한마디도 있고 살아가지요.",
+          "avg_logprob": -0.296052640134638
+        }
+      ],
+      "cer": 0.13636363636363635,
+      "number_normalized_cer": 0.13636363636363635
+    },
+    {
+      "file": "BF16_PHONETIC.wav",
+      "expected": "곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "transcript": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.5,
+          "text": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+          "avg_logprob": -0.3279293958957379
+        }
+      ],
+      "cer": 0.0,
+      "number_normalized_cer": 0.0
+    }
+  ]
+}
