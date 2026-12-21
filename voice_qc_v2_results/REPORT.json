@@ -1,0 +1,334 @@
+{
+  "status": "actual bounded automatic synthesis and QC; no MASTER",
+  "profile": {
+    "status": "measured",
+    "voiced_frames": 236,
+    "median_hz": 190.28,
+    "mean_hz": 187.36,
+    "p10_hz": 144.39,
+    "p90_hz": 229.22,
+    "spread_st": 8.002,
+    "voiced_fraction": 0.497,
+    "version": "1.0.0",
+    "reference_sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "upper_hz": 249.97,
+    "lower_hz": 132.41,
+    "calibration_seconds": 4.8,
+    "policy": "review only; upper/lower reference quantile plus 1.5 semitones; minimum 8 percentage-point excess; human approval required",
+    "reference_high_pct": 8.05,
+    "reference_low_pct": 0.0
+  },
+  "results": [
+    {
+      "id": "CONTROL",
+      "source_sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+      "expected": "곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "baseline": {
+        "file": "BF16_PHONETIC.wav",
+        "sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+        "start_s": 0,
+        "end_s": 4.8,
+        "duration_s": 4.8,
+        "peak": 0.70715,
+        "clip_samples": 0,
+        "status": "measured",
+        "voiced_frames": 236,
+        "median_hz": 190.28,
+        "mean_hz": 187.36,
+        "p10_hz": 144.39,
+        "p90_hz": 229.22,
+        "spread_st": 8.002,
+        "voiced_fraction": 0.497,
+        "upper_hz": 249.97,
+        "lower_hz": 132.41,
+        "median_offset_st": 0.0,
+        "high_pct": 8.05,
+        "low_pct": 0.0,
+        "high_intervals": [
+          {
+            "start_s": 2.607,
+            "end_s": 2.797,
+            "flagged_voiced_s": 0.19
+          }
+        ],
+        "low_intervals": [],
+        "jump_pct": 0.0,
+        "pitch_review": false
+      },
+      "attempts": [],
+      "selected": "BF16_PHONETIC.wav",
+      "reason": "no_pitch_anomaly",
+      "output": "CONTROL_OUTPUT.wav",
+      "output_sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+      "original_preserved": true,
+      "changed": false,
+      "approval": "listening candidate only; human voice identity and long-form not established"
+    },
+    {
+      "id": "PITCH_TARGET",
+      "source_sha256": "d89802423bbb4e839222edec6afda7ec115feeeb6dd21703e2ea984b24576f27",
+      "expected": "그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "baseline": {
+        "file": "SELECTED_ANCHOR_BASE.wav",
+        "sha256": "d89802423bbb4e839222edec6afda7ec115feeeb6dd21703e2ea984b24576f27",
+        "start_s": 0,
+        "end_s": 4.4,
+        "duration_s": 4.4,
+        "peak": 0.616839,
+        "clip_samples": 0,
+        "status": "measured",
+        "voiced_frames": 195,
+        "median_hz": 219.31,
+        "mean_hz": 232.77,
+        "p10_hz": 176.3,
+        "p90_hz": 297.17,
+        "spread_st": 9.039,
+        "voiced_fraction": 0.448,
+        "upper_hz": 249.97,
+        "lower_hz": 132.41,
+        "median_offset_st": 2.458,
+        "high_pct": 31.28,
+        "low_pct": 0.0,
+        "high_intervals": [
+          {
+            "start_s": 1.218,
+            "end_s": 1.708,
+            "flagged_voiced_s": 0.39
+          },
+          {
+            "start_s": 2.868,
+            "end_s": 3.067,
+            "flagged_voiced_s": 0.17
+          }
+        ],
+        "low_intervals": [],
+        "jump_pct": 9.17,
+        "pitch_review": true
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "config": {
+            "seed": 5282,
+            "temp": 0.72,
+            "sub": 0.8
+          },
+          "candidate": "PITCH_TARGET_TRY1.wav",
+          "candidate_sha256": "04b27cf9991d209ff051a3fcd18d973fba8193510e4bd108c40b79051f124fd5",
+          "measurement": {
+            "file": "PITCH_TARGET_TRY1.wav",
+            "sha256": "04b27cf9991d209ff051a3fcd18d973fba8193510e4bd108c40b79051f124fd5",
+            "start_s": 0,
+            "end_s": 4.48,
+            "duration_s": 4.48,
+            "peak": 0.622155,
+            "clip_samples": 0,
+            "status": "measured",
+            "voiced_frames": 193,
+            "median_hz": 218.62,
+            "mean_hz": 234.16,
+            "p10_hz": 181.96,
+            "p90_hz": 298.64,
+            "spread_st": 8.577,
+            "voiced_fraction": 0.436,
+            "upper_hz": 249.97,
+            "lower_hz": 132.41,
+            "median_offset_st": 2.404,
+            "high_pct": 34.72,
+            "low_pct": 0.0,
+            "high_intervals": [
+              {
+                "start_s": 1.228,
+                "end_s": 1.708,
+                "flagged_voiced_s": 0.38
+              },
+              {
+                "start_s": 2.888,
+                "end_s": 3.087,
+                "flagged_voiced_s": 0.18
+              }
+            ],
+            "low_intervals": [],
+            "jump_pct": 10.74,
+            "pitch_review": true
+          },
+          "transcript": " 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+          "v1_gate": {
+            "decision": "hold_original",
+            "selected": null,
+            "baseline_errors": 0,
+            "candidate_results": [
+              {
+                "name": "PITCH_TARGET_TRY1.wav",
+                "errors": 0,
+                "reasons": [
+                  "insufficient high-excursion reduction"
+                ],
+                "score": null,
+                "measurement": {
+                  "file": "PITCH_TARGET_TRY1.wav",
+                  "sha256": "04b27cf9991d209ff051a3fcd18d973fba8193510e4bd108c40b79051f124fd5",
+                  "start_s": 0,
+                  "end_s": 4.48,
+                  "duration_s": 4.48,
+                  "peak": 0.622155,
+                  "clip_samples": 0,
+                  "status": "measured",
+                  "voiced_frames": 193,
+                  "median_hz": 218.62,
+                  "mean_hz": 234.16,
+                  "p10_hz": 181.96,
+                  "p90_hz": 298.64,
+                  "spread_st": 8.577,
+                  "voiced_fraction": 0.436,
+                  "upper_hz": 249.97,
+                  "lower_hz": 132.41,
+                  "median_offset_st": 2.404,
+                  "high_pct": 34.72,
+                  "low_pct": 0.0,
+                  "high_intervals": [
+                    {
+                      "start_s": 1.228,
+                      "end_s": 1.708,
+                      "flagged_voiced_s": 0.38
+                    },
+                    {
+                      "start_s": 2.888,
+                      "end_s": 3.087,
+                      "flagged_voiced_s": 0.18
+                    }
+                  ],
+                  "low_intervals": [],
+                  "jump_pct": 10.74,
+                  "pitch_review": true
+                },
+                "transcript": " 그때야 비로소 평범했던 하루의 가치를 깨닫습니다."
+              }
+            ],
+            "approval": "listening only; no identity or final quality claim"
+          },
+          "hold_reason": "remaining pitch review"
+        },
+        {
+          "attempt": 2,
+          "config": {
+            "seed": 5283,
+            "temp": 0.72,
+            "sub": 0.8
+          },
+          "candidate": "PITCH_TARGET_TRY2.wav",
+          "candidate_sha256": "b0f53e84ebe8c95e60a627dd4b5305ec93a6aaaa79513d5ce6b7eaf199d7b338",
+          "measurement": {
+            "file": "PITCH_TARGET_TRY2.wav",
+            "sha256": "b0f53e84ebe8c95e60a627dd4b5305ec93a6aaaa79513d5ce6b7eaf199d7b338",
+            "start_s": 0,
+            "end_s": 4.48,
+            "duration_s": 4.48,
+            "peak": 0.66678,
+            "clip_samples": 0,
+            "status": "measured",
+            "voiced_frames": 200,
+            "median_hz": 220.18,
+            "mean_hz": 233.72,
+            "p10_hz": 177.91,
+            "p90_hz": 301.98,
+            "spread_st": 9.16,
+            "voiced_fraction": 0.451,
+            "upper_hz": 249.97,
+            "lower_hz": 132.41,
+            "median_offset_st": 2.527,
+            "high_pct": 31.5,
+            "low_pct": 0.0,
+            "high_intervals": [
+              {
+                "start_s": 1.258,
+                "end_s": 1.748,
+                "flagged_voiced_s": 0.41
+              },
+              {
+                "start_s": 2.888,
+                "end_s": 3.087,
+                "flagged_voiced_s": 0.16
+              }
+            ],
+            "low_intervals": [],
+            "jump_pct": 7.81,
+            "pitch_review": true
+          },
+          "transcript": " 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+          "v1_gate": {
+            "decision": "hold_original",
+            "selected": null,
+            "baseline_errors": 0,
+            "candidate_results": [
+              {
+                "name": "PITCH_TARGET_TRY2.wav",
+                "errors": 0,
+                "reasons": [
+                  "insufficient high-excursion reduction",
+                  "register mismatch"
+                ],
+                "score": null,
+                "measurement": {
+                  "file": "PITCH_TARGET_TRY2.wav",
+                  "sha256": "b0f53e84ebe8c95e60a627dd4b5305ec93a6aaaa79513d5ce6b7eaf199d7b338",
+                  "start_s": 0,
+                  "end_s": 4.48,
+                  "duration_s": 4.48,
+                  "peak": 0.66678,
+                  "clip_samples": 0,
+                  "status": "measured",
+                  "voiced_frames": 200,
+                  "median_hz": 220.18,
+                  "mean_hz": 233.72,
+                  "p10_hz": 177.91,
+                  "p90_hz": 301.98,
+                  "spread_st": 9.16,
+                  "voiced_fraction": 0.451,
+                  "upper_hz": 249.97,
+                  "lower_hz": 132.41,
+                  "median_offset_st": 2.527,
+                  "high_pct": 31.5,
+                  "low_pct": 0.0,
+                  "high_intervals": [
+                    {
+                      "start_s": 1.258,
+                      "end_s": 1.748,
+                      "flagged_voiced_s": 0.41
+                    },
+                    {
+                      "start_s": 2.888,
+                      "end_s": 3.087,
+                      "flagged_voiced_s": 0.16
+                    }
+                  ],
+                  "low_intervals": [],
+                  "jump_pct": 7.81,
+                  "pitch_review": true
+                },
+                "transcript": " 그때야 비로소 평범했던 하루의 가치를 깨닫습니다."
+              }
+            ],
+            "approval": "listening only; no identity or final quality claim"
+          },
+          "hold_reason": "remaining pitch review"
+        }
+      ],
+      "selected": "SELECTED_ANCHOR_BASE.wav",
+      "baseline_transcript": " 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "reason": "hold_no_qualified_replacement",
+      "output": "PITCH_TARGET_OUTPUT.wav",
+      "output_sha256": "d89802423bbb4e839222edec6afda7ec115feeeb6dd21703e2ea984b24576f27",
+      "original_preserved": true,
+      "changed": false,
+      "approval": "listening candidate only; human voice identity and long-form not established"
+    }
+  ],
+  "model_sha256": {
+    "qwen-talker-1.7b-base-BF16.gguf": "7f4567113f3aa07e842fac6d17a10a98cf3d0068c0871ac245ac9befc63affa5",
+    "qwen-tokenizer-12hz-BF16.gguf": "cc04d7352ff4cb339435cdccf59cf38e6e92f3cf789bc94a6a1b467093bafa18"
+  },
+  "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+  "paid_api_used": false,
+  "limitations": "exact ASR does not prove speech perception or voice identity; fresh synthesis only for flagged female target; no DAMON data; automatic candidate selection remains provisional"
+}
