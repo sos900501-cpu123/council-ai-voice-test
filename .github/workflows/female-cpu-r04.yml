@@ -2,7 +2,7 @@ name: Female voice CPU R04 research test
 on:
   push:
     branches: [female-cpu-r04-test]
-    paths: [RUN_CPU_R04.txt]
+    paths: [RUN_CPU_R04.txt, .github/workflows/female-cpu-r04.yml]
 permissions:
   contents: write
 jobs:
@@ -17,7 +17,12 @@ jobs:
           test "$RUNNER_OS" = Linux
           python3 run_cpu.py --preflight --work /tmp/qwen_cpu_r04
           command -v cmake
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            sudo apt-get -qq update
+            sudo apt-get -qq install -y ffmpeg
+          fi
           command -v ffmpeg
+          command -v ffprobe
           command -v g++
       - name: Download pinned open weights, build and synthesize
         run: |
