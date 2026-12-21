@@ -1,0 +1,79 @@
+{
+  "status": "R12 middle section diagnostic; user chose R11 candidate 2; not MASTER",
+  "method": "BF16 selected candidate settings; original synthetic anchor; phonetic input correction only for previously disputed term; paragraph split vs continuous context; no pitch or speed processing",
+  "selected_R11_sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+  "reference_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+  "models": {
+    "qwen-talker-1.7b-base-BF16.gguf": "7f4567113f3aa07e842fac6d17a10a98cf3d0068c0871ac245ac9befc63affa5",
+    "qwen-tokenizer-12hz-BF16.gguf": "cc04d7352ff4cb339435cdccf59cf38e6e92f3cf789bc94a6a1b467093bafa18"
+  },
+  "revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+  "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+  "protected_R08_sha256": {
+    "ASR.json": "b202f6b7e2dc17e173b6241662c4eb3581c0d0a92d4c3c919bcc9eba94bd052d",
+    "QC.json": "392440517d0c1c6dcdda177fbcd029db8693afe61166670ff6aca93a8a1002f1",
+    "R08_INDEPENDENT.mp3": "81ecdf6bf132a4b3d472e0107389fd20f975e8cca82ffbb2c5ba5b6632444e11",
+    "R08_INDEPENDENT.wav": "5ea9ccc64b5edd93f9c57f1ae2a87b328b4c34e92bbb1a82eded6a7fb7a12006",
+    "S01.wav": "a9f31c9d4c630904fcf00f4d11de2fea6396366540f7ad03f1bb5e5162a0199c",
+    "S02.wav": "91fca49dec35086fe228a4c8646844230df60b69ea7e08ff96b2bcec52da22b1",
+    "S03.wav": "4e788b5fb419ff25549b7c290a480c536825cc14cdd72821667531499f6ee08d",
+    "S04.wav": "575e8643d0f2629bb60b72779e0a563c4178c1f30427c0b0ae957db40db5b0b0",
+    "S05.wav": "520ec88f7688b2aa69ee07d0dc7ce84f439b8bd6e046b946b3ff9896989981b5",
+    "S06.wav": "72a54e12566d2d0070ca2910d715366803d1915c7644169e0369f899ddc2fa9d"
+  },
+  "candidates": [
+    {
+      "duration_s": 8.8,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.6045979261398315,
+      "clipping_samples": 0,
+      "sha256": "cbd517bf741cb42bdce8a2166459865c4806d49e5ae5db26bca222b61d9710b7",
+      "name": "S03_BF16",
+      "text": "우리는 때로 소중한 순간을 너무 쉽게 지나칩니다. 곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "anchor_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+      "elapsed_s": 38.31690614799999,
+      "input_text": "우리는 때로 소중한 순간을 너무 쉽게 지나칩니다. 겨테 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "precision": "BF16"
+    },
+    {
+      "duration_s": 9.68,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.6451506614685059,
+      "clipping_samples": 0,
+      "sha256": "35e1ffe255c5390b835d9f64899c83707d9736f7844dd650fa302dff31ad9b9c",
+      "name": "S04_BF16",
+      "text": "그런데 어느 날 문득, 익숙한 풍경이 낯설게 느껴집니다. 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "anchor_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+      "elapsed_s": 34.906995317999986,
+      "input_text": "그런데 어느 날 문득, 익숙한 풍경이 낯설게 느껴집니다. 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "precision": "BF16"
+    },
+    {
+      "duration_s": 17.52,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.662405252456665,
+      "clipping_samples": 0,
+      "sha256": "e51d7a84d3f53d0a7b1ecc086b50f99276ee5c44f9975f9ef967b246ce0ba7c0",
+      "name": "MID_CONTINUOUS_BF16",
+      "text": "우리는 때로 소중한 순간을 너무 쉽게 지나칩니다. 곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요. 그런데 어느 날 문득, 익숙한 풍경이 낯설게 느껴집니다. 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "anchor_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+      "elapsed_s": 66.43506094699998,
+      "input_text": "우리는 때로 소중한 순간을 너무 쉽게 지나칩니다. 겨테 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요. 그런데 어느 날 문득, 익숙한 풍경이 낯설게 느껴집니다. 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "precision": "BF16"
+    }
+  ],
+  "paid_api_used": false,
+  "rights": "research only; no MASTER"
+}
