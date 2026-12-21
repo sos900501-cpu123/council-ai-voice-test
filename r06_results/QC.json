@@ -1,0 +1,150 @@
+{
+  "selected_voice": "R04 blind 3 A02 / R05 comparison 3 stability",
+  "reference_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+  "selected_r05_sha256": "7401059ab765fd7b1bbbe71f5e6fbb1157e9f705360393651ddde62c2b47083f",
+  "device": "CPU",
+  "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+  "models": {
+    "qwen-talker-1.7b-base-Q8_0.gguf": "4b9a33a236908dd9435a42f7a396e38038329d053b704342a6413c08544c4fda",
+    "qwen-tokenizer-12hz-Q8_0.gguf": "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+  },
+  "revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+  "script": "상주시의 오래된 골목에서 작은 빛을 발견했습니다. 이천이십육년 십이월, 첫눈이 내리던 날이었어요. 꽃잎처럼 흩어진 기억도 언젠가는 따뜻한 추억이 되겠지요.",
+  "segments": [
+    {
+      "duration_s": 5.52,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.5776926279067993,
+      "clipping_samples": 0,
+      "sha256": "7ca076bb33983675dd02be0b3bfdc7b2edbabe21f85773f143aa58ac4dab3043",
+      "name": "S01",
+      "text": "상주시의 오래된 골목에서 작은 빛을 발견했습니다.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "elapsed_s": 36.926562419000106
+    },
+    {
+      "duration_s": 4.96,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.6044353246688843,
+      "clipping_samples": 0,
+      "sha256": "35ec0e4d8a4655a40fe5e328d2db7342e2bdd1b1b8626b376a0aa08db6b9a05c",
+      "name": "S02",
+      "text": "이천이십육년 십이월, 첫눈이 내리던 날이었어요.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "elapsed_s": 35.67304410999998
+    },
+    {
+      "duration_s": 4.88,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.6559340953826904,
+      "clipping_samples": 0,
+      "sha256": "5eb6b4a5aee597d1be0bcddfcc6da51c3a519dcf5106a8279ca791958fc56d0d",
+      "name": "S03",
+      "text": "꽃잎처럼 흩어진 기억도 언젠가는 따뜻한 추억이 되겠지요.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "elapsed_s": 35.065296977
+    }
+  ],
+  "continuous": {
+    "duration_s": 14.4,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak": 0.6554721593856812,
+    "clipping_samples": 0,
+    "sha256": "424ce583ff83e37550bf3887cdf9712832217632c461e8f0cc5366c9fabab29a",
+    "name": "R06_CONTINUOUS",
+    "text": "상주시의 오래된 골목에서 작은 빛을 발견했습니다. 이천이십육년 십이월, 첫눈이 내리던 날이었어요. 꽃잎처럼 흩어진 기억도 언젠가는 따뜻한 추억이 되겠지요.",
+    "temp": 0.72,
+    "sub_temp": 0.8,
+    "seed": 5281,
+    "elapsed_s": 74.33125397800006
+  },
+  "segmented": {
+    "duration_s": 16.26,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak": 0.6559340953826904,
+    "clipping_samples": 0,
+    "sha256": "f1f0f728a91994a49e53faa05ec1c7f5b722a9b8649966ecb0122608851939e2"
+  },
+  "repeat": {
+    "duration_s": 5.52,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak": 0.5776926279067993,
+    "clipping_samples": 0,
+    "sha256": "7ca076bb33983675dd02be0b3bfdc7b2edbabe21f85773f143aa58ac4dab3043",
+    "name": "S01_REPEAT",
+    "text": "상주시의 오래된 골목에서 작은 빛을 발견했습니다.",
+    "temp": 0.72,
+    "sub_temp": 0.8,
+    "seed": 5281,
+    "elapsed_s": 37.22480749600004
+  },
+  "reproducibility": {
+    "same_pcm": true,
+    "sample_count_original": 132480,
+    "sample_count_repeat": 132480,
+    "pcm_sha256_original": "47b4f20d89ccadd9f8706b3b7ca548cca1760717709416006f32bf5827cbcdaa",
+    "pcm_sha256_repeat": "47b4f20d89ccadd9f8706b3b7ca548cca1760717709416006f32bf5827cbcdaa"
+  },
+  "comparison": [
+    {
+      "wav": {
+        "duration_s": 14.4,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak": 0.46887195110321045,
+        "clipping_samples": 0,
+        "sha256": "f8012ac96c9a7e64691a8e300a0cd06a932687da43a516f6b7a90c8f9aeb450d"
+      },
+      "loudness": {
+        "input_i": "-19.99",
+        "input_tp": "-6.53",
+        "input_lra": "4.10",
+        "input_thresh": "-30.52",
+        "output_i": "-20.19",
+        "output_tp": "-6.26",
+        "output_lra": "3.50",
+        "output_thresh": "-30.70",
+        "normalization_type": "dynamic",
+        "target_offset": "0.19"
+      }
+    },
+    {
+      "wav": {
+        "duration_s": 16.26,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak": 0.5121064186096191,
+        "clipping_samples": 0,
+        "sha256": "ddb039287d88c0bcf6530c6b0f888d61b43fc1791355978edbd79c3cd0ce1c30"
+      },
+      "loudness": {
+        "input_i": "-19.99",
+        "input_tp": "-5.81",
+        "input_lra": "9.80",
+        "input_thresh": "-30.95",
+        "output_i": "-20.52",
+        "output_tp": "-6.97",
+        "output_lra": "6.40",
+        "output_thresh": "-31.45",
+        "normalization_type": "dynamic",
+        "target_offset": "0.52"
+      }
+    }
+  ],
+  "target_lufs": -20,
+  "rights": "research only; commercial rights pending",
+  "additional_paid_api": false,
+  "pronunciation_and_identity": "human listening pending; ASR optional separate step"
+}
