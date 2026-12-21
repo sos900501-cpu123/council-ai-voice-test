@@ -23,14 +23,16 @@ jobs:
            assert hashlib.sha256((p/n).read_bytes()).hexdigest()==h,n
           PY
           python3 -m venv /tmp/female_asr
-          /tmp/female_asr/bin/pip -q install faster-whisper==1.1.1 requests==2.32.5
+          /tmp/female_asr/bin/pip -q install faster-whisper==1.1.1 requests==2.32.5 scipy==1.15.3
           /tmp/female_asr/bin/python -c 'import requests; import faster_whisper'
       - name: Run CPU recognition on existing WAV only
         run: |
           set -euo pipefail
           timeout 600 /tmp/female_asr/bin/python - <<'PY'
           from faster_whisper import WhisperModel
-          import json, pathlib, re, hashlib
+          import json, pathlib, re, hashlib, wave
+          import numpy as np
+          from scipy.signal import resample_poly
           p=pathlib.Path('r06_results')
           qc=json.loads((p/'QC.json').read_text())
           model=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=4)
@@ -45,7 +47,13 @@ jobs:
           cases=[('R06_CONTINUOUS.wav',qc['script']),('R06_SEGMENTED.wav',qc['script'])]+[(x['name']+'.wav',x['text']) for x in qc['segments']]
           result=[]
           for n,t in cases:
-           s,info=model.transcribe(str(p/n),language='ko',beam_size=5,condition_on_previous_text=False)
+           with wave.open(str(p/n),'rb') as f:
+            assert f.getnchannels()==1 and f.getsampwidth()==3 and f.getframerate()==24000
+            b=np.frombuffer(f.readframes(f.getnframes()),dtype=np.uint8).reshape(-1,3).astype(np.int32)
+           pcm=b[:,0]|(b[:,1]<<8)|(b[:,2]<<16)
+           pcm=(pcm ^ 0x800000)-0x800000
+           audio=resample_poly(pcm.astype(np.float32)/8388608,2,3).astype(np.float32)
+           s,info=model.transcribe(audio,language='ko',beam_size=5,condition_on_previous_text=False)
            raw=[dict(start=x.start,end=x.end,text=x.text,avg_logprob=x.avg_logprob) for x in s]
            heard=' '.join(x['text'] for x in raw); a,b=clean(t),clean(heard)
            result.append(dict(file=n,expected=t,transcript=heard,segments=raw,cer=edit(a,b)/max(len(a),1)))
