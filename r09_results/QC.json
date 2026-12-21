@@ -1,0 +1,72 @@
+{
+  "previous_approved_scope": "R08 flow choice, user flagged 18–36s mid-section; final approval held",
+  "user_issue": "word breakup and pitch inconsistency, approx 18–36s",
+  "baseline_source_sha256": "5ea9ccc64b5edd93f9c57f1ae2a87b328b4c34e92bbb1a82eded6a7fb7a12006",
+  "reference_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+  "device": "CPU",
+  "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+  "models": {
+    "qwen-talker-1.7b-base-Q8_0.gguf": "4b9a33a236908dd9435a42f7a396e38038329d053b704342a6413c08544c4fda",
+    "qwen-tokenizer-12hz-Q8_0.gguf": "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+  },
+  "revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+  "original_segment_ids": [
+    "S03",
+    "S04"
+  ],
+  "preserved_original_segment_ids": [
+    "S01",
+    "S02",
+    "S05",
+    "S06"
+  ],
+  "candidates": [
+    {
+      "duration_s": 17.68,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.6716217994689941,
+      "clipping_samples": 0,
+      "sha256": "687c6c29455e91b250470f715b1c2ed91ad08985ea016e6fa641f1f219bf5561",
+      "name": "MID_CONTINUOUS",
+      "text": "우리는 때로 소중한 순간을 너무 쉽게 지나칩니다. 곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요. 그런데 어느 날 문득, 익숙한 풍경이 낯설게 느껴집니다. 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "elapsed_s": 82.213829344
+    },
+    {
+      "duration_s": 8.96,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.6101841926574707,
+      "clipping_samples": 0,
+      "sha256": "00080b44227e7183ec65df2d3fa4d3759ef6a289d991e54643a68da57b142a3f",
+      "name": "S03_ALT",
+      "text": "우리는 때로 소중한 순간을 너무 쉽게 지나칩니다. 곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5282,
+      "elapsed_s": 49.80948094499999
+    },
+    {
+      "duration_s": 9.44,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.6980403661727905,
+      "clipping_samples": 0,
+      "sha256": "12af13d60955d31e17e34a50ef6b112178b273c4196bb5f39f83a64c9348dc2b",
+      "name": "S04_ALT",
+      "text": "그런데 어느 날 문득, 익숙한 풍경이 낯설게 느껴집니다. 그때야 비로소 평범했던 하루의 가치를 깨닫습니다.",
+      "temp": 0.72,
+      "sub_temp": 0.8,
+      "seed": 5282,
+      "elapsed_s": 49.404072377000006
+    }
+  ],
+  "candidate_A": "continuous middle span, original seed",
+  "candidate_B": "split middle span, alternate seed only",
+  "rights": "research only; no MASTER",
+  "paid_api_used": false,
+  "status": "candidates require pitch/ASR and listening; no automatic change to original"
+}
