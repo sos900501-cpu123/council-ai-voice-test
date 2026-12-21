@@ -1,0 +1,80 @@
+[
+  {
+    "duration_s": 14.8,
+    "sample_rate": 24000,
+    "channels": 1,
+    "sample_peak": 0.6288065910339355,
+    "clipping_samples": 0,
+    "sha256": "9b82214c68fda2914dedf3558f2b51bc49d04cce05da7b47afcfed57d7a0d19b",
+    "id": "A03",
+    "seed": 6373,
+    "elapsed_s": 49.85156253100001,
+    "script": "우리는 살면서 수많은 계절을 지납니다. 어떤 날은 작은 위로가 필요하고, 어떤 날은 다시 시작할 용기가 필요합니다. 오늘 하루도 당신에게 따뜻한 기억으로 남기를 바랍니다.",
+    "blind": 1,
+    "audition": {
+      "input_i": "-18.99",
+      "input_tp": "-4.33",
+      "input_lra": "4.10",
+      "input_thresh": "-29.81",
+      "output_i": "-20.49",
+      "output_tp": "-6.57",
+      "output_lra": "2.40",
+      "output_thresh": "-31.35",
+      "normalization_type": "dynamic",
+      "target_offset": "1.49"
+    },
+    "audition_sha256": "5d4be8b67e5f7dfe152962423a2920f2ccd4be567f6117d6aa39960320eb9a6c"
+  },
+  {
+    "duration_s": 15.28,
+    "sample_rate": 24000,
+    "channels": 1,
+    "sample_peak": 0.5976409912109375,
+    "clipping_samples": 0,
+    "sha256": "f6b6b7a512afffcbd5c3e5ee8662e093f436fdbd6314083c055e5908d689bb96",
+    "id": "A01",
+    "seed": 4197,
+    "elapsed_s": 52.12280407399996,
+    "script": "우리는 살면서 수많은 계절을 지납니다. 어떤 날은 작은 위로가 필요하고, 어떤 날은 다시 시작할 용기가 필요합니다. 오늘 하루도 당신에게 따뜻한 기억으로 남기를 바랍니다.",
+    "blind": 2,
+    "audition": {
+      "input_i": "-19.00",
+      "input_tp": "-5.57",
+      "input_lra": "4.10",
+      "input_thresh": "-29.74",
+      "output_i": "-20.19",
+      "output_tp": "-6.81",
+      "output_lra": "3.60",
+      "output_thresh": "-30.78",
+      "normalization_type": "dynamic",
+      "target_offset": "1.19"
+    },
+    "audition_sha256": "f4df2f58214e2d6c867970eef6b3ee7eec15f8688e433f1c83370b52f5147f49"
+  },
+  {
+    "duration_s": 17.52,
+    "sample_rate": 24000,
+    "channels": 1,
+    "sample_peak": 0.710464596748352,
+    "clipping_samples": 0,
+    "sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+    "id": "A02",
+    "seed": 5281,
+    "elapsed_s": 58.87701230699997,
+    "script": "우리는 살면서 수많은 계절을 지납니다. 어떤 날은 작은 위로가 필요하고, 어떤 날은 다시 시작할 용기가 필요합니다. 오늘 하루도 당신에게 따뜻한 기억으로 남기를 바랍니다.",
+    "blind": 3,
+    "audition": {
+      "input_i": "-19.72",
+      "input_tp": "-1.00",
+      "input_lra": "7.10",
+      "input_thresh": "-30.85",
+      "output_i": "-20.10",
+      "output_tp": "-2.13",
+      "output_lra": "2.70",
+      "output_thresh": "-31.19",
+      "normalization_type": "dynamic",
+      "target_offset": "1.10"
+    },
+    "audition_sha256": "52ee10a72faa584afdeb2c6e92b0f89f168b905ecffb77e05410eaf373a073ee"
+  }
+]

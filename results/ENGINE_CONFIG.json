@@ -1,0 +1,14 @@
+{
+  "repo": "https://github.com/ServeurpersoCom/qwentts.cpp.git",
+  "commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+  "binary_sha256": "a744bb22f4bdb83410b4bcacec7e47076029a0d1637cddec6bef9185a4607d0c",
+  "models": {
+    "qwen-talker-1.7b-voicedesign-Q8_0.gguf": "575610ab1ddcca4dca6bd9a64bcd859d93bbad8764f9cab24e1dbc0c51f62276",
+    "qwen-tokenizer-12hz-Q8_0.gguf": "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+  },
+  "revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+  "backend": "CPU",
+  "model_license": "Apache-2.0",
+  "engine_license": "MIT",
+  "paid_api": false
+}

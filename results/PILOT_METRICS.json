@@ -1,0 +1,12 @@
+{
+  "duration_s": 3.84,
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_peak": 0.6286499500274658,
+  "clipping_samples": 0,
+  "sha256": "51ab10f5c4e9a3e5030f96bea4f6445538dfea9dbccbd9f3011216a43a80fc87",
+  "id": "A01",
+  "seed": 4197,
+  "elapsed_s": 17.698562656999997,
+  "script": "오늘도 당신에게 따뜻한 기억으로 남기를 바랍니다."
+}
