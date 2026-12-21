@@ -1,0 +1,105 @@
+{
+  "user_selected": "R06 comparison 2 segmented narration",
+  "status": "R07 candidate, adoption requires listening and measured improvement",
+  "unchanged_s02_pcm": true,
+  "unchanged_s02_samples": 119040,
+  "r06_selected_sha256": "f1f0f728a91994a49e53faa05ec1c7f5b722a9b8649966ecb0122608851939e2",
+  "reference_sha256": "fa819c187e84a1caa0d1f075832ffc11612ba93d56ac084c0c5ca754dad8a1b9",
+  "r05_selected_sha256": "7401059ab765fd7b1bbbe71f5e6fbb1157e9f705360393651ddde62c2b47083f",
+  "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+  "models": {
+    "qwen-talker-1.7b-base-Q8_0.gguf": "4b9a33a236908dd9435a42f7a396e38038329d053b704342a6413c08544c4fda",
+    "qwen-tokenizer-12hz-Q8_0.gguf": "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+  },
+  "revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+  "device": "CPU",
+  "script": "상주시의 오래된 골목에서 작은 빛을 발견했습니다. 이천이십육년 십이월, 첫눈이 내리던 날이었어요. 꽃잎처럼 흩어진 기억도 언젠가는 따뜻한 추억이 되겠지요.",
+  "changed_parameter": "temperature 0.72 to 0.60; same text, seed 5281, sub-temp 0.8",
+  "candidates": [
+    {
+      "duration_s": 5.6,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.5776926279067993,
+      "clipping_samples": 0,
+      "sha256": "c7007f11c3410d05870f7d8371aa8ea79086e457c39ce6094e84f38625448d0d",
+      "name": "S01_R07",
+      "text": "상주시의 오래된 골목에서 작은 빛을 발견했습니다.",
+      "temp": 0.6,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "elapsed_s": 37.38705341299999
+    },
+    {
+      "duration_s": 4.96,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 0.6559340953826904,
+      "clipping_samples": 0,
+      "sha256": "b1b3755c0b581231cfd59773b433028c2474b536f38bfb85413e66b10f34eca7",
+      "name": "S03_R07",
+      "text": "꽃잎처럼 흩어진 기억도 언젠가는 따뜻한 추억이 되겠지요.",
+      "temp": 0.6,
+      "sub_temp": 0.8,
+      "seed": 5281,
+      "elapsed_s": 35.256864116999964
+    }
+  ],
+  "integrated": {
+    "duration_s": 16.42,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak": 0.6559340953826904,
+    "clipping_samples": 0,
+    "sha256": "07b94d25ca2a125d33e640df78da08e0c102393a6e24dcb9e76ed27825600309"
+  },
+  "comparisons": [
+    {
+      "wav": {
+        "duration_s": 16.26,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak": 0.5121064186096191,
+        "clipping_samples": 0,
+        "sha256": "ddb039287d88c0bcf6530c6b0f888d61b43fc1791355978edbd79c3cd0ce1c30"
+      },
+      "loudness": {
+        "input_i": "-19.99",
+        "input_tp": "-5.81",
+        "input_lra": "9.80",
+        "input_thresh": "-30.95",
+        "output_i": "-20.52",
+        "output_tp": "-6.97",
+        "output_lra": "6.40",
+        "output_thresh": "-31.45",
+        "normalization_type": "dynamic",
+        "target_offset": "0.52"
+      }
+    },
+    {
+      "wav": {
+        "duration_s": 16.42,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak": 0.5033385753631592,
+        "clipping_samples": 0,
+        "sha256": "744a6b07f951d76642bbd44a08a8536f1edfd388144c747dc86d7622cc9d5a1b"
+      },
+      "loudness": {
+        "input_i": "-20.00",
+        "input_tp": "-5.96",
+        "input_lra": "7.90",
+        "input_thresh": "-30.89",
+        "output_i": "-20.45",
+        "output_tp": "-6.97",
+        "output_lra": "6.20",
+        "output_thresh": "-31.34",
+        "normalization_type": "dynamic",
+        "target_offset": "0.45"
+      }
+    }
+  ],
+  "target_lufs": -20,
+  "rights": "research only; no MASTER",
+  "paid_api_used": false
+}
