@@ -15,7 +15,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install CPU-only dependencies
-        run: python -m pip install numpy==1.26.4 scipy==1.15.3 praat-parselmouth==0.4.6 faster-whisper==1.1.1
+        run: python -m pip install numpy==1.26.4 scipy==1.15.3 praat-parselmouth==0.4.6 faster-whisper==1.1.1 requests==2.32.5
       - name: Actual QC and independent synthesis
         run: python voice_qc_v4/run_v4.py
       - name: Preserve test evidence
