@@ -1,0 +1,36 @@
+name: Voice QC V3 pitch tier re-synthesis
+on:
+  push:
+    branches: [voice-qc-v3-test]
+    paths: [.github/workflows/voice-qc-v3.yml]
+permissions:
+  contents: write
+jobs:
+  actual-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      HF_HUB_DISABLE_XET: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install free CPU signal processing and ASR
+        run: |
+          python3 -m venv /tmp/v3
+          /tmp/v3/bin/pip -q install praat-parselmouth==0.4.6 faster-whisper==1.1.1 requests==2.32.5 scipy==1.15.3
+      - name: Actual pitch tier re-synthesis and recheck
+        run: /tmp/v3/bin/python -u voice_qc_v3/run_v3.py
+      - name: Save evidence
+        if: always()
+        run: |
+          set -euo pipefail
+          test -s voice_qc_v3_results/REPORT.json
+          python3 - <<'PY'
+          import pathlib,json,hashlib
+          p=pathlib.Path('voice_qc_v3_results')
+          (p/'MANIFEST.json').write_text(json.dumps({x.name:hashlib.sha256(x.read_bytes()).hexdigest() for x in sorted(p.iterdir()) if x.is_file() and x.name!='MANIFEST.json'},indent=2))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add voice_qc_v3_results
+          git commit -m 'Save V3 pitch tier actual re-synthesis evidence'
+          git push origin HEAD:refs/heads/voice-qc-v3-test
