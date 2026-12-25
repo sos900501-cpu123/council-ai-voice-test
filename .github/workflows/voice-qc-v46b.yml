@@ -1,0 +1,34 @@
+name: Voice QC V4.6B supplemental large-v3
+on:
+  push:
+    branches: [voice-qc-v46-test]
+    paths: ['.github/workflows/voice-qc-v46b.yml']
+permissions:
+  contents: write
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scipy==1.15.3 praat-parselmouth==0.4.6 faster-whisper==1.1.1 requests==2.32.5
+      - run: python voice_qc_v46/run_v46b.py
+      - name: Preserve evidence
+        if: always()
+        run: |
+          if [ -d voice_qc_v46b_results ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add voice_qc_v46b_results
+            git diff --cached --quiet || git commit -m 'V4.6B supplemental actual evidence'
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-qc-v46b-evidence
+          path: voice_qc_v46b_results
+          retention-days: 7
