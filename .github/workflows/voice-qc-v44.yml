@@ -1,0 +1,34 @@
+name: Voice QC V4.4 sustained register
+on:
+  push:
+    branches: [voice-qc-v44-test]
+    paths: ['.github/workflows/voice-qc-v44.yml']
+permissions:
+  contents: write
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scipy==1.15.3 praat-parselmouth==0.4.6 faster-whisper==1.1.1 requests==2.32.5
+      - run: python voice_qc_v44/run_v44.py
+      - name: Preserve evidence
+        if: always()
+        run: |
+          if [ -d voice_qc_v44_results ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add voice_qc_v44_results
+            git diff --cached --quiet || git commit -m 'V4.4 actual sustained register QC evidence'
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-qc-v44-evidence
+          path: voice_qc_v44_results
+          retention-days: 7
