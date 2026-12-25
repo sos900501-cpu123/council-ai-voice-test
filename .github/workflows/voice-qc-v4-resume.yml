@@ -1,0 +1,57 @@
+name: V4 Resume Independent QC
+on:
+  push:
+    branches: [voice-qc-v4-test]
+    paths: ['.github/workflows/voice-qc-v4-resume.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==1.26.4 scipy==1.15.3 faster-whisper==1.1.1 requests==2.32.5
+      - name: Recover existing synthesis and inspect without modification
+        run: |
+          mkdir -p voice_qc_v4_resume_results
+          python - <<'PY'
+          import sys,json,wave,numpy as np
+          from pathlib import Path
+          from scipy.signal import resample_poly
+          from faster_whisper import WhisperModel
+          sys.path.insert(0,'voice_qc_v2')
+          from voice_qc import sha,profile,inspect,normalize,edit
+          root=Path('voice_qc_v4_results')
+          raw=root/'INDEPENDENT_RAW.wav';ref=root/'CONTROL_OUTPUT.wav'
+          expected='저녁 노을이 지는 길을 천천히 걸었습니다. 오래도록 기억하고 싶은 순간이었지요.'
+          assert sha(raw)=='fbb2c3fe012bd158acb8a8b2cc717332d76a01d6203905f65b92299e46106a23'
+          assert sha(ref)=='9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3'
+          prof=profile(ref)
+          m=inspect(raw,prof)
+          with wave.open(str(raw),'rb') as w:
+              assert (w.getnchannels(),w.getsampwidth(),w.getframerate())==(1,3,24000)
+              frames=w.getnframes()
+              b=np.frombuffer(w.readframes(frames),dtype=np.uint8).reshape(-1,3).astype(np.int32)
+          pcm=(b[:,0]|(b[:,1]<<8)|(b[:,2]<<16))
+          pcm=(pcm^0x800000)-0x800000
+          audio=resample_poly(pcm.astype(np.float32)/8388608,2,3).astype(np.float32)
+          model=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=4)
+          segments,_=model.transcribe(audio,language='ko',beam_size=5,condition_on_previous_text=False)
+          tr=' '.join(s.text for s in segments)
+          a,z=normalize(expected),normalize(tr)
+          errors=edit(a,z)
+          report={'scope':'resume only; existing fresh TTS WAV, not regenerated; independent test not corrected','source_run':51093353301,'profile':prof,'pitch':m,'wav':{'frames':frames,'sample_rate':24000,'channels':1,'bit_depth':24,'duration_s':frames/24000},'expected':expected,'transcript':tr,'characters':len(a),'edit_distance':errors,'cer':errors/len(a),'decision':'HOLD' if m.get('pitch_review',True) or errors else 'acoustic_and_ASR_screen_pass_only','source_unchanged':sha(raw)==m['sha256'],'identity_listening':'HOLD','commercial_rights':'HOLD','paid_api_used':False}
+          Path('voice_qc_v4_resume_results/REPORT.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - name: Save evidence
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add voice_qc_v4_resume_results/REPORT.json
+          git commit -m "V4 independent existing WAV QC evidence [skip ci]"
+          git push origin HEAD:voice-qc-v4-test
