@@ -1,0 +1,86 @@
+{
+  "scope": "resume only; existing fresh TTS WAV, not regenerated; independent test not corrected",
+  "source_run": 51093353301,
+  "profile": {
+    "status": "measured",
+    "voiced_frames": 236,
+    "median_hz": 190.28,
+    "mean_hz": 187.36,
+    "p10_hz": 144.39,
+    "p90_hz": 229.22,
+    "spread_st": 8.002,
+    "voiced_fraction": 0.497,
+    "version": "1.0.0",
+    "reference_sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "upper_hz": 249.97,
+    "lower_hz": 132.41,
+    "calibration_seconds": 4.8,
+    "policy": "review only; upper/lower reference quantile plus 1.5 semitones; minimum 8 percentage-point excess; human approval required",
+    "reference_high_pct": 8.05,
+    "reference_low_pct": 0.0
+  },
+  "pitch": {
+    "file": "INDEPENDENT_RAW.wav",
+    "sha256": "fbb2c3fe012bd158acb8a8b2cc717332d76a01d6203905f65b92299e46106a23",
+    "start_s": 0,
+    "end_s": 7.2,
+    "duration_s": 7.2,
+    "peak": 0.720135,
+    "clip_samples": 0,
+    "status": "measured",
+    "voiced_frames": 329,
+    "median_hz": 227.34,
+    "mean_hz": 231.96,
+    "p10_hz": 172.82,
+    "p90_hz": 295.5,
+    "spread_st": 9.287,
+    "voiced_fraction": 0.46,
+    "upper_hz": 249.97,
+    "lower_hz": 132.41,
+    "median_offset_st": 3.081,
+    "high_pct": 34.95,
+    "low_pct": 0.0,
+    "high_intervals": [
+      {
+        "start_s": 1.887,
+        "end_s": 2.247,
+        "flagged_voiced_s": 0.29
+      },
+      {
+        "start_s": 4.147,
+        "end_s": 4.457,
+        "flagged_voiced_s": 0.18
+      },
+      {
+        "start_s": 4.697,
+        "end_s": 5.107,
+        "flagged_voiced_s": 0.29
+      },
+      {
+        "start_s": 5.268,
+        "end_s": 5.747,
+        "flagged_voiced_s": 0.39
+      }
+    ],
+    "low_intervals": [],
+    "jump_pct": 7.41,
+    "pitch_review": true
+  },
+  "wav": {
+    "frames": 172800,
+    "sample_rate": 24000,
+    "channels": 1,
+    "bit_depth": 24,
+    "duration_s": 7.2
+  },
+  "expected": "저녁 노을이 지는 길을 천천히 걸었습니다. 오래도록 기억하고 싶은 순간이었지요.",
+  "transcript": " 저녁 노을이 지는 길을 천천히 걸었습니다.  오래도록 기억하고 싶은 순간이었지요.",
+  "characters": 33,
+  "edit_distance": 0,
+  "cer": 0.0,
+  "decision": "HOLD",
+  "source_unchanged": true,
+  "identity_listening": "HOLD",
+  "commercial_rights": "HOLD",
+  "paid_api_used": false
+}
