@@ -1,0 +1,398 @@
+{
+  "scope": "V4.2 research; no MASTER; long reference conditioning, not direct pitch command",
+  "previous_report_sha256": "ff2708c18b9d9c32693ff817cb7b83f05ae049336ee3050030a92297ca675c47",
+  "settings": {
+    "seed": 5290,
+    "temp": 0.72,
+    "sub_temp": 0.8,
+    "models": {
+      "qwen-talker-1.7b-base-BF16.gguf": "7f4567113f3aa07e842fac6d17a10a98cf3d0068c0871ac245ac9befc63affa5",
+      "qwen-tokenizer-12hz-BF16.gguf": "cc04d7352ff4cb339435cdccf59cf38e6e92f3cf789bc94a6a1b467093bafa18"
+    },
+    "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153"
+  },
+  "old_profile": {
+    "status": "measured",
+    "voiced_frames": 236,
+    "median_hz": 190.28,
+    "mean_hz": 187.36,
+    "p10_hz": 144.39,
+    "p90_hz": 229.22,
+    "spread_st": 8.002,
+    "voiced_fraction": 0.497,
+    "version": "1.0.0",
+    "reference_sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "upper_hz": 249.97,
+    "lower_hz": 132.41,
+    "calibration_seconds": 4.8,
+    "policy": "review only; upper/lower reference quantile plus 1.5 semitones; minimum 8 percentage-point excess; human approval required",
+    "reference_high_pct": 8.05,
+    "reference_low_pct": 0.0
+  },
+  "multi_profile": {
+    "status": "measured",
+    "median_hz": 185.55,
+    "mean_hz": 189.0,
+    "p10_hz": 150.75,
+    "p90_hz": 236.09,
+    "spread_st": 7.766,
+    "version": "4.1 equal-utterance quantile pool",
+    "upper_hz": 257.46,
+    "lower_hz": 138.24,
+    "calibration_sources": 4,
+    "actual_voiced_frames": 1146,
+    "calibration_seconds": 23.66,
+    "reference_high_pct": 3.98,
+    "reference_low_pct": 1.87,
+    "voiced_frames_weighted_grid": 804
+  },
+  "refs": [
+    {
+      "type": "BF16 same voice composite; first sentence exact slice + selected anchor exact PCM",
+      "cut_s": 4.36,
+      "boundary_abs_peak": 5.733966827392578e-05,
+      "measurement": {
+        "audio": {
+          "duration_s": 9.16,
+          "sample_rate": 24000,
+          "channels": 1,
+          "bit_depth": 24,
+          "frames": 219840,
+          "peak": 0.7071499824523926,
+          "clipping_samples": 0,
+          "sha256": "cfc0ec90564110855262b8095ccf1b2ab766df538641713fd6b971186d6f0499"
+        },
+        "text": "우리는 때로 소중한 순간을 너무 쉽게 지나칩니다. 곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요.",
+        "transcript": " 우리는 때로 소중한 순간을 너무 쉽게 지나칩니다.  곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+        "errors": 0,
+        "chars": 42,
+        "old": {
+          "file": "LONG_BF16_REFERENCE.wav",
+          "sha256": "cfc0ec90564110855262b8095ccf1b2ab766df538641713fd6b971186d6f0499",
+          "start_s": 0,
+          "end_s": 9.16,
+          "duration_s": 9.16,
+          "peak": 0.70715,
+          "clip_samples": 0,
+          "status": "measured",
+          "voiced_frames": 446,
+          "median_hz": 189.09,
+          "mean_hz": 190.94,
+          "p10_hz": 148.46,
+          "p90_hz": 247.78,
+          "spread_st": 8.868,
+          "voiced_fraction": 0.49,
+          "upper_hz": 249.97,
+          "lower_hz": 132.41,
+          "median_offset_st": -0.109,
+          "high_pct": 8.97,
+          "low_pct": 0.0,
+          "high_intervals": [
+            {
+              "start_s": 0.988,
+              "end_s": 1.198,
+              "flagged_voiced_s": 0.15
+            },
+            {
+              "start_s": 6.968,
+              "end_s": 7.157,
+              "flagged_voiced_s": 0.19
+            }
+          ],
+          "low_intervals": [],
+          "jump_pct": 0.0,
+          "pitch_review": false
+        },
+        "multi": {
+          "file": "LONG_BF16_REFERENCE.wav",
+          "sha256": "cfc0ec90564110855262b8095ccf1b2ab766df538641713fd6b971186d6f0499",
+          "start_s": 0,
+          "end_s": 9.16,
+          "duration_s": 9.16,
+          "peak": 0.70715,
+          "clip_samples": 0,
+          "status": "measured",
+          "voiced_frames": 446,
+          "median_hz": 189.09,
+          "mean_hz": 190.94,
+          "p10_hz": 148.46,
+          "p90_hz": 247.78,
+          "spread_st": 8.868,
+          "voiced_fraction": 0.49,
+          "upper_hz": 257.46,
+          "lower_hz": 138.24,
+          "median_offset_st": 0.327,
+          "high_pct": 5.61,
+          "low_pct": 0.45,
+          "high_intervals": [],
+          "low_intervals": [],
+          "jump_pct": 0.0,
+          "pitch_review": false
+        }
+      },
+      "pass": true,
+      "source_precision": "BF16"
+    }
+  ],
+  "stages": {
+    "DEV": {
+      "generation": {
+        "duration_s": 7.28,
+        "sample_rate": 24000,
+        "channels": 1,
+        "bit_depth": 24,
+        "frames": 174720,
+        "peak": 0.7187278270721436,
+        "clipping_samples": 0,
+        "sha256": "7cfef304c149b50c98bc272661c2671f8767f5ace43f49aa51c49f4ee0a29bf3",
+        "text": "저녁 노을이 지는 길을 천천히 걸었습니다. 오래도록 기억하고 싶은 순간이었지요.",
+        "seed": 5290,
+        "temp": 0.72,
+        "sub_temp": 0.8,
+        "anchor_sha256": "cfc0ec90564110855262b8095ccf1b2ab766df538641713fd6b971186d6f0499",
+        "elapsed_s": 56.047216617000004
+      },
+      "measurement": {
+        "audio": {
+          "duration_s": 7.28,
+          "sample_rate": 24000,
+          "channels": 1,
+          "bit_depth": 24,
+          "frames": 174720,
+          "peak": 0.7187278270721436,
+          "clipping_samples": 0,
+          "sha256": "7cfef304c149b50c98bc272661c2671f8767f5ace43f49aa51c49f4ee0a29bf3"
+        },
+        "text": "저녁 노을이 지는 길을 천천히 걸었습니다. 오래도록 기억하고 싶은 순간이었지요.",
+        "transcript": " 저녁 노을이 지는 길을 천천히 걸었습니다.  올해도록 기억하고 싶은 순간이었지요.",
+        "errors": 2,
+        "chars": 33,
+        "old": {
+          "file": "DEV_LONGREF.wav",
+          "sha256": "7cfef304c149b50c98bc272661c2671f8767f5ace43f49aa51c49f4ee0a29bf3",
+          "start_s": 0,
+          "end_s": 7.28,
+          "duration_s": 7.28,
+          "peak": 0.718728,
+          "clip_samples": 0,
+          "status": "measured",
+          "voiced_frames": 328,
+          "median_hz": 222.04,
+          "mean_hz": 229.04,
+          "p10_hz": 176.94,
+          "p90_hz": 289.1,
+          "spread_st": 8.5,
+          "voiced_fraction": 0.454,
+          "upper_hz": 249.97,
+          "lower_hz": 132.41,
+          "median_offset_st": 2.672,
+          "high_pct": 31.1,
+          "low_pct": 0.0,
+          "high_intervals": [
+            {
+              "start_s": 1.857,
+              "end_s": 2.237,
+              "flagged_voiced_s": 0.31
+            },
+            {
+              "start_s": 4.357,
+              "end_s": 4.487,
+              "flagged_voiced_s": 0.13
+            },
+            {
+              "start_s": 4.718,
+              "end_s": 4.967,
+              "flagged_voiced_s": 0.15
+            },
+            {
+              "start_s": 5.277,
+              "end_s": 5.768,
+              "flagged_voiced_s": 0.4
+            }
+          ],
+          "low_intervals": [],
+          "jump_pct": 9.05,
+          "pitch_review": true
+        },
+        "multi": {
+          "file": "DEV_LONGREF.wav",
+          "sha256": "7cfef304c149b50c98bc272661c2671f8767f5ace43f49aa51c49f4ee0a29bf3",
+          "start_s": 0,
+          "end_s": 7.28,
+          "duration_s": 7.28,
+          "peak": 0.718728,
+          "clip_samples": 0,
+          "status": "measured",
+          "voiced_frames": 328,
+          "median_hz": 222.04,
+          "mean_hz": 229.04,
+          "p10_hz": 176.94,
+          "p90_hz": 289.1,
+          "spread_st": 8.5,
+          "voiced_fraction": 0.454,
+          "upper_hz": 257.46,
+          "lower_hz": 138.24,
+          "median_offset_st": 3.108,
+          "high_pct": 28.96,
+          "low_pct": 0.91,
+          "high_intervals": [
+            {
+              "start_s": 1.857,
+              "end_s": 2.237,
+              "flagged_voiced_s": 0.31
+            },
+            {
+              "start_s": 4.728,
+              "end_s": 4.967,
+              "flagged_voiced_s": 0.14
+            },
+            {
+              "start_s": 5.277,
+              "end_s": 5.757,
+              "flagged_voiced_s": 0.39
+            }
+          ],
+          "low_intervals": [],
+          "jump_pct": 9.05,
+          "pitch_review": true
+        }
+      },
+      "checks": {
+        "dual_screen": false,
+        "spread_preserved": true,
+        "jump_bounded": true,
+        "high_reduction_5pp": false,
+        "duration_ratio_ok": true
+      },
+      "decision": "HOLD"
+    },
+    "HOLDOUT": {
+      "decision": "HOLD not generated; development gate failed"
+    }
+  },
+  "protected": {
+    "r11_results/BF16_PHONETIC.wav": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "voice_qc_v4_results/INDEPENDENT_RAW.wav": "fbb2c3fe012bd158acb8a8b2cc717332d76a01d6203905f65b92299e46106a23",
+    "r12_results/S03_BF16.wav": "cbd517bf741cb42bdce8a2166459865c4806d49e5ae5db26bca222b61d9710b7",
+    "r12_results/S04_BF16.wav": "35e1ffe255c5390b835d9f64899c83707d9736f7844dd650fa302dff31ad9b9c",
+    "r08_results/S01.wav": "a9f31c9d4c630904fcf00f4d11de2fea6396366540f7ad03f1bb5e5162a0199c",
+    "r08_results/S06.wav": "72a54e12566d2d0070ca2910d715366803d1915c7644169e0369f899ddc2fa9d",
+    "voice_qc_v41_results/REPORT.json": "ff2708c18b9d9c32693ff817cb7b83f05ae049336ee3050030a92297ca675c47"
+  },
+  "frozen_gates": {
+    "reference": "exact ASR; both pitch gates; no clipping; primary BF16 coherent composite, fallback existing R08 S01 only if reference screen fails (Q8 origin documented)",
+    "development": "same old baseline text & settings, one TTS only; exact ASR; both pitch gates; >=5pp reduction old high; duration 0.65..1.45; spread >=55% old; jump <=baseline+2pp; no clipping",
+    "holdout": "one fresh full paragraph only if development passes; same reference/settings; exact ASR, both pitch gates, spread, no clip, jump <= development baseline+2pp; no correction"
+  },
+  "paid_api_used": false,
+  "chosen_reference": {
+    "path": "voice_qc_v42_results/LONG_BF16_REFERENCE.wav",
+    "sha256": "cfc0ec90564110855262b8095ccf1b2ab766df538641713fd6b971186d6f0499",
+    "text": "우리는 때로 소중한 순간을 너무 쉽게 지나칩니다. 곁에 있는 사람의 따뜻한 말 한마디도 잊고 살아가지요."
+  },
+  "development_baseline": {
+    "audio": {
+      "duration_s": 7.2,
+      "sample_rate": 24000,
+      "channels": 1,
+      "bit_depth": 24,
+      "frames": 172800,
+      "peak": 0.7201348543167114,
+      "clipping_samples": 0,
+      "sha256": "fbb2c3fe012bd158acb8a8b2cc717332d76a01d6203905f65b92299e46106a23"
+    },
+    "text": "저녁 노을이 지는 길을 천천히 걸었습니다. 오래도록 기억하고 싶은 순간이었지요.",
+    "transcript": " 저녁 노을이 지는 길을 천천히 걸었습니다.  오래도록 기억하고 싶은 순간이었지요.",
+    "errors": 0,
+    "chars": 33,
+    "old": {
+      "file": "INDEPENDENT_RAW.wav",
+      "sha256": "fbb2c3fe012bd158acb8a8b2cc717332d76a01d6203905f65b92299e46106a23",
+      "start_s": 0,
+      "end_s": 7.2,
+      "duration_s": 7.2,
+      "peak": 0.720135,
+      "clip_samples": 0,
+      "status": "measured",
+      "voiced_frames": 329,
+      "median_hz": 227.34,
+      "mean_hz": 231.96,
+      "p10_hz": 172.82,
+      "p90_hz": 295.5,
+      "spread_st": 9.287,
+      "voiced_fraction": 0.46,
+      "upper_hz": 249.97,
+      "lower_hz": 132.41,
+      "median_offset_st": 3.081,
+      "high_pct": 34.95,
+      "low_pct": 0.0,
+      "high_intervals": [
+        {
+          "start_s": 1.887,
+          "end_s": 2.247,
+          "flagged_voiced_s": 0.29
+        },
+        {
+          "start_s": 4.147,
+          "end_s": 4.457,
+          "flagged_voiced_s": 0.18
+        },
+        {
+          "start_s": 4.697,
+          "end_s": 5.107,
+          "flagged_voiced_s": 0.29
+        },
+        {
+          "start_s": 5.268,
+          "end_s": 5.747,
+          "flagged_voiced_s": 0.39
+        }
+      ],
+      "low_intervals": [],
+      "jump_pct": 7.41,
+      "pitch_review": true
+    },
+    "multi": {
+      "file": "INDEPENDENT_RAW.wav",
+      "sha256": "fbb2c3fe012bd158acb8a8b2cc717332d76a01d6203905f65b92299e46106a23",
+      "start_s": 0,
+      "end_s": 7.2,
+      "duration_s": 7.2,
+      "peak": 0.720135,
+      "clip_samples": 0,
+      "status": "measured",
+      "voiced_frames": 329,
+      "median_hz": 227.34,
+      "mean_hz": 231.96,
+      "p10_hz": 172.82,
+      "p90_hz": 295.5,
+      "spread_st": 9.287,
+      "voiced_fraction": 0.46,
+      "upper_hz": 257.46,
+      "lower_hz": 138.24,
+      "median_offset_st": 3.517,
+      "high_pct": 31.61,
+      "low_pct": 1.22,
+      "high_intervals": [
+        {
+          "start_s": 1.887,
+          "end_s": 2.247,
+          "flagged_voiced_s": 0.29
+        },
+        {
+          "start_s": 4.718,
+          "end_s": 5.098,
+          "flagged_voiced_s": 0.26
+        },
+        {
+          "start_s": 5.268,
+          "end_s": 5.747,
+          "flagged_voiced_s": 0.39
+        }
+      ],
+      "low_intervals": [],
+      "jump_pct": 7.41,
+      "pitch_review": true
+    }
+  }
+}
