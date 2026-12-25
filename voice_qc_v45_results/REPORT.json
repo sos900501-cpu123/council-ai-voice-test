@@ -1,0 +1,199 @@
+{
+  "scope": "fresh actual same-anchor TTS then frozen V4.4 QC; no MASTER",
+  "settings": {
+    "seed": 5290,
+    "temp": 0.72,
+    "sub_temp": 0.8,
+    "models": {
+      "qwen-talker-1.7b-base-BF16.gguf": "7f4567113f3aa07e842fac6d17a10a98cf3d0068c0871ac245ac9befc63affa5",
+      "qwen-tokenizer-12hz-BF16.gguf": "cc04d7352ff4cb339435cdccf59cf38e6e92f3cf789bc94a6a1b467093bafa18"
+    },
+    "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153"
+  },
+  "policy": {
+    "slopes": [
+      0.45,
+      0.2
+    ],
+    "max_down_st": 4.5,
+    "merge_gap_s": 0.12,
+    "pad_s": 0.08,
+    "fade_s": 0.05,
+    "min_high_improvement_pp": 5,
+    "max_jump_regression_pp": 2,
+    "min_spread_ratio": 0.55,
+    "max_candidates": 2,
+    "sustained_min_voiced_s": 0.12,
+    "sustained_gap_s": 0.05,
+    "sustained_threshold_st": 1.5,
+    "mask_max_fraction": 0.6
+  },
+  "profiles": [
+    {
+      "status": "measured",
+      "voiced_frames": 236,
+      "median_hz": 190.28,
+      "mean_hz": 187.36,
+      "p10_hz": 144.39,
+      "p90_hz": 229.22,
+      "spread_st": 8.002,
+      "voiced_fraction": 0.497,
+      "version": "1.0.0",
+      "reference_sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+      "upper_hz": 249.97,
+      "lower_hz": 132.41,
+      "calibration_seconds": 4.8,
+      "policy": "review only; upper/lower reference quantile plus 1.5 semitones; minimum 8 percentage-point excess; human approval required",
+      "reference_high_pct": 8.05,
+      "reference_low_pct": 0.0
+    },
+    {
+      "status": "measured",
+      "median_hz": 185.55,
+      "mean_hz": 189.0,
+      "p10_hz": 150.75,
+      "p90_hz": 236.09,
+      "spread_st": 7.766,
+      "version": "4.1 equal-utterance quantile pool",
+      "upper_hz": 257.46,
+      "lower_hz": 138.24,
+      "calibration_sources": 4,
+      "actual_voiced_frames": 1146,
+      "calibration_seconds": 23.66,
+      "reference_high_pct": 3.98,
+      "reference_low_pct": 1.87,
+      "voiced_frames_weighted_grid": 804
+    }
+  ],
+  "protected": {
+    "r11_results/BF16_PHONETIC.wav": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "voice_qc_v41_results/REPORT.json": "ff2708c18b9d9c32693ff817cb7b83f05ae049336ee3050030a92297ca675c47",
+    "voice_qc_v44/engine.py": "899957f61424a734fd3891964f90e2919f1d0d84c07fcc80541cab08438c3b15",
+    "voice_qc_v44_results/REPORT.json": "c4d72d7896336e1da924572424149a9c34d0129aae1b71f3968438a93248e671"
+  },
+  "texts": {
+    "SHORT": "비가 그친 뒤 작은 정원에 햇살이 비쳤습니다. 잎사귀에 맺힌 물방울이 조용히 빛났습니다.",
+    "LONG": "새벽이 지나고 마을에 아침이 찾아왔습니다. 작은 가게의 문이 열리고 골목을 걷는 사람들이 하나둘 늘어났습니다. 오래된 나무 아래에는 벤치가 놓여 있었습니다. 누군가 잠시 앉아 따뜻한 차를 마시며 지나가는 풍경을 바라보았습니다. 우리는 바쁜 하루 속에서도 이런 평범한 순간을 만납니다. 가끔은 걸음을 멈추고 주변의 소리에 귀를 기울여 보세요. 익숙한 길에서도 미처 보지 못한 작은 기쁨을 발견할 수 있습니다. 오늘의 기억은 언젠가 우리에게 잔잔한 위로가 될 것입니다."
+  },
+  "stages": {
+    "SHORT": {
+      "generation": {
+        "elapsed_s": 34.17815550399999,
+        "duration_s": 7.84,
+        "raw_sha256": "ed0641cbb4a685f562b2ff357af63a7eab5a5b0da2b51e57cbd967dca9b8d0fa",
+        "peak": 0.564128041267395
+      },
+      "duration_target_pass": true,
+      "qc": {
+        "source_sha256": "ed0641cbb4a685f562b2ff357af63a7eab5a5b0da2b51e57cbd967dca9b8d0fa",
+        "source": "SHORT_RAW.wav",
+        "expected": "비가 그친 뒤 작은 정원에 햇살이 비쳤습니다. 잎사귀에 맺힌 물방울이 조용히 빛났습니다.",
+        "baseline_transcript": " 비가 그친 뒤 자든 정원의 햇살이 비쳤습니다.  입사 뒤에 맺힌 물방울이 조용히 빛났습니다.",
+        "baseline_errors": 5,
+        "chars": 36,
+        "baseline": [
+          {
+            "file": "SHORT_RAW.wav",
+            "sha256": "ed0641cbb4a685f562b2ff357af63a7eab5a5b0da2b51e57cbd967dca9b8d0fa",
+            "start_s": 0,
+            "end_s": 7.84,
+            "duration_s": 7.84,
+            "peak": 0.564128,
+            "clip_samples": 0,
+            "status": "measured",
+            "voiced_frames": 362,
+            "median_hz": 209.99,
+            "mean_hz": 214.56,
+            "p10_hz": 174.57,
+            "p90_hz": 266.95,
+            "spread_st": 7.353,
+            "voiced_fraction": 0.465,
+            "upper_hz": 249.97,
+            "lower_hz": 132.41,
+            "median_offset_st": 1.706,
+            "high_pct": 20.99,
+            "low_pct": 0.55,
+            "high_intervals": [
+              {
+                "start_s": 1.548,
+                "end_s": 1.738,
+                "flagged_voiced_s": 0.16
+              },
+              {
+                "start_s": 4.388,
+                "end_s": 4.717,
+                "flagged_voiced_s": 0.29
+              }
+            ],
+            "low_intervals": [],
+            "jump_pct": 10.0,
+            "pitch_review": true
+          },
+          {
+            "file": "SHORT_RAW.wav",
+            "sha256": "ed0641cbb4a685f562b2ff357af63a7eab5a5b0da2b51e57cbd967dca9b8d0fa",
+            "start_s": 0,
+            "end_s": 7.84,
+            "duration_s": 7.84,
+            "peak": 0.564128,
+            "clip_samples": 0,
+            "status": "measured",
+            "voiced_frames": 362,
+            "median_hz": 209.99,
+            "mean_hz": 214.56,
+            "p10_hz": 174.57,
+            "p90_hz": 266.95,
+            "spread_st": 7.353,
+            "voiced_fraction": 0.465,
+            "upper_hz": 257.46,
+            "lower_hz": 138.24,
+            "median_offset_st": 2.142,
+            "high_pct": 16.3,
+            "low_pct": 1.66,
+            "high_intervals": [
+              {
+                "start_s": 4.388,
+                "end_s": 4.717,
+                "flagged_voiced_s": 0.28
+              }
+            ],
+            "low_intervals": [],
+            "jump_pct": 10.0,
+            "pitch_review": true
+          }
+        ],
+        "policy": {
+          "slopes": [
+            0.45,
+            0.2
+          ],
+          "max_down_st": 4.5,
+          "merge_gap_s": 0.12,
+          "pad_s": 0.08,
+          "fade_s": 0.05,
+          "min_high_improvement_pp": 5,
+          "max_jump_regression_pp": 2,
+          "min_spread_ratio": 0.55,
+          "max_candidates": 2,
+          "sustained_min_voiced_s": 0.12,
+          "sustained_gap_s": 0.05,
+          "sustained_threshold_st": 1.5,
+          "mask_max_fraction": 0.6
+        },
+        "candidates": [],
+        "reason": "baseline ASR nonzero; pitch-only correction cannot guarantee pronunciation",
+        "selected": null,
+        "output_sha256": "ed0641cbb4a685f562b2ff357af63a7eab5a5b0da2b51e57cbd967dca9b8d0fa",
+        "source_unchanged": true,
+        "output_matches_source": true,
+        "decision": "ORIGINAL_RETAINED"
+      },
+      "technical_pass": false,
+      "sustained_triggered": false
+    },
+    "LONG": {
+      "decision": "HOLD short acceptance gate failed; no long TTS"
+    }
+  },
+  "paid_api_used": false
+}
