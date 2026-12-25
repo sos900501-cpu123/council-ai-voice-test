@@ -1,0 +1,222 @@
+{
+  "scope": "V4.6B supplemental higher-capacity Whisper evidence and conditional minimal phonetic spelling trial; no MASTER",
+  "model": "Systran/faster-whisper-large-v3",
+  "large_license_card": "MIT; https://huggingface.co/Systran/faster-whisper-large-v3",
+  "protected": {
+    "r11_results/BF16_PHONETIC.wav": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "voice_qc_v41_results/REPORT.json": "ff2708c18b9d9c32693ff817cb7b83f05ae049336ee3050030a92297ca675c47",
+    "voice_qc_v44/engine.py": "899957f61424a734fd3891964f90e2919f1d0d84c07fcc80541cab08438c3b15",
+    "voice_qc_v44_results/REPORT.json": "c4d72d7896336e1da924572424149a9c34d0129aae1b71f3968438a93248e671",
+    "voice_qc_v45_results/SHORT_RAW.wav": "ed0641cbb4a685f562b2ff357af63a7eab5a5b0da2b51e57cbd967dca9b8d0fa",
+    "voice_qc_v45_results/REPORT.json": "9040285f7aff372b0ea09485688fbe92d2e2ff76c191924f3dd0459f6887cbf7",
+    "r08_results/S05.wav": "520ec88f7688b2aa69ee07d0dc7ce84f439b8bd6e046b946b3ff9896989981b5",
+    "voice_qc_v46_results/REPORT.json": "0d81ff8b5e30162e37232b48d61114f6f27ee13a026fcf883fe386463b24a804"
+  },
+  "policy": {
+    "slopes": [
+      0.45,
+      0.2
+    ],
+    "max_down_st": 4.5,
+    "merge_gap_s": 0.12,
+    "pad_s": 0.08,
+    "fade_s": 0.05,
+    "min_high_improvement_pp": 5,
+    "max_jump_regression_pp": 2,
+    "min_spread_ratio": 0.55,
+    "max_candidates": 2,
+    "sustained_min_voiced_s": 0.12,
+    "sustained_gap_s": 0.05,
+    "sustained_threshold_st": 1.5,
+    "mask_max_fraction": 0.6
+  },
+  "profiles": [
+    {
+      "status": "measured",
+      "voiced_frames": 236,
+      "median_hz": 190.28,
+      "mean_hz": 187.36,
+      "p10_hz": 144.39,
+      "p90_hz": 229.22,
+      "spread_st": 8.002,
+      "voiced_fraction": 0.497,
+      "version": "1.0.0",
+      "reference_sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+      "upper_hz": 249.97,
+      "lower_hz": 132.41,
+      "calibration_seconds": 4.8,
+      "policy": "review only; upper/lower reference quantile plus 1.5 semitones; minimum 8 percentage-point excess; human approval required",
+      "reference_high_pct": 8.05,
+      "reference_low_pct": 0.0
+    },
+    {
+      "status": "measured",
+      "median_hz": 185.55,
+      "mean_hz": 189.0,
+      "p10_hz": 150.75,
+      "p90_hz": 236.09,
+      "spread_st": 7.766,
+      "version": "4.1 equal-utterance quantile pool",
+      "upper_hz": 257.46,
+      "lower_hz": 138.24,
+      "calibration_sources": 4,
+      "actual_voiced_frames": 1146,
+      "calibration_seconds": 23.66,
+      "reference_high_pct": 3.98,
+      "reference_low_pct": 1.87,
+      "voiced_frames_weighted_grid": 804
+    }
+  ],
+  "diagnosis": {
+    "ANCHOR": {
+      "text": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+      "errors": 0,
+      "chars": 22,
+      "cer": 0.0,
+      "edits": []
+    },
+    "CONTROL_S05": {
+      "text": " 꽃잎이 떨어진 자리에도 다시 봄은 찾아옵니다.  시간이 흐르면 우리의 작은 슬픔 역시 소중한 기억이 되겠지요.",
+      "errors": 0,
+      "chars": 44,
+      "cer": 0.0,
+      "edits": []
+    },
+    "V45": {
+      "primary": {
+        "text": " 비가 그친 뒤 자든 정원의 햇살이 비쳤습니다.  입사 뒤에 맺힌 물방울이 조용히 빛났습니다.",
+        "errors": 5,
+        "chars": 36,
+        "cer": 0.1388888888888889,
+        "edits": [
+          {
+            "op": "replace",
+            "start": 5,
+            "end": 7,
+            "expected": "작은",
+            "recognized": "자든"
+          },
+          {
+            "op": "replace",
+            "start": 9,
+            "end": 10,
+            "expected": "에",
+            "recognized": "의"
+          },
+          {
+            "op": "replace",
+            "start": 18,
+            "end": 19,
+            "expected": "잎",
+            "recognized": "입"
+          },
+          {
+            "op": "replace",
+            "start": 20,
+            "end": 21,
+            "expected": "귀",
+            "recognized": "뒤"
+          }
+        ]
+      },
+      "secondary": {
+        "text": " 비가 그친 뒤 작은 정원의 햇살이 비쳤습니다.  잎사귀에 맺힌 물방울이 조용히 빛났습니다.",
+        "errors": 1,
+        "chars": 36,
+        "cer": 0.027777777777777776,
+        "edits": [
+          {
+            "op": "replace",
+            "start": 9,
+            "end": 10,
+            "expected": "에",
+            "recognized": "의"
+          }
+        ]
+      },
+      "prior_CTC": {
+        "text": "리가 그친 뒤 작은 정원 회살이 빚쳤습니입사들에 매친 불방우리 조용이 빛났습니다",
+        "errors": 13,
+        "chars": 36,
+        "cer": 0.3611111111111111,
+        "edits": [
+          {
+            "op": "replace",
+            "start": 0,
+            "end": 1,
+            "expected": "비",
+            "recognized": "리"
+          },
+          {
+            "op": "replace",
+            "start": 9,
+            "end": 11,
+            "expected": "에햇",
+            "recognized": "회"
+          },
+          {
+            "op": "replace",
+            "start": 13,
+            "end": 14,
+            "expected": "비",
+            "recognized": "빚"
+          },
+          {
+            "op": "replace",
+            "start": 17,
+            "end": 19,
+            "expected": "다잎",
+            "recognized": "입"
+          },
+          {
+            "op": "replace",
+            "start": 20,
+            "end": 21,
+            "expected": "귀",
+            "recognized": "들"
+          },
+          {
+            "op": "replace",
+            "start": 22,
+            "end": 25,
+            "expected": "맺힌물",
+            "recognized": "매친불"
+          },
+          {
+            "op": "replace",
+            "start": 26,
+            "end": 28,
+            "expected": "울이",
+            "recognized": "우리"
+          },
+          {
+            "op": "replace",
+            "start": 30,
+            "end": 31,
+            "expected": "히",
+            "recognized": "이"
+          }
+        ]
+      }
+    },
+    "gate": {
+      "control_pooled_cer": 0.0,
+      "controls_adequate": true,
+      "overlap": [
+        "작은 정원에"
+      ],
+      "repair_allowed": false
+    }
+  },
+  "stages": {
+    "REPAIR": {
+      "decision": "HOLD independent evidence or controls insufficient"
+    },
+    "LONG": {
+      "decision": "HOLD pronunciation gate not established"
+    }
+  },
+  "paid_api_used": false,
+  "limits": "Large-v3 shares Whisper family with small; corroboration not independent architecture or human pronunciation truth. Prior CTC controls failed. Primary exact ASR and V4.4 gates unchanged. Large-v3 exact required on selected candidate. No new TTS when controls or evidence fail.",
+  "large_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478"
+}
