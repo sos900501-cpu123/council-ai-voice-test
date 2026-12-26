@@ -1,0 +1,26 @@
+{
+  "scope": "female A recovery; DAMON not used; no retuning or master approval",
+  "expected": "아침 햇살이 창가에 내려앉았습니다. 오늘도 천천히 걸어 봅니다.",
+  "model_revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+  "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+  "protected_expected": {
+    "r11_results/BF16_PHONETIC.wav": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "voice_qc_v41_results/REPORT.json": "ff2708c18b9d9c32693ff817cb7b83f05ae049336ee3050030a92297ca675c47",
+    "voice_qc_v44_results/REPORT.json": "c4d72d7896336e1da924572424149a9c34d0129aae1b71f3968438a93248e671",
+    "voice_qc_v44/engine.py": "899957f61424a734fd3891964f90e2919f1d0d84c07fcc80541cab08438c3b15",
+    "voice_qc_v2/voice_qc.py": "c86f425179019e127eab5dfc45591519ea14761d949b271111cdab42d4828129"
+  },
+  "stages": {},
+  "paid_api_used": false,
+  "human_listening": "HOLD",
+  "commercial_rights": "HOLD",
+  "durable_weight_storage": "HOLD: runner temporary; original upstream references and hashes recorded",
+  "protected_after": {
+    "r11_results/BF16_PHONETIC.wav": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "voice_qc_v41_results/REPORT.json": "ff2708c18b9d9c32693ff817cb7b83f05ae049336ee3050030a92297ca675c47",
+    "voice_qc_v44_results/REPORT.json": "c4d72d7896336e1da924572424149a9c34d0129aae1b71f3968438a93248e671",
+    "voice_qc_v44/engine.py": "899957f61424a734fd3891964f90e2919f1d0d84c07fcc80541cab08438c3b15",
+    "voice_qc_v2/voice_qc.py": "fea76c85f1a3133b38cdf44070d03e5a597459124bbd472bb78ae4abb81988bb"
+  },
+  "protected_unchanged": false
+}
