@@ -1,0 +1,1183 @@
+{
+  "scope": "R04 existing R03 waveform cross-examination, no TTS, no DAMON, no source modifications",
+  "inputs": {
+    "r11_results/BF16_PHONETIC.wav": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "voice_qc_v41_results/REPORT.json": "ff2708c18b9d9c32693ff817cb7b83f05ae049336ee3050030a92297ca675c47",
+    "voice_qc_v44_results/REPORT.json": "c4d72d7896336e1da924572424149a9c34d0129aae1b71f3968438a93248e671",
+    "voice_qc_v44/engine.py": "899957f61424a734fd3891964f90e2919f1d0d84c07fcc80541cab08438c3b15",
+    "voice_qc_v2/voice_qc.py": "fea76c85f1a3133b38cdf44070d03e5a597459124bbd472bb78ae4abb81988bb",
+    "voice_tech_recovery_r03_retry_results/FEMALE_R03_RAW.wav": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e",
+    "voice_tech_recovery_r03_retry_results/REPORT.json": "812e64f408183aace0ab2803c75cf7259298e44edabf3fcb7551f3d195d7c86b",
+    "voice_tech_recovery_r03_retry_results/V44_QC/OUTPUT.wav": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e",
+    "voice_tech_recovery_r03_retry_results/V44_QC/SOFT.wav": "c6f5c59e63940aaf0e7c423d5e08b20152b1a216d2ee7f903ddf4f3d09443ef5",
+    "voice_tech_recovery_r03_retry_results/V44_QC/TIGHT.wav": "1951794213843ee2d4897992217ef124b60d000ff4815a71cef4416989813e29",
+    "voice_tech_recovery_r03_retry_results/MANIFEST.json": "1625ea3e2503746233dda2c8ad9c9dfc7f38ba8fd90fb94abfbb3f0eac74b617"
+  },
+  "expected": "아침 햇살이 창가에 내려앉았습니다. 오늘도 천천히 걸어 봅니다.",
+  "human_listening": "HOLD",
+  "identity_and_perceptual_pronunciation": "HOLD",
+  "rights": "HOLD",
+  "long_form": "HOLD",
+  "paid_api_used": false,
+  "runtime": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "praat-parselmouth": "0.4.6",
+    "faster-whisper": "1.1.1",
+    "ctranslate2": "4.9.5",
+    "huggingface-hub": "2.8.0"
+  },
+  "fixed_test_plan": {
+    "asr": "same Korean beam=5, no previous text context, both models exact normalized character gate; controls anchor and raw must pass both",
+    "new_candidates": "at most 2; unbridged contiguous voiced sustained run >=120ms; no padding; 20ms cosine fade; threshold max of profile medians +1.5 st; no modification outside mask; first slope 0.45 then 0.2; frozen V44 correction functions and all V44 numeric gates; new mask must be narrower than R03 mask",
+    "decision": "both ASRs plus dual pitch, clip, exact PCM and duration, existing spread/jump/low gates; no substitution of listening; no new synthesis"
+  },
+  "asr": {
+    "whisper_large_v3": {
+      "revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+      "weights_sha256_verified": true,
+      "results": {
+        "ANCHOR": {
+          "text": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+          "errors": 0,
+          "chars": 22,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 4.04,
+              "text": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+              "avg_logprob": -0.06298333263167968,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.5,
+                  "word": " 곁에",
+                  "probability": 0.9982864658037821
+                },
+                {
+                  "start_s": 0.5,
+                  "end_s": 0.64,
+                  "word": " 있는",
+                  "probability": 0.9999215602874756
+                },
+                {
+                  "start_s": 0.64,
+                  "end_s": 1.16,
+                  "word": " 사람의",
+                  "probability": 0.9996705651283264
+                },
+                {
+                  "start_s": 1.16,
+                  "end_s": 1.76,
+                  "word": " 따뜻한",
+                  "probability": 0.9975998103618622
+                },
+                {
+                  "start_s": 1.76,
+                  "end_s": 2.06,
+                  "word": " 말,",
+                  "probability": 0.9992915391921997
+                },
+                {
+                  "start_s": 2.16,
+                  "end_s": 2.96,
+                  "word": " 한마디도",
+                  "probability": 0.9477383643388748
+                },
+                {
+                  "start_s": 2.96,
+                  "end_s": 3.32,
+                  "word": " 잊고",
+                  "probability": 0.9912594556808472
+                },
+                {
+                  "start_s": 3.32,
+                  "end_s": 4.04,
+                  "word": " 살아가지요.",
+                  "probability": 0.9867203831672668
+                }
+              ]
+            }
+          ]
+        },
+        "RAW": {
+          "text": " 아침 햇살이 창가에 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 0,
+          "chars": 26,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 2.14,
+              "text": " 아침 햇살이 창가에 내려앉았습니다.",
+              "avg_logprob": -0.12283445508391769,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.54,
+                  "word": " 아침",
+                  "probability": 0.9899230599403381
+                },
+                {
+                  "start_s": 0.54,
+                  "end_s": 0.98,
+                  "word": " 햇살이",
+                  "probability": 0.9923279732465744
+                },
+                {
+                  "start_s": 0.98,
+                  "end_s": 1.42,
+                  "word": " 창가에",
+                  "probability": 0.9925001462300619
+                },
+                {
+                  "start_s": 1.42,
+                  "end_s": 2.14,
+                  "word": " 내려앉았습니다.",
+                  "probability": 0.9903322160243988
+                }
+              ]
+            },
+            {
+              "start_s": 3.54,
+              "end_s": 5.16,
+              "text": " 오늘도 천천히 걸어봅니다.",
+              "avg_logprob": -0.12283445508391769,
+              "words": [
+                {
+                  "start_s": 3.18,
+                  "end_s": 3.72,
+                  "word": " 오늘도",
+                  "probability": 0.999447762966156
+                },
+                {
+                  "start_s": 3.72,
+                  "end_s": 4.5,
+                  "word": " 천천히",
+                  "probability": 0.9997124075889587
+                },
+                {
+                  "start_s": 4.5,
+                  "end_s": 5.16,
+                  "word": " 걸어봅니다.",
+                  "probability": 0.9732988178730011
+                }
+              ]
+            }
+          ]
+        },
+        "SOFT": {
+          "text": " 아침 햇살이 창가에 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 0,
+          "chars": 26,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 2.14,
+              "text": " 아침 햇살이 창가에 내려앉았습니다.",
+              "avg_logprob": -0.126830725758164,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.54,
+                  "word": " 아침",
+                  "probability": 0.9914120435714722
+                },
+                {
+                  "start_s": 0.54,
+                  "end_s": 0.98,
+                  "word": " 햇살이",
+                  "probability": 0.9907758980989456
+                },
+                {
+                  "start_s": 0.98,
+                  "end_s": 1.44,
+                  "word": " 창가에",
+                  "probability": 0.9941569765408834
+                },
+                {
+                  "start_s": 1.44,
+                  "end_s": 2.14,
+                  "word": " 내려앉았습니다.",
+                  "probability": 0.9881827384233475
+                }
+              ]
+            },
+            {
+              "start_s": 3.54,
+              "end_s": 5.16,
+              "text": " 오늘도 천천히 걸어봅니다.",
+              "avg_logprob": -0.126830725758164,
+              "words": [
+                {
+                  "start_s": 3.16,
+                  "end_s": 3.7,
+                  "word": " 오늘도",
+                  "probability": 0.9994588494300842
+                },
+                {
+                  "start_s": 3.7,
+                  "end_s": 4.5,
+                  "word": " 천천히",
+                  "probability": 0.9997293949127197
+                },
+                {
+                  "start_s": 4.5,
+                  "end_s": 5.16,
+                  "word": " 걸어봅니다.",
+                  "probability": 0.9665394723415375
+                }
+              ]
+            }
+          ]
+        },
+        "TIGHT": {
+          "text": " 아침 햇살이 창가에 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 0,
+          "chars": 26,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 2.14,
+              "text": " 아침 햇살이 창가에 내려앉았습니다.",
+              "avg_logprob": -0.12304046750068665,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.54,
+                  "word": " 아침",
+                  "probability": 0.9937176704406738
+                },
+                {
+                  "start_s": 0.54,
+                  "end_s": 0.98,
+                  "word": " 햇살이",
+                  "probability": 0.9902969002723694
+                },
+                {
+                  "start_s": 0.98,
+                  "end_s": 1.46,
+                  "word": " 창가에",
+                  "probability": 0.9910702109336853
+                },
+                {
+                  "start_s": 1.46,
+                  "end_s": 2.14,
+                  "word": " 내려앉았습니다.",
+                  "probability": 0.9871039390563965
+                }
+              ]
+            },
+            {
+              "start_s": 3.54,
+              "end_s": 5.16,
+              "text": " 오늘도 천천히 걸어봅니다.",
+              "avg_logprob": -0.12304046750068665,
+              "words": [
+                {
+                  "start_s": 3.16,
+                  "end_s": 3.7,
+                  "word": " 오늘도",
+                  "probability": 0.9994805455207825
+                },
+                {
+                  "start_s": 3.7,
+                  "end_s": 4.5,
+                  "word": " 천천히",
+                  "probability": 0.999742309252421
+                },
+                {
+                  "start_s": 4.5,
+                  "end_s": 5.16,
+                  "word": " 걸어봅니다.",
+                  "probability": 0.9733984619379044
+                }
+              ]
+            }
+          ]
+        },
+        "MIN_SOFT": {
+          "text": " 아침 햇살이 창가에 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 0,
+          "chars": 26,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 2.14,
+              "text": " 아침 햇살이 창가에 내려앉았습니다.",
+              "avg_logprob": -0.12291727904920224,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.54,
+                  "word": " 아침",
+                  "probability": 0.9906236529350281
+                },
+                {
+                  "start_s": 0.54,
+                  "end_s": 0.98,
+                  "word": " 햇살이",
+                  "probability": 0.9926337003707886
+                },
+                {
+                  "start_s": 0.98,
+                  "end_s": 1.46,
+                  "word": " 창가에",
+                  "probability": 0.9917765458424886
+                },
+                {
+                  "start_s": 1.46,
+                  "end_s": 2.14,
+                  "word": " 내려앉았습니다.",
+                  "probability": 0.9870821982622147
+                }
+              ]
+            },
+            {
+              "start_s": 3.54,
+              "end_s": 5.16,
+              "text": " 오늘도 천천히 걸어봅니다.",
+              "avg_logprob": -0.12291727904920224,
+              "words": [
+                {
+                  "start_s": 3.18,
+                  "end_s": 3.72,
+                  "word": " 오늘도",
+                  "probability": 0.9995774626731873
+                },
+                {
+                  "start_s": 3.72,
+                  "end_s": 4.5,
+                  "word": " 천천히",
+                  "probability": 0.9996995131174723
+                },
+                {
+                  "start_s": 4.5,
+                  "end_s": 5.16,
+                  "word": " 걸어봅니다.",
+                  "probability": 0.966835081577301
+                }
+              ]
+            }
+          ]
+        },
+        "MIN_TIGHT": {
+          "text": " 아침 햇살이 창가에 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 0,
+          "chars": 26,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 2.14,
+              "text": " 아침 햇살이 창가에 내려앉았습니다.",
+              "avg_logprob": -0.12263368014936094,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.56,
+                  "word": " 아침",
+                  "probability": 0.9917376637458801
+                },
+                {
+                  "start_s": 0.56,
+                  "end_s": 0.98,
+                  "word": " 햇살이",
+                  "probability": 0.9927301555871964
+                },
+                {
+                  "start_s": 0.98,
+                  "end_s": 1.46,
+                  "word": " 창가에",
+                  "probability": 0.9908455808957418
+                },
+                {
+                  "start_s": 1.46,
+                  "end_s": 2.14,
+                  "word": " 내려앉았습니다.",
+                  "probability": 0.986942246556282
+                }
+              ]
+            },
+            {
+              "start_s": 3.54,
+              "end_s": 5.16,
+              "text": " 오늘도 천천히 걸어봅니다.",
+              "avg_logprob": -0.12263368014936094,
+              "words": [
+                {
+                  "start_s": 3.16,
+                  "end_s": 3.72,
+                  "word": " 오늘도",
+                  "probability": 0.9994851350784302
+                },
+                {
+                  "start_s": 3.72,
+                  "end_s": 4.5,
+                  "word": " 천천히",
+                  "probability": 0.9996905326843262
+                },
+                {
+                  "start_s": 4.5,
+                  "end_s": 5.16,
+                  "word": " 걸어봅니다.",
+                  "probability": 0.9623640924692154
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "whisper_small": {
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "weights_sha256_verified": true,
+      "results": {
+        "ANCHOR": {
+          "text": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+          "errors": 0,
+          "chars": 22,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 4.16,
+              "text": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+              "avg_logprob": -0.3325838022507154,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.54,
+                  "word": " 곁에",
+                  "probability": 0.7313981105883917
+                },
+                {
+                  "start_s": 0.54,
+                  "end_s": 0.72,
+                  "word": " 있는",
+                  "probability": 0.9761260747909546
+                },
+                {
+                  "start_s": 0.72,
+                  "end_s": 1.24,
+                  "word": " 사람의",
+                  "probability": 0.9879975914955139
+                },
+                {
+                  "start_s": 1.24,
+                  "end_s": 1.86,
+                  "word": " 따뜻한",
+                  "probability": 0.990608423948288
+                },
+                {
+                  "start_s": 1.86,
+                  "end_s": 2.12,
+                  "word": " 말,",
+                  "probability": 0.99803227186203
+                },
+                {
+                  "start_s": 2.46,
+                  "end_s": 3.06,
+                  "word": " 한마디도",
+                  "probability": 0.947563037276268
+                },
+                {
+                  "start_s": 3.06,
+                  "end_s": 3.42,
+                  "word": " 잊고",
+                  "probability": 0.8215916057427725
+                },
+                {
+                  "start_s": 3.42,
+                  "end_s": 4.16,
+                  "word": " 살아가지요.",
+                  "probability": 0.81929878393809
+                }
+              ]
+            }
+          ]
+        },
+        "RAW": {
+          "text": " 아침 햇살이 창가에 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 0,
+          "chars": 26,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 2.36,
+              "text": " 아침 햇살이 창가에 내려앉았습니다.",
+              "avg_logprob": -0.4225181363247059,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.6,
+                  "word": " 아침",
+                  "probability": 0.7261363863945007
+                },
+                {
+                  "start_s": 0.6,
+                  "end_s": 1.06,
+                  "word": " 햇살이",
+                  "probability": 0.79478320479393
+                },
+                {
+                  "start_s": 1.06,
+                  "end_s": 1.52,
+                  "word": " 창가에",
+                  "probability": 0.7369710157314936
+                },
+                {
+                  "start_s": 1.52,
+                  "end_s": 2.36,
+                  "word": " 내려앉았습니다.",
+                  "probability": 0.8491576015949249
+                }
+              ]
+            },
+            {
+              "start_s": 3.18,
+              "end_s": 5.26,
+              "text": " 오늘도 천천히 걸어봅니다.",
+              "avg_logprob": -0.4225181363247059,
+              "words": [
+                {
+                  "start_s": 3.18,
+                  "end_s": 3.82,
+                  "word": " 오늘도",
+                  "probability": 0.968723714351654
+                },
+                {
+                  "start_s": 3.82,
+                  "end_s": 4.54,
+                  "word": " 천천히",
+                  "probability": 0.9971558252970377
+                },
+                {
+                  "start_s": 4.54,
+                  "end_s": 5.26,
+                  "word": " 걸어봅니다.",
+                  "probability": 0.9165929555892944
+                }
+              ]
+            }
+          ]
+        },
+        "SOFT": {
+          "text": " 아침의 쌀이 참가해 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 4,
+          "chars": 26,
+          "cer": 0.15384615384615385,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 2.36,
+              "text": " 아침의 쌀이 참가해 내려앉았습니다.",
+              "avg_logprob": -0.43455160326427883,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.76,
+                  "word": " 아침의",
+                  "probability": 0.6648353338241577
+                },
+                {
+                  "start_s": 0.76,
+                  "end_s": 1.08,
+                  "word": " 쌀이",
+                  "probability": 0.7167533536752065
+                },
+                {
+                  "start_s": 1.08,
+                  "end_s": 1.52,
+                  "word": " 참가해",
+                  "probability": 0.67983811100324
+                },
+                {
+                  "start_s": 1.52,
+                  "end_s": 2.36,
+                  "word": " 내려앉았습니다.",
+                  "probability": 0.9002005606889725
+                }
+              ]
+            },
+            {
+              "start_s": 3.32,
+              "end_s": 5.24,
+              "text": " 오늘도 천천히 걸어봅니다.",
+              "avg_logprob": -0.43455160326427883,
+              "words": [
+                {
+                  "start_s": 3.32,
+                  "end_s": 3.8,
+                  "word": " 오늘도",
+                  "probability": 0.9661227464675903
+                },
+                {
+                  "start_s": 3.8,
+                  "end_s": 4.54,
+                  "word": " 천천히",
+                  "probability": 0.9960527420043945
+                },
+                {
+                  "start_s": 4.54,
+                  "end_s": 5.24,
+                  "word": " 걸어봅니다.",
+                  "probability": 0.9155022352933884
+                }
+              ]
+            }
+          ]
+        },
+        "TIGHT": {
+          "text": " 아침의살을 참가해 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 4,
+          "chars": 26,
+          "cer": 0.15384615384615385,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 2.36,
+              "text": " 아침의살을 참가해 내려앉았습니다.",
+              "avg_logprob": -0.4283839979997048,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 1.08,
+                  "word": " 아침의살을",
+                  "probability": 0.5264146402478218
+                },
+                {
+                  "start_s": 1.08,
+                  "end_s": 1.52,
+                  "word": " 참가해",
+                  "probability": 0.8807841340700785
+                },
+                {
+                  "start_s": 1.52,
+                  "end_s": 2.36,
+                  "word": " 내려앉았습니다.",
+                  "probability": 0.9047048836946487
+                }
+              ]
+            },
+            {
+              "start_s": 3.38,
+              "end_s": 5.24,
+              "text": " 오늘도 천천히 걸어봅니다.",
+              "avg_logprob": -0.4283839979997048,
+              "words": [
+                {
+                  "start_s": 3.38,
+                  "end_s": 3.8,
+                  "word": " 오늘도",
+                  "probability": 0.9721832871437073
+                },
+                {
+                  "start_s": 3.8,
+                  "end_s": 4.54,
+                  "word": " 천천히",
+                  "probability": 0.9968900879224142
+                },
+                {
+                  "start_s": 4.54,
+                  "end_s": 5.24,
+                  "word": " 걸어봅니다.",
+                  "probability": 0.9064988493919373
+                }
+              ]
+            }
+          ]
+        },
+        "MIN_SOFT": {
+          "text": " 아침 햇살이 참가해 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 2,
+          "chars": 26,
+          "cer": 0.07692307692307693,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 2.36,
+              "text": " 아침 햇살이 참가해 내려앉았습니다.",
+              "avg_logprob": -0.42537200450897217,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.6,
+                  "word": " 아침",
+                  "probability": 0.7701560258865356
+                },
+                {
+                  "start_s": 0.6,
+                  "end_s": 1.08,
+                  "word": " 햇살이",
+                  "probability": 0.7696762755513191
+                },
+                {
+                  "start_s": 1.08,
+                  "end_s": 1.54,
+                  "word": " 참가해",
+                  "probability": 0.7036123971144358
+                },
+                {
+                  "start_s": 1.54,
+                  "end_s": 2.36,
+                  "word": " 내려앉았습니다.",
+                  "probability": 0.8391157537698746
+                }
+              ]
+            },
+            {
+              "start_s": 3.18,
+              "end_s": 5.26,
+              "text": " 오늘도 천천히 걸어봅니다.",
+              "avg_logprob": -0.42537200450897217,
+              "words": [
+                {
+                  "start_s": 3.18,
+                  "end_s": 3.8,
+                  "word": " 오늘도",
+                  "probability": 0.9632291793823242
+                },
+                {
+                  "start_s": 3.8,
+                  "end_s": 4.54,
+                  "word": " 천천히",
+                  "probability": 0.9969244003295898
+                },
+                {
+                  "start_s": 4.54,
+                  "end_s": 5.26,
+                  "word": " 걸어봅니다.",
+                  "probability": 0.919075071811676
+                }
+              ]
+            }
+          ]
+        },
+        "MIN_TIGHT": {
+          "text": " 아침의 쌀을 참가해 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 5,
+          "chars": 26,
+          "cer": 0.19230769230769232,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 2.36,
+              "text": " 아침의 쌀을 참가해 내려앉았습니다.",
+              "avg_logprob": -0.42464983463287354,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.76,
+                  "word": " 아침의",
+                  "probability": 0.5969530045986176
+                },
+                {
+                  "start_s": 0.76,
+                  "end_s": 1.08,
+                  "word": " 쌀을",
+                  "probability": 0.595804383357366
+                },
+                {
+                  "start_s": 1.08,
+                  "end_s": 1.54,
+                  "word": " 참가해",
+                  "probability": 0.8844156861305237
+                },
+                {
+                  "start_s": 1.54,
+                  "end_s": 2.36,
+                  "word": " 내려앉았습니다.",
+                  "probability": 0.881915733218193
+                }
+              ]
+            },
+            {
+              "start_s": 3.18,
+              "end_s": 5.24,
+              "text": " 오늘도 천천히 걸어봅니다.",
+              "avg_logprob": -0.42464983463287354,
+              "words": [
+                {
+                  "start_s": 3.18,
+                  "end_s": 3.8,
+                  "word": " 오늘도",
+                  "probability": 0.9643732905387878
+                },
+                {
+                  "start_s": 3.8,
+                  "end_s": 4.54,
+                  "word": " 천천히",
+                  "probability": 0.996562639872233
+                },
+                {
+                  "start_s": 4.54,
+                  "end_s": 5.24,
+                  "word": " 걸어봅니다.",
+                  "probability": 0.9195163697004318
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "measurements": {
+    "ANCHOR": [
+      {
+        "file": "BF16_PHONETIC.wav",
+        "sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+        "start_s": 0,
+        "end_s": 4.8,
+        "duration_s": 4.8,
+        "peak": 0.70715,
+        "clip_samples": 0,
+        "status": "measured",
+        "voiced_frames": 236,
+        "median_hz": 190.28,
+        "mean_hz": 187.36,
+        "p10_hz": 144.39,
+        "p90_hz": 229.22,
+        "spread_st": 8.002,
+        "voiced_fraction": 0.497,
+        "upper_hz": 249.97,
+        "lower_hz": 132.41,
+        "median_offset_st": 0.0,
+        "high_pct": 8.05,
+        "low_pct": 0.0,
+        "high_intervals": [
+          {
+            "start_s": 2.607,
+            "end_s": 2.797,
+            "flagged_voiced_s": 0.19
+          }
+        ],
+        "low_intervals": [],
+        "jump_pct": 0.0,
+        "pitch_review": false
+      },
+      {
+        "file": "BF16_PHONETIC.wav",
+        "sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+        "start_s": 0,
+        "end_s": 4.8,
+        "duration_s": 4.8,
+        "peak": 0.70715,
+        "clip_samples": 0,
+        "status": "measured",
+        "voiced_frames": 236,
+        "median_hz": 190.28,
+        "mean_hz": 187.36,
+        "p10_hz": 144.39,
+        "p90_hz": 229.22,
+        "spread_st": 8.002,
+        "voiced_fraction": 0.497,
+        "upper_hz": 257.46,
+        "lower_hz": 138.24,
+        "median_offset_st": 0.436,
+        "high_pct": 4.66,
+        "low_pct": 0.0,
+        "high_intervals": [],
+        "low_intervals": [],
+        "jump_pct": 0.0,
+        "pitch_review": false
+      }
+    ],
+    "RAW": [
+      {
+        "file": "FEMALE_R03_RAW.wav",
+        "sha256": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e",
+        "start_s": 0,
+        "end_s": 6.32,
+        "duration_s": 6.32,
+        "peak": 0.741918,
+        "clip_samples": 0,
+        "status": "measured",
+        "voiced_frames": 266,
+        "median_hz": 233.26,
+        "mean_hz": 235.37,
+        "p10_hz": 169.25,
+        "p90_hz": 303.31,
+        "spread_st": 10.1,
+        "voiced_fraction": 0.424,
+        "upper_hz": 249.97,
+        "lower_hz": 132.41,
+        "median_offset_st": 3.526,
+        "high_pct": 42.11,
+        "low_pct": 0.0,
+        "high_intervals": [
+          {
+            "start_s": 0.588,
+            "end_s": 0.748,
+            "flagged_voiced_s": 0.16
+          },
+          {
+            "start_s": 0.958,
+            "end_s": 1.528,
+            "flagged_voiced_s": 0.45
+          },
+          {
+            "start_s": 1.748,
+            "end_s": 1.907,
+            "flagged_voiced_s": 0.16
+          },
+          {
+            "start_s": 4.147,
+            "end_s": 4.577,
+            "flagged_voiced_s": 0.35
+          }
+        ],
+        "low_intervals": [],
+        "jump_pct": 6.78,
+        "pitch_review": true
+      },
+      {
+        "file": "FEMALE_R03_RAW.wav",
+        "sha256": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e",
+        "start_s": 0,
+        "end_s": 6.32,
+        "duration_s": 6.32,
+        "peak": 0.741918,
+        "clip_samples": 0,
+        "status": "measured",
+        "voiced_frames": 266,
+        "median_hz": 233.26,
+        "mean_hz": 235.37,
+        "p10_hz": 169.25,
+        "p90_hz": 303.31,
+        "spread_st": 10.1,
+        "voiced_fraction": 0.424,
+        "upper_hz": 257.46,
+        "lower_hz": 138.24,
+        "median_offset_st": 3.962,
+        "high_pct": 40.6,
+        "low_pct": 0.0,
+        "high_intervals": [
+          {
+            "start_s": 0.588,
+            "end_s": 0.748,
+            "flagged_voiced_s": 0.16
+          },
+          {
+            "start_s": 0.958,
+            "end_s": 1.528,
+            "flagged_voiced_s": 0.45
+          },
+          {
+            "start_s": 1.758,
+            "end_s": 1.877,
+            "flagged_voiced_s": 0.12
+          },
+          {
+            "start_s": 4.147,
+            "end_s": 4.577,
+            "flagged_voiced_s": 0.35
+          }
+        ],
+        "low_intervals": [],
+        "jump_pct": 6.78,
+        "pitch_review": true
+      }
+    ],
+    "SOFT": [
+      {
+        "file": "SOFT.wav",
+        "sha256": "c6f5c59e63940aaf0e7c423d5e08b20152b1a216d2ee7f903ddf4f3d09443ef5",
+        "start_s": 0,
+        "end_s": 6.32,
+        "duration_s": 6.32,
+        "peak": 0.741918,
+        "clip_samples": 0,
+        "status": "measured",
+        "voiced_frames": 271,
+        "median_hz": 218.41,
+        "mean_hz": 214.24,
+        "p10_hz": 170.0,
+        "p90_hz": 249.83,
+        "spread_st": 6.665,
+        "voiced_fraction": 0.432,
+        "upper_hz": 249.97,
+        "lower_hz": 132.41,
+        "median_offset_st": 2.387,
+        "high_pct": 9.96,
+        "low_pct": 0.0,
+        "high_intervals": [
+          {
+            "start_s": 1.198,
+            "end_s": 1.337,
+            "flagged_voiced_s": 0.13
+          },
+          {
+            "start_s": 4.147,
+            "end_s": 4.367,
+            "flagged_voiced_s": 0.14
+          }
+        ],
+        "low_intervals": [],
+        "jump_pct": 2.66,
+        "pitch_review": false
+      },
+      {
+        "file": "SOFT.wav",
+        "sha256": "c6f5c59e63940aaf0e7c423d5e08b20152b1a216d2ee7f903ddf4f3d09443ef5",
+        "start_s": 0,
+        "end_s": 6.32,
+        "duration_s": 6.32,
+        "peak": 0.741918,
+        "clip_samples": 0,
+        "status": "measured",
+        "voiced_frames": 271,
+        "median_hz": 218.41,
+        "mean_hz": 214.24,
+        "p10_hz": 170.0,
+        "p90_hz": 249.83,
+        "spread_st": 6.665,
+        "voiced_fraction": 0.432,
+        "upper_hz": 257.46,
+        "lower_hz": 138.24,
+        "median_offset_st": 2.823,
+        "high_pct": 5.9,
+        "low_pct": 0.0,
+        "high_intervals": [],
+        "low_intervals": [],
+        "jump_pct": 2.66,
+        "pitch_review": true
+      }
+    ],
+    "TIGHT": [
+      {
+        "file": "TIGHT.wav",
+        "sha256": "1951794213843ee2d4897992217ef124b60d000ff4815a71cef4416989813e29",
+        "start_s": 0,
+        "end_s": 6.32,
+        "duration_s": 6.32,
+        "peak": 0.741918,
+        "clip_samples": 0,
+        "status": "measured",
+        "voiced_frames": 272,
+        "median_hz": 211.47,
+        "mean_hz": 206.19,
+        "p10_hz": 170.17,
+        "p90_hz": 233.93,
+        "spread_st": 5.51,
+        "voiced_fraction": 0.434,
+        "upper_hz": 249.97,
+        "lower_hz": 132.41,
+        "median_offset_st": 1.828,
+        "high_pct": 4.78,
+        "low_pct": 0.0,
+        "high_intervals": [],
+        "low_intervals": [],
+        "jump_pct": 0.52,
+        "pitch_review": false
+      },
+      {
+        "file": "TIGHT.wav",
+        "sha256": "1951794213843ee2d4897992217ef124b60d000ff4815a71cef4416989813e29",
+        "start_s": 0,
+        "end_s": 6.32,
+        "duration_s": 6.32,
+        "peak": 0.741918,
+        "clip_samples": 0,
+        "status": "measured",
+        "voiced_frames": 272,
+        "median_hz": 211.47,
+        "mean_hz": 206.19,
+        "p10_hz": 170.17,
+        "p90_hz": 233.93,
+        "spread_st": 5.51,
+        "voiced_fraction": 0.434,
+        "upper_hz": 257.46,
+        "lower_hz": 138.24,
+        "median_offset_st": 2.264,
+        "high_pct": 2.94,
+        "low_pct": 0.0,
+        "high_intervals": [],
+        "low_intervals": [],
+        "jump_pct": 0.52,
+        "pitch_review": false
+      }
+    ]
+  },
+  "candidates": {
+    "MIN_SOFT": {
+      "error": "not enough values to unpack (expected 3, got 2)",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/council-ai-voice-test/council-ai-voice-test/voice_tech_recovery_r04.py\", line 87, in <module>\n    checks={'both_asr_exact':asr,'outside_pcm_exact':e['outside_mask_changed']==0,'duration_exact':e['duration_exact'],'dual_pitch':all(a['status']=='measured' and not a.get('pitch_review',True) for a in m),'no_clip':all(a['clip_samples']==0 for a in m),'high_reduction':baseline[0]['high_pct']-m[0].get('high_pct',100)>=POLICY['min_high_improvement_pp'],'spread':all(a.get('spread_st',0)>=max(1.5,q['spread_st']*POLICY['min_spread_ratio']) for a,q in zip(m,profiles)),'jump':all(a.get('jump_pct',100)<=b['jump_pct']+POLICY['max_jump_regression_pp'] for a,b in zip(m,baseline)),'low':all(a.get('low_pct',100)<=max(b['low_pct']+5,q['reference_low_pct']+8) for a,b,q in zip(m,baseline))}\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/council-ai-voice-test/council-ai-voice-test/voice_tech_recovery_r04.py\", line 87, in <genexpr>\n    checks={'both_asr_exact':asr,'outside_pcm_exact':e['outside_mask_changed']==0,'duration_exact':e['duration_exact'],'dual_pitch':all(a['status']=='measured' and not a.get('pitch_review',True) for a in m),'no_clip':all(a['clip_samples']==0 for a in m),'high_reduction':baseline[0]['high_pct']-m[0].get('high_pct',100)>=POLICY['min_high_improvement_pp'],'spread':all(a.get('spread_st',0)>=max(1.5,q['spread_st']*POLICY['min_spread_ratio']) for a,q in zip(m,profiles)),'jump':all(a.get('jump_pct',100)<=b['jump_pct']+POLICY['max_jump_regression_pp'] for a,b in zip(m,baseline)),'low':all(a.get('low_pct',100)<=max(b['low_pct']+5,q['reference_low_pct']+8) for a,b,q in zip(m,baseline))}\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   ^^^^^\nValueError: not enough values to unpack (expected 3, got 2)\n"
+    },
+    "MIN_TIGHT": {
+      "error": "not enough values to unpack (expected 3, got 2)",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/council-ai-voice-test/council-ai-voice-test/voice_tech_recovery_r04.py\", line 87, in <module>\n    checks={'both_asr_exact':asr,'outside_pcm_exact':e['outside_mask_changed']==0,'duration_exact':e['duration_exact'],'dual_pitch':all(a['status']=='measured' and not a.get('pitch_review',True) for a in m),'no_clip':all(a['clip_samples']==0 for a in m),'high_reduction':baseline[0]['high_pct']-m[0].get('high_pct',100)>=POLICY['min_high_improvement_pp'],'spread':all(a.get('spread_st',0)>=max(1.5,q['spread_st']*POLICY['min_spread_ratio']) for a,q in zip(m,profiles)),'jump':all(a.get('jump_pct',100)<=b['jump_pct']+POLICY['max_jump_regression_pp'] for a,b in zip(m,baseline)),'low':all(a.get('low_pct',100)<=max(b['low_pct']+5,q['reference_low_pct']+8) for a,b,q in zip(m,baseline))}\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/council-ai-voice-test/council-ai-voice-test/voice_tech_recovery_r04.py\", line 87, in <genexpr>\n    checks={'both_asr_exact':asr,'outside_pcm_exact':e['outside_mask_changed']==0,'duration_exact':e['duration_exact'],'dual_pitch':all(a['status']=='measured' and not a.get('pitch_review',True) for a in m),'no_clip':all(a['clip_samples']==0 for a in m),'high_reduction':baseline[0]['high_pct']-m[0].get('high_pct',100)>=POLICY['min_high_improvement_pp'],'spread':all(a.get('spread_st',0)>=max(1.5,q['spread_st']*POLICY['min_spread_ratio']) for a,q in zip(m,profiles)),'jump':all(a.get('jump_pct',100)<=b['jump_pct']+POLICY['max_jump_regression_pp'] for a,b in zip(m,baseline)),'low':all(a.get('low_pct',100)<=max(b['low_pct']+5,q['reference_low_pct']+8) for a,b,q in zip(m,baseline))}\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   ^^^^^\nValueError: not enough values to unpack (expected 3, got 2)\n"
+    }
+  },
+  "decision": "ORIGINAL_RETAINED_QUALITY_HOLD",
+  "protected_unchanged": true,
+  "controls_pass": true,
+  "old_candidate_diagnosis": {
+    "SOFT": {
+      "errors": {
+        "whisper_large_v3": 0,
+        "whisper_small": 4
+      },
+      "classification": "ASR disagreement; possible recognition sensitivity, no definitive pronunciation finding",
+      "prior_small_errors": 4
+    },
+    "TIGHT": {
+      "errors": {
+        "whisper_large_v3": 0,
+        "whisper_small": 4
+      },
+      "classification": "ASR disagreement; possible recognition sensitivity, no definitive pronunciation finding",
+      "prior_small_errors": 4
+    }
+  },
+  "minimal_mask": {
+    "fraction": 0.19927478902953585,
+    "previous_fraction": 0.43190928270042195,
+    "threshold_hz": 207.50181137154524,
+    "regions": [
+      {
+        "start_s": 0.5875,
+        "end_s": 0.7575,
+        "voiced_frames": 18
+      },
+      {
+        "start_s": 0.9575,
+        "end_s": 1.0775,
+        "voiced_frames": 13
+      },
+      {
+        "start_s": 1.3075,
+        "end_s": 1.5175,
+        "voiced_frames": 22
+      },
+      {
+        "start_s": 1.7175,
+        "end_s": 1.9875,
+        "voiced_frames": 28
+      },
+      {
+        "start_s": 3.8575,
+        "end_s": 3.9975,
+        "voiced_frames": 15
+      },
+      {
+        "start_s": 4.3275,
+        "end_s": 4.5675,
+        "voiced_frames": 25
+      },
+      {
+        "start_s": 4.7675,
+        "end_s": 4.8775,
+        "voiced_frames": 12
+      }
+    ]
+  },
+  "selected": null,
+  "output_sha256": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e"
+}
