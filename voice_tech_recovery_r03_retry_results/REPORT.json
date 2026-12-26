@@ -1,0 +1,548 @@
+{
+  "scope": "female A recovery; DAMON not used; no retuning or master approval",
+  "qc_source_note": "Historical V44/V45/V46 remote blob bc446b1f8c236d55abcde8361a736ba3772df9f9 verified equal; checkpoint has one extra trailing blank line. No source change.",
+  "expected": "아침 햇살이 창가에 내려앉았습니다. 오늘도 천천히 걸어 봅니다.",
+  "model_revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+  "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+  "protected_expected": {
+    "r11_results/BF16_PHONETIC.wav": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "voice_qc_v41_results/REPORT.json": "ff2708c18b9d9c32693ff817cb7b83f05ae049336ee3050030a92297ca675c47",
+    "voice_qc_v44_results/REPORT.json": "c4d72d7896336e1da924572424149a9c34d0129aae1b71f3968438a93248e671",
+    "voice_qc_v44/engine.py": "899957f61424a734fd3891964f90e2919f1d0d84c07fcc80541cab08438c3b15",
+    "voice_qc_v2/voice_qc.py": "fea76c85f1a3133b38cdf44070d03e5a597459124bbd472bb78ae4abb81988bb"
+  },
+  "stages": {
+    "qwentts_build": {
+      "status": "PASS",
+      "result": {
+        "binary_sha256": "97c3c097755162f13fa5a037c6e5dcf91db1043c8067fde77ced3cdc71a508ce",
+        "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153"
+      }
+    },
+    "qwen-talker-1.7b-base-BF16.gguf": {
+      "status": "PASS",
+      "result": {
+        "bytes": 3876199616,
+        "sha256": "7f4567113f3aa07e842fac6d17a10a98cf3d0068c0871ac245ac9befc63affa5"
+      }
+    },
+    "qwen-tokenizer-12hz-BF16.gguf": {
+      "status": "PASS",
+      "result": {
+        "bytes": 358980384,
+        "sha256": "cc04d7352ff4cb339435cdccf59cf38e6e92f3cf789bc94a6a1b467093bafa18"
+      }
+    },
+    "fresh_synthesis": {
+      "status": "PASS",
+      "result": {
+        "duration_s": 6.32,
+        "sample_rate": 24000,
+        "sha256": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e",
+        "peak": 0.7419178485870361,
+        "elapsed_s": 20.271946522999997,
+        "settings": {
+          "seed": 5290,
+          "temp": 0.72,
+          "sub_temp": 0.8
+        }
+      }
+    },
+    "praat": {
+      "status": "PASS",
+      "result": {
+        "audio": "FEMALE_R03_RAW.wav",
+        "praat_version": "6.1.38",
+        "voiced_frames": 313,
+        "median_hz": 220.96218909468652,
+        "p10_hz": 149.10551608122748,
+        "p90_hz": 298.52373863036047
+      }
+    },
+    "whisper_small": {
+      "status": "PASS",
+      "result": {
+        "repo": "Systran/faster-whisper-small",
+        "revision": "536b0662742c02347bc0e980a01041f333bce120",
+        "files": {
+          "tokenizer.json": {
+            "bytes": 2203239,
+            "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+          },
+          "vocabulary.txt": {
+            "bytes": 459861,
+            "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+          },
+          "model.bin": {
+            "bytes": 483546902,
+            "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671"
+          },
+          "config.json": {
+            "bytes": 2370,
+            "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828"
+          }
+        },
+        "control": {
+          "transcript": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+          "errors": 0,
+          "chars": 22,
+          "cer": 0.0,
+          "file": "BF16_PHONETIC.wav"
+        },
+        "fresh": {
+          "transcript": " 아침 햇살이 창가에 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 0,
+          "chars": 26,
+          "cer": 0.0,
+          "file": "FEMALE_R03_RAW.wav"
+        },
+        "frozen_v44": {
+          "source_sha256": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e",
+          "source": "FEMALE_R03_RAW.wav",
+          "expected": "아침 햇살이 창가에 내려앉았습니다. 오늘도 천천히 걸어 봅니다.",
+          "baseline_transcript": " 아침 햇살이 창가에 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "baseline_errors": 0,
+          "chars": 26,
+          "baseline": [
+            {
+              "file": "FEMALE_R03_RAW.wav",
+              "sha256": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e",
+              "start_s": 0,
+              "end_s": 6.32,
+              "duration_s": 6.32,
+              "peak": 0.741918,
+              "clip_samples": 0,
+              "status": "measured",
+              "voiced_frames": 266,
+              "median_hz": 233.26,
+              "mean_hz": 235.37,
+              "p10_hz": 169.25,
+              "p90_hz": 303.31,
+              "spread_st": 10.1,
+              "voiced_fraction": 0.424,
+              "upper_hz": 249.97,
+              "lower_hz": 132.41,
+              "median_offset_st": 3.526,
+              "high_pct": 42.11,
+              "low_pct": 0.0,
+              "high_intervals": [
+                {
+                  "start_s": 0.588,
+                  "end_s": 0.748,
+                  "flagged_voiced_s": 0.16
+                },
+                {
+                  "start_s": 0.958,
+                  "end_s": 1.528,
+                  "flagged_voiced_s": 0.45
+                },
+                {
+                  "start_s": 1.748,
+                  "end_s": 1.907,
+                  "flagged_voiced_s": 0.16
+                },
+                {
+                  "start_s": 4.147,
+                  "end_s": 4.577,
+                  "flagged_voiced_s": 0.35
+                }
+              ],
+              "low_intervals": [],
+              "jump_pct": 6.78,
+              "pitch_review": true
+            },
+            {
+              "file": "FEMALE_R03_RAW.wav",
+              "sha256": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e",
+              "start_s": 0,
+              "end_s": 6.32,
+              "duration_s": 6.32,
+              "peak": 0.741918,
+              "clip_samples": 0,
+              "status": "measured",
+              "voiced_frames": 266,
+              "median_hz": 233.26,
+              "mean_hz": 235.37,
+              "p10_hz": 169.25,
+              "p90_hz": 303.31,
+              "spread_st": 10.1,
+              "voiced_fraction": 0.424,
+              "upper_hz": 257.46,
+              "lower_hz": 138.24,
+              "median_offset_st": 3.962,
+              "high_pct": 40.6,
+              "low_pct": 0.0,
+              "high_intervals": [
+                {
+                  "start_s": 0.588,
+                  "end_s": 0.748,
+                  "flagged_voiced_s": 0.16
+                },
+                {
+                  "start_s": 0.958,
+                  "end_s": 1.528,
+                  "flagged_voiced_s": 0.45
+                },
+                {
+                  "start_s": 1.758,
+                  "end_s": 1.877,
+                  "flagged_voiced_s": 0.12
+                },
+                {
+                  "start_s": 4.147,
+                  "end_s": 4.577,
+                  "flagged_voiced_s": 0.35
+                }
+              ],
+              "low_intervals": [],
+              "jump_pct": 6.78,
+              "pitch_review": true
+            }
+          ],
+          "policy": {
+            "slopes": [
+              0.45,
+              0.2
+            ],
+            "max_down_st": 4.5,
+            "merge_gap_s": 0.12,
+            "pad_s": 0.08,
+            "fade_s": 0.05,
+            "min_high_improvement_pp": 5,
+            "max_jump_regression_pp": 2,
+            "min_spread_ratio": 0.55,
+            "max_candidates": 2,
+            "sustained_min_voiced_s": 0.12,
+            "sustained_gap_s": 0.05,
+            "sustained_threshold_st": 1.5,
+            "mask_max_fraction": 0.6
+          },
+          "candidates": [
+            {
+              "candidate": "SOFT.wav",
+              "edit": {
+                "slope": 0.45,
+                "border_hz": 206.298,
+                "tier_points": 313,
+                "altered_points": 173,
+                "total_samples": 151680,
+                "mask_samples": 65512,
+                "changed_samples": 65425,
+                "outside_mask_changed": 0,
+                "duration_exact": true,
+                "sha256": "c6f5c59e63940aaf0e7c423d5e08b20152b1a216d2ee7f903ddf4f3d09443ef5"
+              },
+              "measurement": [
+                {
+                  "file": "SOFT.wav",
+                  "sha256": "c6f5c59e63940aaf0e7c423d5e08b20152b1a216d2ee7f903ddf4f3d09443ef5",
+                  "start_s": 0,
+                  "end_s": 6.32,
+                  "duration_s": 6.32,
+                  "peak": 0.741918,
+                  "clip_samples": 0,
+                  "status": "measured",
+                  "voiced_frames": 271,
+                  "median_hz": 218.41,
+                  "mean_hz": 214.24,
+                  "p10_hz": 170.0,
+                  "p90_hz": 249.83,
+                  "spread_st": 6.665,
+                  "voiced_fraction": 0.432,
+                  "upper_hz": 249.97,
+                  "lower_hz": 132.41,
+                  "median_offset_st": 2.387,
+                  "high_pct": 9.96,
+                  "low_pct": 0.0,
+                  "high_intervals": [
+                    {
+                      "start_s": 1.198,
+                      "end_s": 1.337,
+                      "flagged_voiced_s": 0.13
+                    },
+                    {
+                      "start_s": 4.147,
+                      "end_s": 4.367,
+                      "flagged_voiced_s": 0.14
+                    }
+                  ],
+                  "low_intervals": [],
+                  "jump_pct": 2.66,
+                  "pitch_review": false
+                },
+                {
+                  "file": "SOFT.wav",
+                  "sha256": "c6f5c59e63940aaf0e7c423d5e08b20152b1a216d2ee7f903ddf4f3d09443ef5",
+                  "start_s": 0,
+                  "end_s": 6.32,
+                  "duration_s": 6.32,
+                  "peak": 0.741918,
+                  "clip_samples": 0,
+                  "status": "measured",
+                  "voiced_frames": 271,
+                  "median_hz": 218.41,
+                  "mean_hz": 214.24,
+                  "p10_hz": 170.0,
+                  "p90_hz": 249.83,
+                  "spread_st": 6.665,
+                  "voiced_fraction": 0.432,
+                  "upper_hz": 257.46,
+                  "lower_hz": 138.24,
+                  "median_offset_st": 2.823,
+                  "high_pct": 5.9,
+                  "low_pct": 0.0,
+                  "high_intervals": [],
+                  "low_intervals": [],
+                  "jump_pct": 2.66,
+                  "pitch_review": true
+                }
+              ],
+              "transcript": " 아침의 쌀이 참가해 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+              "errors": 4,
+              "checks": {
+                "exact_asr": false,
+                "exact_outside_pcm": true,
+                "exact_duration": true,
+                "dual_pitch": false,
+                "no_clip": true,
+                "high_reduction": true,
+                "spread": true,
+                "jump": true,
+                "low": true
+              }
+            },
+            {
+              "candidate": "TIGHT.wav",
+              "edit": {
+                "slope": 0.2,
+                "border_hz": 206.298,
+                "tier_points": 313,
+                "altered_points": 173,
+                "total_samples": 151680,
+                "mask_samples": 65512,
+                "changed_samples": 65426,
+                "outside_mask_changed": 0,
+                "duration_exact": true,
+                "sha256": "1951794213843ee2d4897992217ef124b60d000ff4815a71cef4416989813e29"
+              },
+              "measurement": [
+                {
+                  "file": "TIGHT.wav",
+                  "sha256": "1951794213843ee2d4897992217ef124b60d000ff4815a71cef4416989813e29",
+                  "start_s": 0,
+                  "end_s": 6.32,
+                  "duration_s": 6.32,
+                  "peak": 0.741918,
+                  "clip_samples": 0,
+                  "status": "measured",
+                  "voiced_frames": 272,
+                  "median_hz": 211.47,
+                  "mean_hz": 206.19,
+                  "p10_hz": 170.17,
+                  "p90_hz": 233.93,
+                  "spread_st": 5.51,
+                  "voiced_fraction": 0.434,
+                  "upper_hz": 249.97,
+                  "lower_hz": 132.41,
+                  "median_offset_st": 1.828,
+                  "high_pct": 4.78,
+                  "low_pct": 0.0,
+                  "high_intervals": [],
+                  "low_intervals": [],
+                  "jump_pct": 0.52,
+                  "pitch_review": false
+                },
+                {
+                  "file": "TIGHT.wav",
+                  "sha256": "1951794213843ee2d4897992217ef124b60d000ff4815a71cef4416989813e29",
+                  "start_s": 0,
+                  "end_s": 6.32,
+                  "duration_s": 6.32,
+                  "peak": 0.741918,
+                  "clip_samples": 0,
+                  "status": "measured",
+                  "voiced_frames": 272,
+                  "median_hz": 211.47,
+                  "mean_hz": 206.19,
+                  "p10_hz": 170.17,
+                  "p90_hz": 233.93,
+                  "spread_st": 5.51,
+                  "voiced_fraction": 0.434,
+                  "upper_hz": 257.46,
+                  "lower_hz": 138.24,
+                  "median_offset_st": 2.264,
+                  "high_pct": 2.94,
+                  "low_pct": 0.0,
+                  "high_intervals": [],
+                  "low_intervals": [],
+                  "jump_pct": 0.52,
+                  "pitch_review": false
+                }
+              ],
+              "transcript": " 아침의살을 참가해 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+              "errors": 4,
+              "checks": {
+                "exact_asr": false,
+                "exact_outside_pcm": true,
+                "exact_duration": true,
+                "dual_pitch": true,
+                "no_clip": true,
+                "high_reduction": true,
+                "spread": true,
+                "jump": true,
+                "low": true
+              }
+            }
+          ],
+          "regions": [
+            {
+              "start_s": 0.5075,
+              "end_s": 0.8275,
+              "flagged_frames": 16,
+              "kind": "V43_high_excursion"
+            },
+            {
+              "start_s": 0.8775,
+              "end_s": 1.6075,
+              "flagged_frames": 45,
+              "kind": "V43_high_excursion"
+            },
+            {
+              "start_s": 1.6675,
+              "end_s": 1.9875,
+              "flagged_frames": 16,
+              "kind": "V43_high_excursion"
+            },
+            {
+              "start_s": 4.0675,
+              "end_s": 4.6575,
+              "flagged_frames": 35,
+              "kind": "V43_high_excursion"
+            },
+            {
+              "start_s": 0.5075,
+              "end_s": 0.8475,
+              "flagged_frames": 18,
+              "kind": "V44_sustained_register"
+            },
+            {
+              "start_s": 0.7875,
+              "end_s": 1.1675,
+              "flagged_frames": 20,
+              "kind": "V44_sustained_register"
+            },
+            {
+              "start_s": 1.1175,
+              "end_s": 1.6075,
+              "flagged_frames": 32,
+              "kind": "V44_sustained_register"
+            },
+            {
+              "start_s": 1.6375,
+              "end_s": 2.1075,
+              "flagged_frames": 29,
+              "kind": "V44_sustained_register"
+            },
+            {
+              "start_s": 3.7775,
+              "end_s": 4.0875,
+              "flagged_frames": 15,
+              "kind": "V44_sustained_register"
+            },
+            {
+              "start_s": 4.2475,
+              "end_s": 4.6575,
+              "flagged_frames": 25,
+              "kind": "V44_sustained_register"
+            },
+            {
+              "start_s": 4.6875,
+              "end_s": 4.9675,
+              "flagged_frames": 12,
+              "kind": "V44_sustained_register"
+            }
+          ],
+          "trigger_upper_hz": 249.97,
+          "sustained_threshold_hz": 207.50181137154524,
+          "mask_fraction": 0.43190928270042195,
+          "selected": null,
+          "output_sha256": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e",
+          "source_unchanged": true,
+          "output_matches_source": true,
+          "decision": "ORIGINAL_RETAINED"
+        }
+      }
+    },
+    "whisper_large_v3": {
+      "status": "PASS",
+      "result": {
+        "repo": "Systran/faster-whisper-large-v3",
+        "revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+        "files": {
+          "tokenizer.json": {
+            "bytes": 2480617,
+            "sha256": "6d8cbd7cd0d8d5815e478dac67b85a26bbe77c1f5e0c6d76d1ce2abc0e5f21ca"
+          },
+          "model.bin": {
+            "bytes": 3087284237,
+            "sha256": "69f74147e3334731bc3a76048724833325d2ec74642fb52620eda87352e3d4f1"
+          },
+          "preprocessor_config.json": {
+            "bytes": 340,
+            "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711"
+          },
+          "vocabulary.json": {
+            "bytes": 1068114,
+            "sha256": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1"
+          },
+          "config.json": {
+            "bytes": 2394,
+            "sha256": "a9306624f5ec14270a014b647e5c316b6e03a662c369758d1b90697a7b0655b9"
+          }
+        },
+        "control": {
+          "transcript": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+          "errors": 0,
+          "chars": 22,
+          "cer": 0.0,
+          "file": "BF16_PHONETIC.wav"
+        },
+        "fresh": {
+          "transcript": " 아침 햇살이 창가에 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 0,
+          "chars": 26,
+          "cer": 0.0,
+          "file": "FEMALE_R03_RAW.wav"
+        },
+        "output": {
+          "transcript": " 아침 햇살이 창가에 내려앉았습니다.  오늘도 천천히 걸어봅니다.",
+          "errors": 0,
+          "chars": 26,
+          "cer": 0.0,
+          "file": "OUTPUT.wav"
+        }
+      }
+    }
+  },
+  "paid_api_used": false,
+  "human_listening": "HOLD",
+  "commercial_rights": "HOLD",
+  "durable_weight_storage": "HOLD: runner temporary; original upstream references and hashes recorded",
+  "protected_after": {
+    "r11_results/BF16_PHONETIC.wav": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "voice_qc_v41_results/REPORT.json": "ff2708c18b9d9c32693ff817cb7b83f05ae049336ee3050030a92297ca675c47",
+    "voice_qc_v44_results/REPORT.json": "c4d72d7896336e1da924572424149a9c34d0129aae1b71f3968438a93248e671",
+    "voice_qc_v44/engine.py": "899957f61424a734fd3891964f90e2919f1d0d84c07fcc80541cab08438c3b15",
+    "voice_qc_v2/voice_qc.py": "fea76c85f1a3133b38cdf44070d03e5a597459124bbd472bb78ae4abb81988bb"
+  },
+  "protected_unchanged": true,
+  "runtime": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "praat-parselmouth": "0.4.6",
+    "faster-whisper": "1.1.1",
+    "ctranslate2": "4.9.5",
+    "huggingface-hub": "2.8.0"
+  },
+  "quality_candidate_pass": false
+}
