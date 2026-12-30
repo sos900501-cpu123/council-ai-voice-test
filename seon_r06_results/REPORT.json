@@ -1,0 +1,3026 @@
+{
+  "project": "female A01 / SEON R06",
+  "scope": "C0 new synthetic female same-speaker comparison; no DAMON voice or data copied; no waveform pitch correction",
+  "expected": "비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다. 오래된 책을 읽는 아이가 창가에 앉아 있었습니다. 그 아이는 문득 생각했습니다. 우리는 어떤 순간을 오래 기억하게 될까요?",
+  "sentences": [
+    "비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.",
+    "오래된 책을 읽는 아이가 창가에 앉아 있었습니다.",
+    "그 아이는 문득 생각했습니다.",
+    "우리는 어떤 순간을 오래 기억하게 될까요?"
+  ],
+  "speech_input": {
+    "A_BASE": "비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다. 오래된 책을 읽는 아이가 창가에 앉아 있었습니다. 그 아이는 문득 생각했습니다. 우리는 어떤 순간을 오래 기억하게 될까요?",
+    "B_PHON_PROSODY": "비가 그친 뒤, 작은 꼰닙이 길가에 떨어져 있었습니다. 오래된 책을 잉는 아이가 창가에 앉아 있었습니다. 그 아이는 문득 생각했습니다. 우리는, 어떤 순간을 오래 기억하게 될까요?"
+  },
+  "settings": {
+    "A_BASE": {
+      "seed": 5281,
+      "temp": 0.72,
+      "sub_temp": 0.8
+    },
+    "B_PHON_PROSODY": {
+      "seed": 5281,
+      "temp": 0.72,
+      "sub_temp": 0.8
+    }
+  },
+  "source_commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+  "model_revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+  "protected_expected": {
+    "r11_results/BF16_PHONETIC.wav": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "voice_qc_v41_results/REPORT.json": "ff2708c18b9d9c32693ff817cb7b83f05ae049336ee3050030a92297ca675c47",
+    "voice_qc_v44_results/REPORT.json": "c4d72d7896336e1da924572424149a9c34d0129aae1b71f3968438a93248e671",
+    "voice_qc_v44/engine.py": "899957f61424a734fd3891964f90e2919f1d0d84c07fcc80541cab08438c3b15",
+    "voice_qc_v2/voice_qc.py": "fea76c85f1a3133b38cdf44070d03e5a597459124bbd472bb78ae4abb81988bb",
+    "voice_tech_recovery_r03_retry_results/FEMALE_R03_RAW.wav": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e",
+    "voice_tech_recovery_r03_retry_results/REPORT.json": "812e64f408183aace0ab2803c75cf7259298e44edabf3fcb7551f3d195d7c86b",
+    "voice_tech_recovery_r03_retry_results/V44_QC/OUTPUT.wav": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e",
+    "voice_tech_recovery_r03_retry_results/V44_QC/SOFT.wav": "c6f5c59e63940aaf0e7c423d5e08b20152b1a216d2ee7f903ddf4f3d09443ef5",
+    "voice_tech_recovery_r03_retry_results/V44_QC/TIGHT.wav": "1951794213843ee2d4897992217ef124b60d000ff4815a71cef4416989813e29",
+    "voice_tech_recovery_r04_results/MIN_SOFT.wav": "d2a587a34b9f3d6b7dbdd01379ab70b38991d280d80129656be462289df7e760",
+    "voice_tech_recovery_r04_results/MIN_TIGHT.wav": "ebd28c776eada699596e5ae267e58333f7eeab0f64c178dadb9882aa6366f637",
+    "voice_tech_recovery_r04_results/OUTPUT.wav": "976734ea0898cfd040b0e6746af0293eb32f2dd707e60e32d4acda94ae22e81e",
+    "voice_tech_recovery_r04_results/REPORT.json": "9100d359eec6542cb47d5bceb6da58b0a665fa39a721533717aea184ca7c33e8",
+    "seon_r05_results/A_BASE.wav": "e807c90e58c5bee120d3e5494cfece68989ababd00eeb27c9170249b5054144f",
+    "seon_r05_results/B_SUBTEMP.wav": "6ff094f395a262771c2fb02541049094f552ecd2ecdbcc07ddea9b671776d0af",
+    "seon_r05_results/REPORT.json": "34c7d9da8859a4dfc708bd1c154389dc2416563a86787c08065f76b2a852bf0e",
+    "voice_tech_recovery_r03_retry_results/MANIFEST.json": "1625ea3e2503746233dda2c8ad9c9dfc7f38ba8fd90fb94abfbb3f0eac74b617",
+    "voice_tech_recovery_r04_results/MANIFEST.json": "fe2c7f89c801d488f31763971ed59c27b93b91577407999f2d7eda1498cd9f58",
+    "seon_r05_results/MANIFEST.json": "03e4385c5b0da4a935b8dbb087e4a2dc6a647853ed5896b1adcd9657b618ba10"
+  },
+  "policy": {
+    "slopes": [
+      0.45,
+      0.2
+    ],
+    "max_down_st": 4.5,
+    "merge_gap_s": 0.12,
+    "pad_s": 0.08,
+    "fade_s": 0.05,
+    "min_high_improvement_pp": 5,
+    "max_jump_regression_pp": 2,
+    "min_spread_ratio": 0.55,
+    "max_candidates": 2,
+    "sustained_min_voiced_s": 0.12,
+    "sustained_gap_s": 0.05,
+    "sustained_threshold_st": 1.5,
+    "mask_max_fraction": 0.6
+  },
+  "profiles": [
+    {
+      "status": "measured",
+      "voiced_frames": 236,
+      "median_hz": 190.28,
+      "mean_hz": 187.36,
+      "p10_hz": 144.39,
+      "p90_hz": 229.22,
+      "spread_st": 8.002,
+      "voiced_fraction": 0.497,
+      "version": "1.0.0",
+      "reference_sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+      "upper_hz": 249.97,
+      "lower_hz": 132.41,
+      "calibration_seconds": 4.8,
+      "policy": "review only; upper/lower reference quantile plus 1.5 semitones; minimum 8 percentage-point excess; human approval required",
+      "reference_high_pct": 8.05,
+      "reference_low_pct": 0.0
+    },
+    {
+      "status": "measured",
+      "median_hz": 185.55,
+      "mean_hz": 189.0,
+      "p10_hz": 150.75,
+      "p90_hz": 236.09,
+      "spread_st": 7.766,
+      "version": "4.1 equal-utterance quantile pool",
+      "upper_hz": 257.46,
+      "lower_hz": 138.24,
+      "calibration_sources": 4,
+      "actual_voiced_frames": 1146,
+      "calibration_seconds": 23.66,
+      "reference_high_pct": 3.98,
+      "reference_low_pct": 1.87,
+      "voiced_frames_weighted_grid": 804
+    }
+  ],
+  "reuse": {
+    "SEON_R05": "pinned CPU engine and dual ASR/QC, anchor protected; do not reuse failed low sub-temperature setting",
+    "DAMON_P03_R07": "transfer validated reference protection, same-text comparison, F0 spread and low-level silence measurement only; different engine: x-vector-only synthesis not supported/validated here; DAMON raw/embedding not uploaded or used",
+    "DAMON_P03_R05": "meaning-unit punctuation and sentence ending design; direct emotion parameter unverified"
+  },
+  "fixed_test_plan": {
+    "variable": "joint front-end bundle: 꽃잎→꼰닙, 읽는→잉는; commas at two meaningful pause positions; A and B canonical same, all engine parameters fixed. No claim of attribution to either component separately.",
+    "expression_design": "statement: restrained warmth; third sentence reflective; question: natural curiosity and ending. No stage directions fed to TTS, no explicit emotion parameter assumed.",
+    "goal": "15–20 sec target; 10–25 sec hard pilot duration gate; exact both ASRs against canonical spelling; both frozen pitch profiles normal; no clipped samples; preserve spread and jump/low safety. B relative A require 5 pp high excess drop or A failed and B passes all gates; no adoption without human listening.",
+    "sentence_probe": "Large-v3 word timestamps; sequential ending token match, per-sentence pitch using frozen tracking, ending final voiced 450ms F0, inter-sentence gap; unmatched HOLD. Not proof of emotion or naturalness.",
+    "stop": "two samples maximum, no retune, no long synthesis"
+  },
+  "stages": {
+    "qwentts_build": {
+      "status": "PASS",
+      "result": {
+        "binary_sha256": "cc0ec5c07e0da81d14630283d70c0d92ff2d97e8bce59a63a05b452fde5e6843",
+        "commit": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153"
+      }
+    },
+    "qwen-talker-1.7b-base-BF16.gguf": {
+      "status": "PASS",
+      "result": {
+        "bytes": 3876199616,
+        "sha256": "7f4567113f3aa07e842fac6d17a10a98cf3d0068c0871ac245ac9befc63affa5"
+      }
+    },
+    "qwen-tokenizer-12hz-BF16.gguf": {
+      "status": "PASS",
+      "result": {
+        "bytes": 358980384,
+        "sha256": "cc04d7352ff4cb339435cdccf59cf38e6e92f3cf789bc94a6a1b467093bafa18"
+      }
+    },
+    "A_BASE_synthesis": {
+      "status": "PASS",
+      "result": {
+        "sha256": "e203364435fb656ffbf2a79bb29d30b184a7dbfb1eb9431c9ec54d3e0e5c42ba",
+        "duration_s": 15.2,
+        "peak": 0.6523405313491821,
+        "rms_dbfs": -17.412253733947708,
+        "praat_f0_median_hz": 214.2452944687684,
+        "praat_f0_p10_hz": 155.84247680766788,
+        "praat_f0_p90_hz": 291.4919586943268,
+        "hnr_median_db": 19.092715717939573,
+        "ltas_band_energy_fraction": [
+          {
+            "hz": [
+              0,
+              500
+            ],
+            "fraction": 0.8881061809640342
+          },
+          {
+            "hz": [
+              500,
+              1000
+            ],
+            "fraction": 0.09789276197659226
+          },
+          {
+            "hz": [
+              1000,
+              2000
+            ],
+            "fraction": 0.007087081103522799
+          },
+          {
+            "hz": [
+              2000,
+              4000
+            ],
+            "fraction": 0.004123838809657361
+          },
+          {
+            "hz": [
+              4000,
+              8000
+            ],
+            "fraction": 0.002043455456332021
+          },
+          {
+            "hz": [
+              8000,
+              12000
+            ],
+            "fraction": 0.000746681685078277
+          }
+        ],
+        "dual_profiles": [
+          {
+            "file": "A_BASE.wav",
+            "sha256": "e203364435fb656ffbf2a79bb29d30b184a7dbfb1eb9431c9ec54d3e0e5c42ba",
+            "start_s": 0,
+            "end_s": 15.2,
+            "duration_s": 15.2,
+            "peak": 0.652341,
+            "clip_samples": 0,
+            "status": "measured",
+            "voiced_frames": 732,
+            "median_hz": 218.84,
+            "mean_hz": 226.01,
+            "p10_hz": 165.02,
+            "p90_hz": 292.72,
+            "spread_st": 9.923,
+            "voiced_fraction": 0.483,
+            "upper_hz": 249.97,
+            "lower_hz": 132.41,
+            "median_offset_st": 2.421,
+            "high_pct": 33.74,
+            "low_pct": 0.68,
+            "high_intervals": [
+              {
+                "start_s": 1.567,
+                "end_s": 2.147,
+                "flagged_voiced_s": 0.42
+              },
+              {
+                "start_s": 2.688,
+                "end_s": 3.017,
+                "flagged_voiced_s": 0.28
+              },
+              {
+                "start_s": 4.867,
+                "end_s": 5.377,
+                "flagged_voiced_s": 0.38
+              },
+              {
+                "start_s": 6.308,
+                "end_s": 6.617,
+                "flagged_voiced_s": 0.3
+              },
+              {
+                "start_s": 9.547,
+                "end_s": 10.098,
+                "flagged_voiced_s": 0.33
+              },
+              {
+                "start_s": 11.797,
+                "end_s": 11.947,
+                "flagged_voiced_s": 0.15
+              },
+              {
+                "start_s": 12.207,
+                "end_s": 12.787,
+                "flagged_voiced_s": 0.4
+              }
+            ],
+            "low_intervals": [],
+            "jump_pct": 11.06,
+            "pitch_review": true
+          },
+          {
+            "file": "A_BASE.wav",
+            "sha256": "e203364435fb656ffbf2a79bb29d30b184a7dbfb1eb9431c9ec54d3e0e5c42ba",
+            "start_s": 0,
+            "end_s": 15.2,
+            "duration_s": 15.2,
+            "peak": 0.652341,
+            "clip_samples": 0,
+            "status": "measured",
+            "voiced_frames": 732,
+            "median_hz": 218.84,
+            "mean_hz": 226.01,
+            "p10_hz": 165.02,
+            "p90_hz": 292.72,
+            "spread_st": 9.923,
+            "voiced_fraction": 0.483,
+            "upper_hz": 257.46,
+            "lower_hz": 138.24,
+            "median_offset_st": 2.857,
+            "high_pct": 30.46,
+            "low_pct": 2.6,
+            "high_intervals": [
+              {
+                "start_s": 1.587,
+                "end_s": 2.147,
+                "flagged_voiced_s": 0.37
+              },
+              {
+                "start_s": 2.688,
+                "end_s": 3.007,
+                "flagged_voiced_s": 0.27
+              },
+              {
+                "start_s": 4.957,
+                "end_s": 5.377,
+                "flagged_voiced_s": 0.32
+              },
+              {
+                "start_s": 6.308,
+                "end_s": 6.617,
+                "flagged_voiced_s": 0.3
+              },
+              {
+                "start_s": 9.547,
+                "end_s": 10.098,
+                "flagged_voiced_s": 0.33
+              },
+              {
+                "start_s": 11.807,
+                "end_s": 11.938,
+                "flagged_voiced_s": 0.13
+              },
+              {
+                "start_s": 12.207,
+                "end_s": 12.787,
+                "flagged_voiced_s": 0.39
+              }
+            ],
+            "low_intervals": [],
+            "jump_pct": 11.06,
+            "pitch_review": true
+          }
+        ],
+        "note": "F0/HNR/spectral proxy only; not speaker identity or perceived naturalness",
+        "elapsed_s": 65.47397501200001,
+        "listen16_sha256": "3d23a3f600c766d4e46e38092c463793c48d46c458b335c7d92cb51b581b1aa6"
+      }
+    },
+    "B_PHON_PROSODY_synthesis": {
+      "status": "PASS",
+      "result": {
+        "sha256": "f23d990fdf5270d1fbe4752a072021f9867e7ea3157289620a26fb4abb8b3955",
+        "duration_s": 15.92,
+        "peak": 0.6728758811950684,
+        "rms_dbfs": -17.450639295517895,
+        "praat_f0_median_hz": 209.86202905001505,
+        "praat_f0_p10_hz": 149.3891416489191,
+        "praat_f0_p90_hz": 287.5305242263806,
+        "hnr_median_db": 18.58723847669944,
+        "ltas_band_energy_fraction": [
+          {
+            "hz": [
+              0,
+              500
+            ],
+            "fraction": 0.8908293562144404
+          },
+          {
+            "hz": [
+              500,
+              1000
+            ],
+            "fraction": 0.09542150742140318
+          },
+          {
+            "hz": [
+              1000,
+              2000
+            ],
+            "fraction": 0.007441831895600569
+          },
+          {
+            "hz": [
+              2000,
+              4000
+            ],
+            "fraction": 0.003575452820251443
+          },
+          {
+            "hz": [
+              4000,
+              8000
+            ],
+            "fraction": 0.0019633605398713793
+          },
+          {
+            "hz": [
+              8000,
+              12000
+            ],
+            "fraction": 0.0007684911040831476
+          }
+        ],
+        "dual_profiles": [
+          {
+            "file": "B_PHON_PROSODY.wav",
+            "sha256": "f23d990fdf5270d1fbe4752a072021f9867e7ea3157289620a26fb4abb8b3955",
+            "start_s": 0,
+            "end_s": 15.92,
+            "duration_s": 15.92,
+            "peak": 0.672876,
+            "clip_samples": 0,
+            "status": "measured",
+            "voiced_frames": 746,
+            "median_hz": 216.57,
+            "mean_hz": 220.19,
+            "p10_hz": 162.8,
+            "p90_hz": 288.96,
+            "spread_st": 9.933,
+            "voiced_fraction": 0.47,
+            "upper_hz": 249.97,
+            "lower_hz": 132.41,
+            "median_offset_st": 2.24,
+            "high_pct": 26.41,
+            "low_pct": 1.21,
+            "high_intervals": [
+              {
+                "start_s": 2.908,
+                "end_s": 3.347,
+                "flagged_voiced_s": 0.31
+              },
+              {
+                "start_s": 5.277,
+                "end_s": 5.697,
+                "flagged_voiced_s": 0.34
+              },
+              {
+                "start_s": 6.577,
+                "end_s": 6.877,
+                "flagged_voiced_s": 0.3
+              },
+              {
+                "start_s": 9.768,
+                "end_s": 10.328,
+                "flagged_voiced_s": 0.37
+              },
+              {
+                "start_s": 12.857,
+                "end_s": 13.188,
+                "flagged_voiced_s": 0.28
+              }
+            ],
+            "low_intervals": [],
+            "jump_pct": 9.41,
+            "pitch_review": true
+          },
+          {
+            "file": "B_PHON_PROSODY.wav",
+            "sha256": "f23d990fdf5270d1fbe4752a072021f9867e7ea3157289620a26fb4abb8b3955",
+            "start_s": 0,
+            "end_s": 15.92,
+            "duration_s": 15.92,
+            "peak": 0.672876,
+            "clip_samples": 0,
+            "status": "measured",
+            "voiced_frames": 746,
+            "median_hz": 216.57,
+            "mean_hz": 220.19,
+            "p10_hz": 162.8,
+            "p90_hz": 288.96,
+            "spread_st": 9.933,
+            "voiced_fraction": 0.47,
+            "upper_hz": 257.46,
+            "lower_hz": 138.24,
+            "median_offset_st": 2.676,
+            "high_pct": 23.19,
+            "low_pct": 3.62,
+            "high_intervals": [
+              {
+                "start_s": 2.987,
+                "end_s": 3.337,
+                "flagged_voiced_s": 0.29
+              },
+              {
+                "start_s": 5.277,
+                "end_s": 5.688,
+                "flagged_voiced_s": 0.31
+              },
+              {
+                "start_s": 6.577,
+                "end_s": 6.877,
+                "flagged_voiced_s": 0.3
+              },
+              {
+                "start_s": 9.768,
+                "end_s": 10.328,
+                "flagged_voiced_s": 0.36
+              },
+              {
+                "start_s": 12.857,
+                "end_s": 13.178,
+                "flagged_voiced_s": 0.27
+              }
+            ],
+            "low_intervals": [],
+            "jump_pct": 9.41,
+            "pitch_review": true
+          }
+        ],
+        "note": "F0/HNR/spectral proxy only; not speaker identity or perceived naturalness",
+        "elapsed_s": 66.407277222,
+        "listen16_sha256": "258bc8af92c5e418e1d23b3cd4443679e903a8382f2760942c7414d27433c4c8"
+      }
+    },
+    "whisper_small": {
+      "status": "PASS",
+      "result": {
+        "revision": "536b0662742c02347bc0e980a01041f333bce120",
+        "weights_verified": true,
+        "control": {
+          "transcript": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요",
+          "chars": 22,
+          "errors": 0,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 4.16,
+              "text": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요",
+              "avg_logprob": -0.3158195114135742,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.54,
+                  "word": " 곁에",
+                  "probability": 0.7313981105883917
+                },
+                {
+                  "start_s": 0.54,
+                  "end_s": 0.72,
+                  "word": " 있는",
+                  "probability": 0.9761260747909546
+                },
+                {
+                  "start_s": 0.72,
+                  "end_s": 1.24,
+                  "word": " 사람의",
+                  "probability": 0.9879975914955139
+                },
+                {
+                  "start_s": 1.24,
+                  "end_s": 1.86,
+                  "word": " 따뜻한",
+                  "probability": 0.990608423948288
+                },
+                {
+                  "start_s": 1.86,
+                  "end_s": 2.12,
+                  "word": " 말,",
+                  "probability": 0.99803227186203
+                },
+                {
+                  "start_s": 2.46,
+                  "end_s": 3.06,
+                  "word": " 한마디도",
+                  "probability": 0.947563037276268
+                },
+                {
+                  "start_s": 3.06,
+                  "end_s": 3.42,
+                  "word": " 잊고",
+                  "probability": 0.8215916057427725
+                },
+                {
+                  "start_s": 3.42,
+                  "end_s": 4.16,
+                  "word": " 살아가지요",
+                  "probability": 0.81929878393809
+                }
+              ]
+            }
+          ]
+        },
+        "results": {
+          "A_BASE": {
+            "transcript": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.  오래된 책을 읽는 아이가 창가에 앉아 있었습니다.  그 아이는 문득 생각했습니다.  우리는 어떤 순간을 오래 기억하게 될까요?",
+            "chars": 70,
+            "errors": 0,
+            "cer": 0.0,
+            "segments": [
+              {
+                "start_s": 0.0,
+                "end_s": 3.66,
+                "text": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.",
+                "avg_logprob": -0.12425257099999322,
+                "words": [
+                  {
+                    "start_s": 0.0,
+                    "end_s": 0.62,
+                    "word": " 비가",
+                    "probability": 0.9670584201812744
+                  },
+                  {
+                    "start_s": 0.62,
+                    "end_s": 0.9,
+                    "word": " 그친",
+                    "probability": 0.9732072651386261
+                  },
+                  {
+                    "start_s": 0.9,
+                    "end_s": 1.1,
+                    "word": " 뒤",
+                    "probability": 0.9784624576568604
+                  },
+                  {
+                    "start_s": 1.1,
+                    "end_s": 1.56,
+                    "word": " 작은",
+                    "probability": 0.9552375674247742
+                  },
+                  {
+                    "start_s": 1.56,
+                    "end_s": 2.1,
+                    "word": " 꽃잎이",
+                    "probability": 0.974819615483284
+                  },
+                  {
+                    "start_s": 2.1,
+                    "end_s": 2.6,
+                    "word": " 길가에",
+                    "probability": 0.9345711469650269
+                  },
+                  {
+                    "start_s": 2.6,
+                    "end_s": 3.02,
+                    "word": " 떨어져",
+                    "probability": 0.9958755075931549
+                  },
+                  {
+                    "start_s": 3.02,
+                    "end_s": 3.66,
+                    "word": " 있었습니다.",
+                    "probability": 0.9957371652126312
+                  }
+                ]
+              },
+              {
+                "start_s": 4.64,
+                "end_s": 7.56,
+                "text": " 오래된 책을 읽는 아이가 창가에 앉아 있었습니다.",
+                "avg_logprob": -0.12425257099999322,
+                "words": [
+                  {
+                    "start_s": 4.64,
+                    "end_s": 5.08,
+                    "word": " 오래된",
+                    "probability": 0.9861982862154642
+                  },
+                  {
+                    "start_s": 5.08,
+                    "end_s": 5.4,
+                    "word": " 책을",
+                    "probability": 0.9986577928066254
+                  },
+                  {
+                    "start_s": 5.4,
+                    "end_s": 5.68,
+                    "word": " 읽는",
+                    "probability": 0.9976368248462677
+                  },
+                  {
+                    "start_s": 5.68,
+                    "end_s": 6.02,
+                    "word": " 아이가",
+                    "probability": 0.9410950541496277
+                  },
+                  {
+                    "start_s": 6.02,
+                    "end_s": 6.64,
+                    "word": " 창가에",
+                    "probability": 0.9038872520128886
+                  },
+                  {
+                    "start_s": 6.64,
+                    "end_s": 6.98,
+                    "word": " 앉아",
+                    "probability": 0.9985261857509613
+                  },
+                  {
+                    "start_s": 6.98,
+                    "end_s": 7.56,
+                    "word": " 있었습니다.",
+                    "probability": 0.9868764877319336
+                  }
+                ]
+              },
+              {
+                "start_s": 8.68,
+                "end_s": 10.22,
+                "text": " 그 아이는 문득 생각했습니다.",
+                "avg_logprob": -0.12425257099999322,
+                "words": [
+                  {
+                    "start_s": 8.68,
+                    "end_s": 8.76,
+                    "word": " 그",
+                    "probability": 0.9953719973564148
+                  },
+                  {
+                    "start_s": 8.76,
+                    "end_s": 9.18,
+                    "word": " 아이는",
+                    "probability": 0.9553722739219666
+                  },
+                  {
+                    "start_s": 9.18,
+                    "end_s": 9.62,
+                    "word": " 문득",
+                    "probability": 0.9497873187065125
+                  },
+                  {
+                    "start_s": 9.62,
+                    "end_s": 10.22,
+                    "word": " 생각했습니다.",
+                    "probability": 0.9860591292381287
+                  }
+                ]
+              },
+              {
+                "start_s": 11.54,
+                "end_s": 14.04,
+                "text": " 우리는 어떤 순간을 오래 기억하게 될까요?",
+                "avg_logprob": -0.12425257099999322,
+                "words": [
+                  {
+                    "start_s": 11.54,
+                    "end_s": 11.8,
+                    "word": " 우리는",
+                    "probability": 0.9360599517822266
+                  },
+                  {
+                    "start_s": 11.8,
+                    "end_s": 12.22,
+                    "word": " 어떤",
+                    "probability": 0.9964432120323181
+                  },
+                  {
+                    "start_s": 12.22,
+                    "end_s": 12.8,
+                    "word": " 순간을",
+                    "probability": 0.9770830273628235
+                  },
+                  {
+                    "start_s": 12.8,
+                    "end_s": 13.02,
+                    "word": " 오래",
+                    "probability": 0.9915603995323181
+                  },
+                  {
+                    "start_s": 13.02,
+                    "end_s": 13.64,
+                    "word": " 기억하게",
+                    "probability": 0.9972006380558014
+                  },
+                  {
+                    "start_s": 13.64,
+                    "end_s": 14.04,
+                    "word": " 될까요?",
+                    "probability": 0.9876645803451538
+                  }
+                ]
+              }
+            ]
+          },
+          "B_PHON_PROSODY": {
+            "transcript": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.  오래된 책을 읽는 아이가 창가에 앉아 있었습니다.  그 아이는 문득 생각했습니다.  우리는 어떤 순간을 오래 기억하게 될까요?",
+            "chars": 70,
+            "errors": 0,
+            "cer": 0.0,
+            "segments": [
+              {
+                "start_s": 0.0,
+                "end_s": 3.98,
+                "text": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.",
+                "avg_logprob": -0.228956919813913,
+                "words": [
+                  {
+                    "start_s": 0.0,
+                    "end_s": 0.62,
+                    "word": " 비가",
+                    "probability": 0.9595495164394379
+                  },
+                  {
+                    "start_s": 0.62,
+                    "end_s": 0.94,
+                    "word": " 그친",
+                    "probability": 0.974355936050415
+                  },
+                  {
+                    "start_s": 0.94,
+                    "end_s": 1.16,
+                    "word": " 뒤",
+                    "probability": 0.9586461186408997
+                  },
+                  {
+                    "start_s": 1.16,
+                    "end_s": 1.8,
+                    "word": " 작은",
+                    "probability": 0.9182111620903015
+                  },
+                  {
+                    "start_s": 1.8,
+                    "end_s": 2.34,
+                    "word": " 꽃잎이",
+                    "probability": 0.8791177421808243
+                  },
+                  {
+                    "start_s": 2.34,
+                    "end_s": 2.9,
+                    "word": " 길가에",
+                    "probability": 0.9296350876490275
+                  },
+                  {
+                    "start_s": 2.9,
+                    "end_s": 3.32,
+                    "word": " 떨어져",
+                    "probability": 0.9946180284023285
+                  },
+                  {
+                    "start_s": 3.32,
+                    "end_s": 3.98,
+                    "word": " 있었습니다.",
+                    "probability": 0.9954255819320679
+                  }
+                ]
+              },
+              {
+                "start_s": 4.92,
+                "end_s": 7.8,
+                "text": " 오래된 책을 읽는 아이가 창가에 앉아 있었습니다.",
+                "avg_logprob": -0.228956919813913,
+                "words": [
+                  {
+                    "start_s": 4.92,
+                    "end_s": 5.4,
+                    "word": " 오래된",
+                    "probability": 0.9863938093185425
+                  },
+                  {
+                    "start_s": 5.4,
+                    "end_s": 5.7,
+                    "word": " 책을",
+                    "probability": 0.9981773495674133
+                  },
+                  {
+                    "start_s": 5.7,
+                    "end_s": 5.98,
+                    "word": " 읽는",
+                    "probability": 0.9975614547729492
+                  },
+                  {
+                    "start_s": 5.98,
+                    "end_s": 6.28,
+                    "word": " 아이가",
+                    "probability": 0.94621941447258
+                  },
+                  {
+                    "start_s": 6.28,
+                    "end_s": 6.9,
+                    "word": " 창가에",
+                    "probability": 0.9408546686172485
+                  },
+                  {
+                    "start_s": 6.9,
+                    "end_s": 7.24,
+                    "word": " 앉아",
+                    "probability": 0.998609185218811
+                  },
+                  {
+                    "start_s": 7.24,
+                    "end_s": 7.8,
+                    "word": " 있었습니다.",
+                    "probability": 0.9835942983627319
+                  }
+                ]
+              },
+              {
+                "start_s": 8.9,
+                "end_s": 10.5,
+                "text": " 그 아이는 문득 생각했습니다.",
+                "avg_logprob": -0.228956919813913,
+                "words": [
+                  {
+                    "start_s": 8.9,
+                    "end_s": 9.0,
+                    "word": " 그",
+                    "probability": 0.9941173791885376
+                  },
+                  {
+                    "start_s": 9.0,
+                    "end_s": 9.42,
+                    "word": " 아이는",
+                    "probability": 0.967233270406723
+                  },
+                  {
+                    "start_s": 9.42,
+                    "end_s": 9.86,
+                    "word": " 문득",
+                    "probability": 0.9846264918645223
+                  },
+                  {
+                    "start_s": 9.86,
+                    "end_s": 10.5,
+                    "word": " 생각했습니다.",
+                    "probability": 0.9920941591262817
+                  }
+                ]
+              },
+              {
+                "start_s": 11.74,
+                "end_s": 14.78,
+                "text": " 우리는 어떤 순간을 오래 기억하게 될까요?",
+                "avg_logprob": -0.228956919813913,
+                "words": [
+                  {
+                    "start_s": 11.74,
+                    "end_s": 12.08,
+                    "word": " 우리는",
+                    "probability": 0.8527125120162964
+                  },
+                  {
+                    "start_s": 12.08,
+                    "end_s": 12.86,
+                    "word": " 어떤",
+                    "probability": 0.9436681866645813
+                  },
+                  {
+                    "start_s": 12.86,
+                    "end_s": 13.46,
+                    "word": " 순간을",
+                    "probability": 0.9780297577381134
+                  },
+                  {
+                    "start_s": 13.46,
+                    "end_s": 13.72,
+                    "word": " 오래",
+                    "probability": 0.986663818359375
+                  },
+                  {
+                    "start_s": 13.72,
+                    "end_s": 14.38,
+                    "word": " 기억하게",
+                    "probability": 0.9974044859409332
+                  },
+                  {
+                    "start_s": 14.38,
+                    "end_s": 14.78,
+                    "word": " 될까요?",
+                    "probability": 0.9871126711368561
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "whisper_large_v3": {
+      "status": "PASS",
+      "result": {
+        "revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+        "weights_verified": true,
+        "control": {
+          "transcript": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+          "chars": 22,
+          "errors": 0,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 4.04,
+              "text": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+              "avg_logprob": -0.06282978619520481,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.5,
+                  "word": " 곁에",
+                  "probability": 0.9982864658037821
+                },
+                {
+                  "start_s": 0.5,
+                  "end_s": 0.64,
+                  "word": " 있는",
+                  "probability": 0.9999215602874756
+                },
+                {
+                  "start_s": 0.64,
+                  "end_s": 1.16,
+                  "word": " 사람의",
+                  "probability": 0.9996705651283264
+                },
+                {
+                  "start_s": 1.16,
+                  "end_s": 1.76,
+                  "word": " 따뜻한",
+                  "probability": 0.9975998103618622
+                },
+                {
+                  "start_s": 1.76,
+                  "end_s": 2.06,
+                  "word": " 말,",
+                  "probability": 0.9992915391921997
+                },
+                {
+                  "start_s": 2.16,
+                  "end_s": 2.96,
+                  "word": " 한마디도",
+                  "probability": 0.9477383643388748
+                },
+                {
+                  "start_s": 2.96,
+                  "end_s": 3.32,
+                  "word": " 잊고",
+                  "probability": 0.9912594556808472
+                },
+                {
+                  "start_s": 3.32,
+                  "end_s": 4.04,
+                  "word": " 살아가지요.",
+                  "probability": 0.9867203831672668
+                }
+              ]
+            }
+          ]
+        },
+        "results": {
+          "A_BASE": {
+            "transcript": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.  오래된 책을 읽는 아이가 창가에 앉아 있었습니다.  그 아이는 문득 생각했습니다.  우리는 어떤 순간을 오래 기억하게 될까요?",
+            "chars": 70,
+            "errors": 0,
+            "cer": 0.0,
+            "segments": [
+              {
+                "start_s": 0.0,
+                "end_s": 3.48,
+                "text": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.",
+                "avg_logprob": -0.09699966699358016,
+                "words": [
+                  {
+                    "start_s": 0.0,
+                    "end_s": 0.54,
+                    "word": " 비가",
+                    "probability": 0.9788948893547058
+                  },
+                  {
+                    "start_s": 0.54,
+                    "end_s": 0.8,
+                    "word": " 그친",
+                    "probability": 0.9996545612812042
+                  },
+                  {
+                    "start_s": 0.8,
+                    "end_s": 1.02,
+                    "word": " 뒤",
+                    "probability": 0.9990988969802856
+                  },
+                  {
+                    "start_s": 1.02,
+                    "end_s": 1.5,
+                    "word": " 작은",
+                    "probability": 0.9785684943199158
+                  },
+                  {
+                    "start_s": 1.5,
+                    "end_s": 2.06,
+                    "word": " 꽃잎이",
+                    "probability": 0.999674528837204
+                  },
+                  {
+                    "start_s": 2.06,
+                    "end_s": 2.5,
+                    "word": " 길가에",
+                    "probability": 0.9997046192487081
+                  },
+                  {
+                    "start_s": 2.5,
+                    "end_s": 2.96,
+                    "word": " 떨어져",
+                    "probability": 0.9998320639133453
+                  },
+                  {
+                    "start_s": 2.96,
+                    "end_s": 3.48,
+                    "word": " 있었습니다.",
+                    "probability": 0.9997124373912811
+                  }
+                ]
+              },
+              {
+                "start_s": 4.72,
+                "end_s": 7.44,
+                "text": " 오래된 책을 읽는 아이가 창가에 앉아 있었습니다.",
+                "avg_logprob": -0.09699966699358016,
+                "words": [
+                  {
+                    "start_s": 4.54,
+                    "end_s": 5.0,
+                    "word": " 오래된",
+                    "probability": 0.9994944135348002
+                  },
+                  {
+                    "start_s": 5.0,
+                    "end_s": 5.34,
+                    "word": " 책을",
+                    "probability": 0.9998435080051422
+                  },
+                  {
+                    "start_s": 5.34,
+                    "end_s": 5.62,
+                    "word": " 읽는",
+                    "probability": 0.9997438490390778
+                  },
+                  {
+                    "start_s": 5.62,
+                    "end_s": 5.94,
+                    "word": " 아이가",
+                    "probability": 0.9992464780807495
+                  },
+                  {
+                    "start_s": 5.94,
+                    "end_s": 6.54,
+                    "word": " 창가에",
+                    "probability": 0.9979716738065084
+                  },
+                  {
+                    "start_s": 6.54,
+                    "end_s": 6.92,
+                    "word": " 앉아",
+                    "probability": 0.9998277127742767
+                  },
+                  {
+                    "start_s": 6.92,
+                    "end_s": 7.44,
+                    "word": " 있었습니다.",
+                    "probability": 0.9474759697914124
+                  }
+                ]
+              },
+              {
+                "start_s": 7.76,
+                "end_s": 10.12,
+                "text": " 그 아이는 문득 생각했습니다.",
+                "avg_logprob": -0.09699966699358016,
+                "words": [
+                  {
+                    "start_s": 7.76,
+                    "end_s": 8.68,
+                    "word": " 그",
+                    "probability": 0.9994634985923767
+                  },
+                  {
+                    "start_s": 8.68,
+                    "end_s": 9.12,
+                    "word": " 아이는",
+                    "probability": 0.9994609355926514
+                  },
+                  {
+                    "start_s": 9.12,
+                    "end_s": 9.58,
+                    "word": " 문득",
+                    "probability": 0.9997600317001343
+                  },
+                  {
+                    "start_s": 9.58,
+                    "end_s": 10.12,
+                    "word": " 생각했습니다.",
+                    "probability": 0.9995992183685303
+                  }
+                ]
+              },
+              {
+                "start_s": 11.56,
+                "end_s": 14.02,
+                "text": " 우리는 어떤 순간을 오래 기억하게 될까요?",
+                "avg_logprob": -0.09699966699358016,
+                "words": [
+                  {
+                    "start_s": 11.260000000000002,
+                    "end_s": 11.72,
+                    "word": " 우리는",
+                    "probability": 0.9834169745445251
+                  },
+                  {
+                    "start_s": 11.72,
+                    "end_s": 12.1,
+                    "word": " 어떤",
+                    "probability": 0.9995988011360168
+                  },
+                  {
+                    "start_s": 12.1,
+                    "end_s": 12.76,
+                    "word": " 순간을",
+                    "probability": 0.9998961687088013
+                  },
+                  {
+                    "start_s": 12.76,
+                    "end_s": 12.94,
+                    "word": " 오래",
+                    "probability": 0.9971297383308411
+                  },
+                  {
+                    "start_s": 12.94,
+                    "end_s": 13.54,
+                    "word": " 기억하게",
+                    "probability": 0.9997929036617279
+                  },
+                  {
+                    "start_s": 13.54,
+                    "end_s": 14.02,
+                    "word": " 될까요?",
+                    "probability": 0.999872624874115
+                  }
+                ]
+              }
+            ]
+          },
+          "B_PHON_PROSODY": {
+            "transcript": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.  오래된 책을 읽는 아이가 창가에 앉아 있었습니다.  그 아이는 문득 생각했습니다.  우리는 어떤 순간을 오래 기억하게 될까요?",
+            "chars": 70,
+            "errors": 0,
+            "cer": 0.0,
+            "segments": [
+              {
+                "start_s": 0.0,
+                "end_s": 3.82,
+                "text": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.",
+                "avg_logprob": -0.09274090306153374,
+                "words": [
+                  {
+                    "start_s": 0.0,
+                    "end_s": 0.56,
+                    "word": " 비가",
+                    "probability": 0.9917357265949249
+                  },
+                  {
+                    "start_s": 0.56,
+                    "end_s": 0.84,
+                    "word": " 그친",
+                    "probability": 0.9996091425418854
+                  },
+                  {
+                    "start_s": 0.84,
+                    "end_s": 1.08,
+                    "word": " 뒤",
+                    "probability": 0.9988000392913818
+                  },
+                  {
+                    "start_s": 1.08,
+                    "end_s": 1.7,
+                    "word": " 작은",
+                    "probability": 0.8719207048416138
+                  },
+                  {
+                    "start_s": 1.7,
+                    "end_s": 2.3,
+                    "word": " 꽃잎이",
+                    "probability": 0.9994761943817139
+                  },
+                  {
+                    "start_s": 2.3,
+                    "end_s": 2.8,
+                    "word": " 길가에",
+                    "probability": 0.9997561971346537
+                  },
+                  {
+                    "start_s": 2.8,
+                    "end_s": 3.26,
+                    "word": " 떨어져",
+                    "probability": 0.9999083876609802
+                  },
+                  {
+                    "start_s": 3.26,
+                    "end_s": 3.82,
+                    "word": " 있었습니다.",
+                    "probability": 0.999885082244873
+                  }
+                ]
+              },
+              {
+                "start_s": 5.04,
+                "end_s": 7.7,
+                "text": " 오래된 책을 읽는 아이가 창가에 앉아 있었습니다.",
+                "avg_logprob": -0.09274090306153374,
+                "words": [
+                  {
+                    "start_s": 4.78,
+                    "end_s": 5.32,
+                    "word": " 오래된",
+                    "probability": 0.9994303981463114
+                  },
+                  {
+                    "start_s": 5.32,
+                    "end_s": 5.66,
+                    "word": " 책을",
+                    "probability": 0.9997484385967255
+                  },
+                  {
+                    "start_s": 5.66,
+                    "end_s": 5.9,
+                    "word": " 읽는",
+                    "probability": 0.9996908903121948
+                  },
+                  {
+                    "start_s": 5.9,
+                    "end_s": 6.22,
+                    "word": " 아이가",
+                    "probability": 0.9991928339004517
+                  },
+                  {
+                    "start_s": 6.22,
+                    "end_s": 6.8,
+                    "word": " 창가에",
+                    "probability": 0.9973859786987305
+                  },
+                  {
+                    "start_s": 6.8,
+                    "end_s": 7.16,
+                    "word": " 앉아",
+                    "probability": 0.9998025298118591
+                  },
+                  {
+                    "start_s": 7.16,
+                    "end_s": 7.7,
+                    "word": " 있었습니다.",
+                    "probability": 0.9813490509986877
+                  }
+                ]
+              },
+              {
+                "start_s": 8.3,
+                "end_s": 10.4,
+                "text": " 그 아이는 문득 생각했습니다.",
+                "avg_logprob": -0.09274090306153374,
+                "words": [
+                  {
+                    "start_s": 8.3,
+                    "end_s": 8.92,
+                    "word": " 그",
+                    "probability": 0.9995217323303223
+                  },
+                  {
+                    "start_s": 8.92,
+                    "end_s": 9.34,
+                    "word": " 아이는",
+                    "probability": 0.9993424713611603
+                  },
+                  {
+                    "start_s": 9.34,
+                    "end_s": 9.8,
+                    "word": " 문득",
+                    "probability": 0.9997956355412801
+                  },
+                  {
+                    "start_s": 9.8,
+                    "end_s": 10.4,
+                    "word": " 생각했습니다.",
+                    "probability": 0.9995233118534088
+                  }
+                ]
+              },
+              {
+                "start_s": 11.8,
+                "end_s": 14.76,
+                "text": " 우리는 어떤 순간을 오래 기억하게 될까요?",
+                "avg_logprob": -0.09274090306153374,
+                "words": [
+                  {
+                    "start_s": 11.46,
+                    "end_s": 12.0,
+                    "word": " 우리는",
+                    "probability": 0.9667966961860657
+                  },
+                  {
+                    "start_s": 12.0,
+                    "end_s": 12.74,
+                    "word": " 어떤",
+                    "probability": 0.9992196559906006
+                  },
+                  {
+                    "start_s": 12.74,
+                    "end_s": 13.4,
+                    "word": " 순간을",
+                    "probability": 0.9999249577522278
+                  },
+                  {
+                    "start_s": 13.4,
+                    "end_s": 13.64,
+                    "word": " 오래",
+                    "probability": 0.9974316954612732
+                  },
+                  {
+                    "start_s": 13.64,
+                    "end_s": 14.28,
+                    "word": " 기억하게",
+                    "probability": 0.9996456503868103
+                  },
+                  {
+                    "start_s": 14.28,
+                    "end_s": 14.76,
+                    "word": " 될까요?",
+                    "probability": 0.9998802542686462
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "samples": {
+    "A_BASE": {
+      "sha256": "e203364435fb656ffbf2a79bb29d30b184a7dbfb1eb9431c9ec54d3e0e5c42ba",
+      "duration_s": 15.2,
+      "peak": 0.6523405313491821,
+      "rms_dbfs": -17.412253733947708,
+      "praat_f0_median_hz": 214.2452944687684,
+      "praat_f0_p10_hz": 155.84247680766788,
+      "praat_f0_p90_hz": 291.4919586943268,
+      "hnr_median_db": 19.092715717939573,
+      "ltas_band_energy_fraction": [
+        {
+          "hz": [
+            0,
+            500
+          ],
+          "fraction": 0.8881061809640342
+        },
+        {
+          "hz": [
+            500,
+            1000
+          ],
+          "fraction": 0.09789276197659226
+        },
+        {
+          "hz": [
+            1000,
+            2000
+          ],
+          "fraction": 0.007087081103522799
+        },
+        {
+          "hz": [
+            2000,
+            4000
+          ],
+          "fraction": 0.004123838809657361
+        },
+        {
+          "hz": [
+            4000,
+            8000
+          ],
+          "fraction": 0.002043455456332021
+        },
+        {
+          "hz": [
+            8000,
+            12000
+          ],
+          "fraction": 0.000746681685078277
+        }
+      ],
+      "dual_profiles": [
+        {
+          "file": "A_BASE.wav",
+          "sha256": "e203364435fb656ffbf2a79bb29d30b184a7dbfb1eb9431c9ec54d3e0e5c42ba",
+          "start_s": 0,
+          "end_s": 15.2,
+          "duration_s": 15.2,
+          "peak": 0.652341,
+          "clip_samples": 0,
+          "status": "measured",
+          "voiced_frames": 732,
+          "median_hz": 218.84,
+          "mean_hz": 226.01,
+          "p10_hz": 165.02,
+          "p90_hz": 292.72,
+          "spread_st": 9.923,
+          "voiced_fraction": 0.483,
+          "upper_hz": 249.97,
+          "lower_hz": 132.41,
+          "median_offset_st": 2.421,
+          "high_pct": 33.74,
+          "low_pct": 0.68,
+          "high_intervals": [
+            {
+              "start_s": 1.567,
+              "end_s": 2.147,
+              "flagged_voiced_s": 0.42
+            },
+            {
+              "start_s": 2.688,
+              "end_s": 3.017,
+              "flagged_voiced_s": 0.28
+            },
+            {
+              "start_s": 4.867,
+              "end_s": 5.377,
+              "flagged_voiced_s": 0.38
+            },
+            {
+              "start_s": 6.308,
+              "end_s": 6.617,
+              "flagged_voiced_s": 0.3
+            },
+            {
+              "start_s": 9.547,
+              "end_s": 10.098,
+              "flagged_voiced_s": 0.33
+            },
+            {
+              "start_s": 11.797,
+              "end_s": 11.947,
+              "flagged_voiced_s": 0.15
+            },
+            {
+              "start_s": 12.207,
+              "end_s": 12.787,
+              "flagged_voiced_s": 0.4
+            }
+          ],
+          "low_intervals": [],
+          "jump_pct": 11.06,
+          "pitch_review": true
+        },
+        {
+          "file": "A_BASE.wav",
+          "sha256": "e203364435fb656ffbf2a79bb29d30b184a7dbfb1eb9431c9ec54d3e0e5c42ba",
+          "start_s": 0,
+          "end_s": 15.2,
+          "duration_s": 15.2,
+          "peak": 0.652341,
+          "clip_samples": 0,
+          "status": "measured",
+          "voiced_frames": 732,
+          "median_hz": 218.84,
+          "mean_hz": 226.01,
+          "p10_hz": 165.02,
+          "p90_hz": 292.72,
+          "spread_st": 9.923,
+          "voiced_fraction": 0.483,
+          "upper_hz": 257.46,
+          "lower_hz": 138.24,
+          "median_offset_st": 2.857,
+          "high_pct": 30.46,
+          "low_pct": 2.6,
+          "high_intervals": [
+            {
+              "start_s": 1.587,
+              "end_s": 2.147,
+              "flagged_voiced_s": 0.37
+            },
+            {
+              "start_s": 2.688,
+              "end_s": 3.007,
+              "flagged_voiced_s": 0.27
+            },
+            {
+              "start_s": 4.957,
+              "end_s": 5.377,
+              "flagged_voiced_s": 0.32
+            },
+            {
+              "start_s": 6.308,
+              "end_s": 6.617,
+              "flagged_voiced_s": 0.3
+            },
+            {
+              "start_s": 9.547,
+              "end_s": 10.098,
+              "flagged_voiced_s": 0.33
+            },
+            {
+              "start_s": 11.807,
+              "end_s": 11.938,
+              "flagged_voiced_s": 0.13
+            },
+            {
+              "start_s": 12.207,
+              "end_s": 12.787,
+              "flagged_voiced_s": 0.39
+            }
+          ],
+          "low_intervals": [],
+          "jump_pct": 11.06,
+          "pitch_review": true
+        }
+      ],
+      "note": "F0/HNR/spectral proxy only; not speaker identity or perceived naturalness",
+      "elapsed_s": 65.47397501200001,
+      "listen16_sha256": "3d23a3f600c766d4e46e38092c463793c48d46c458b335c7d92cb51b581b1aa6"
+    },
+    "B_PHON_PROSODY": {
+      "sha256": "f23d990fdf5270d1fbe4752a072021f9867e7ea3157289620a26fb4abb8b3955",
+      "duration_s": 15.92,
+      "peak": 0.6728758811950684,
+      "rms_dbfs": -17.450639295517895,
+      "praat_f0_median_hz": 209.86202905001505,
+      "praat_f0_p10_hz": 149.3891416489191,
+      "praat_f0_p90_hz": 287.5305242263806,
+      "hnr_median_db": 18.58723847669944,
+      "ltas_band_energy_fraction": [
+        {
+          "hz": [
+            0,
+            500
+          ],
+          "fraction": 0.8908293562144404
+        },
+        {
+          "hz": [
+            500,
+            1000
+          ],
+          "fraction": 0.09542150742140318
+        },
+        {
+          "hz": [
+            1000,
+            2000
+          ],
+          "fraction": 0.007441831895600569
+        },
+        {
+          "hz": [
+            2000,
+            4000
+          ],
+          "fraction": 0.003575452820251443
+        },
+        {
+          "hz": [
+            4000,
+            8000
+          ],
+          "fraction": 0.0019633605398713793
+        },
+        {
+          "hz": [
+            8000,
+            12000
+          ],
+          "fraction": 0.0007684911040831476
+        }
+      ],
+      "dual_profiles": [
+        {
+          "file": "B_PHON_PROSODY.wav",
+          "sha256": "f23d990fdf5270d1fbe4752a072021f9867e7ea3157289620a26fb4abb8b3955",
+          "start_s": 0,
+          "end_s": 15.92,
+          "duration_s": 15.92,
+          "peak": 0.672876,
+          "clip_samples": 0,
+          "status": "measured",
+          "voiced_frames": 746,
+          "median_hz": 216.57,
+          "mean_hz": 220.19,
+          "p10_hz": 162.8,
+          "p90_hz": 288.96,
+          "spread_st": 9.933,
+          "voiced_fraction": 0.47,
+          "upper_hz": 249.97,
+          "lower_hz": 132.41,
+          "median_offset_st": 2.24,
+          "high_pct": 26.41,
+          "low_pct": 1.21,
+          "high_intervals": [
+            {
+              "start_s": 2.908,
+              "end_s": 3.347,
+              "flagged_voiced_s": 0.31
+            },
+            {
+              "start_s": 5.277,
+              "end_s": 5.697,
+              "flagged_voiced_s": 0.34
+            },
+            {
+              "start_s": 6.577,
+              "end_s": 6.877,
+              "flagged_voiced_s": 0.3
+            },
+            {
+              "start_s": 9.768,
+              "end_s": 10.328,
+              "flagged_voiced_s": 0.37
+            },
+            {
+              "start_s": 12.857,
+              "end_s": 13.188,
+              "flagged_voiced_s": 0.28
+            }
+          ],
+          "low_intervals": [],
+          "jump_pct": 9.41,
+          "pitch_review": true
+        },
+        {
+          "file": "B_PHON_PROSODY.wav",
+          "sha256": "f23d990fdf5270d1fbe4752a072021f9867e7ea3157289620a26fb4abb8b3955",
+          "start_s": 0,
+          "end_s": 15.92,
+          "duration_s": 15.92,
+          "peak": 0.672876,
+          "clip_samples": 0,
+          "status": "measured",
+          "voiced_frames": 746,
+          "median_hz": 216.57,
+          "mean_hz": 220.19,
+          "p10_hz": 162.8,
+          "p90_hz": 288.96,
+          "spread_st": 9.933,
+          "voiced_fraction": 0.47,
+          "upper_hz": 257.46,
+          "lower_hz": 138.24,
+          "median_offset_st": 2.676,
+          "high_pct": 23.19,
+          "low_pct": 3.62,
+          "high_intervals": [
+            {
+              "start_s": 2.987,
+              "end_s": 3.337,
+              "flagged_voiced_s": 0.29
+            },
+            {
+              "start_s": 5.277,
+              "end_s": 5.688,
+              "flagged_voiced_s": 0.31
+            },
+            {
+              "start_s": 6.577,
+              "end_s": 6.877,
+              "flagged_voiced_s": 0.3
+            },
+            {
+              "start_s": 9.768,
+              "end_s": 10.328,
+              "flagged_voiced_s": 0.36
+            },
+            {
+              "start_s": 12.857,
+              "end_s": 13.178,
+              "flagged_voiced_s": 0.27
+            }
+          ],
+          "low_intervals": [],
+          "jump_pct": 9.41,
+          "pitch_review": true
+        }
+      ],
+      "note": "F0/HNR/spectral proxy only; not speaker identity or perceived naturalness",
+      "elapsed_s": 66.407277222,
+      "listen16_sha256": "258bc8af92c5e418e1d23b3cd4443679e903a8382f2760942c7414d27433c4c8"
+    }
+  },
+  "asr": {
+    "whisper_small": {
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "weights_verified": true,
+      "control": {
+        "transcript": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요",
+        "chars": 22,
+        "errors": 0,
+        "cer": 0.0,
+        "segments": [
+          {
+            "start_s": 0.0,
+            "end_s": 4.16,
+            "text": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요",
+            "avg_logprob": -0.3158195114135742,
+            "words": [
+              {
+                "start_s": 0.0,
+                "end_s": 0.54,
+                "word": " 곁에",
+                "probability": 0.7313981105883917
+              },
+              {
+                "start_s": 0.54,
+                "end_s": 0.72,
+                "word": " 있는",
+                "probability": 0.9761260747909546
+              },
+              {
+                "start_s": 0.72,
+                "end_s": 1.24,
+                "word": " 사람의",
+                "probability": 0.9879975914955139
+              },
+              {
+                "start_s": 1.24,
+                "end_s": 1.86,
+                "word": " 따뜻한",
+                "probability": 0.990608423948288
+              },
+              {
+                "start_s": 1.86,
+                "end_s": 2.12,
+                "word": " 말,",
+                "probability": 0.99803227186203
+              },
+              {
+                "start_s": 2.46,
+                "end_s": 3.06,
+                "word": " 한마디도",
+                "probability": 0.947563037276268
+              },
+              {
+                "start_s": 3.06,
+                "end_s": 3.42,
+                "word": " 잊고",
+                "probability": 0.8215916057427725
+              },
+              {
+                "start_s": 3.42,
+                "end_s": 4.16,
+                "word": " 살아가지요",
+                "probability": 0.81929878393809
+              }
+            ]
+          }
+        ]
+      },
+      "results": {
+        "A_BASE": {
+          "transcript": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.  오래된 책을 읽는 아이가 창가에 앉아 있었습니다.  그 아이는 문득 생각했습니다.  우리는 어떤 순간을 오래 기억하게 될까요?",
+          "chars": 70,
+          "errors": 0,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 3.66,
+              "text": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.",
+              "avg_logprob": -0.12425257099999322,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.62,
+                  "word": " 비가",
+                  "probability": 0.9670584201812744
+                },
+                {
+                  "start_s": 0.62,
+                  "end_s": 0.9,
+                  "word": " 그친",
+                  "probability": 0.9732072651386261
+                },
+                {
+                  "start_s": 0.9,
+                  "end_s": 1.1,
+                  "word": " 뒤",
+                  "probability": 0.9784624576568604
+                },
+                {
+                  "start_s": 1.1,
+                  "end_s": 1.56,
+                  "word": " 작은",
+                  "probability": 0.9552375674247742
+                },
+                {
+                  "start_s": 1.56,
+                  "end_s": 2.1,
+                  "word": " 꽃잎이",
+                  "probability": 0.974819615483284
+                },
+                {
+                  "start_s": 2.1,
+                  "end_s": 2.6,
+                  "word": " 길가에",
+                  "probability": 0.9345711469650269
+                },
+                {
+                  "start_s": 2.6,
+                  "end_s": 3.02,
+                  "word": " 떨어져",
+                  "probability": 0.9958755075931549
+                },
+                {
+                  "start_s": 3.02,
+                  "end_s": 3.66,
+                  "word": " 있었습니다.",
+                  "probability": 0.9957371652126312
+                }
+              ]
+            },
+            {
+              "start_s": 4.64,
+              "end_s": 7.56,
+              "text": " 오래된 책을 읽는 아이가 창가에 앉아 있었습니다.",
+              "avg_logprob": -0.12425257099999322,
+              "words": [
+                {
+                  "start_s": 4.64,
+                  "end_s": 5.08,
+                  "word": " 오래된",
+                  "probability": 0.9861982862154642
+                },
+                {
+                  "start_s": 5.08,
+                  "end_s": 5.4,
+                  "word": " 책을",
+                  "probability": 0.9986577928066254
+                },
+                {
+                  "start_s": 5.4,
+                  "end_s": 5.68,
+                  "word": " 읽는",
+                  "probability": 0.9976368248462677
+                },
+                {
+                  "start_s": 5.68,
+                  "end_s": 6.02,
+                  "word": " 아이가",
+                  "probability": 0.9410950541496277
+                },
+                {
+                  "start_s": 6.02,
+                  "end_s": 6.64,
+                  "word": " 창가에",
+                  "probability": 0.9038872520128886
+                },
+                {
+                  "start_s": 6.64,
+                  "end_s": 6.98,
+                  "word": " 앉아",
+                  "probability": 0.9985261857509613
+                },
+                {
+                  "start_s": 6.98,
+                  "end_s": 7.56,
+                  "word": " 있었습니다.",
+                  "probability": 0.9868764877319336
+                }
+              ]
+            },
+            {
+              "start_s": 8.68,
+              "end_s": 10.22,
+              "text": " 그 아이는 문득 생각했습니다.",
+              "avg_logprob": -0.12425257099999322,
+              "words": [
+                {
+                  "start_s": 8.68,
+                  "end_s": 8.76,
+                  "word": " 그",
+                  "probability": 0.9953719973564148
+                },
+                {
+                  "start_s": 8.76,
+                  "end_s": 9.18,
+                  "word": " 아이는",
+                  "probability": 0.9553722739219666
+                },
+                {
+                  "start_s": 9.18,
+                  "end_s": 9.62,
+                  "word": " 문득",
+                  "probability": 0.9497873187065125
+                },
+                {
+                  "start_s": 9.62,
+                  "end_s": 10.22,
+                  "word": " 생각했습니다.",
+                  "probability": 0.9860591292381287
+                }
+              ]
+            },
+            {
+              "start_s": 11.54,
+              "end_s": 14.04,
+              "text": " 우리는 어떤 순간을 오래 기억하게 될까요?",
+              "avg_logprob": -0.12425257099999322,
+              "words": [
+                {
+                  "start_s": 11.54,
+                  "end_s": 11.8,
+                  "word": " 우리는",
+                  "probability": 0.9360599517822266
+                },
+                {
+                  "start_s": 11.8,
+                  "end_s": 12.22,
+                  "word": " 어떤",
+                  "probability": 0.9964432120323181
+                },
+                {
+                  "start_s": 12.22,
+                  "end_s": 12.8,
+                  "word": " 순간을",
+                  "probability": 0.9770830273628235
+                },
+                {
+                  "start_s": 12.8,
+                  "end_s": 13.02,
+                  "word": " 오래",
+                  "probability": 0.9915603995323181
+                },
+                {
+                  "start_s": 13.02,
+                  "end_s": 13.64,
+                  "word": " 기억하게",
+                  "probability": 0.9972006380558014
+                },
+                {
+                  "start_s": 13.64,
+                  "end_s": 14.04,
+                  "word": " 될까요?",
+                  "probability": 0.9876645803451538
+                }
+              ]
+            }
+          ]
+        },
+        "B_PHON_PROSODY": {
+          "transcript": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.  오래된 책을 읽는 아이가 창가에 앉아 있었습니다.  그 아이는 문득 생각했습니다.  우리는 어떤 순간을 오래 기억하게 될까요?",
+          "chars": 70,
+          "errors": 0,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 3.98,
+              "text": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.",
+              "avg_logprob": -0.228956919813913,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.62,
+                  "word": " 비가",
+                  "probability": 0.9595495164394379
+                },
+                {
+                  "start_s": 0.62,
+                  "end_s": 0.94,
+                  "word": " 그친",
+                  "probability": 0.974355936050415
+                },
+                {
+                  "start_s": 0.94,
+                  "end_s": 1.16,
+                  "word": " 뒤",
+                  "probability": 0.9586461186408997
+                },
+                {
+                  "start_s": 1.16,
+                  "end_s": 1.8,
+                  "word": " 작은",
+                  "probability": 0.9182111620903015
+                },
+                {
+                  "start_s": 1.8,
+                  "end_s": 2.34,
+                  "word": " 꽃잎이",
+                  "probability": 0.8791177421808243
+                },
+                {
+                  "start_s": 2.34,
+                  "end_s": 2.9,
+                  "word": " 길가에",
+                  "probability": 0.9296350876490275
+                },
+                {
+                  "start_s": 2.9,
+                  "end_s": 3.32,
+                  "word": " 떨어져",
+                  "probability": 0.9946180284023285
+                },
+                {
+                  "start_s": 3.32,
+                  "end_s": 3.98,
+                  "word": " 있었습니다.",
+                  "probability": 0.9954255819320679
+                }
+              ]
+            },
+            {
+              "start_s": 4.92,
+              "end_s": 7.8,
+              "text": " 오래된 책을 읽는 아이가 창가에 앉아 있었습니다.",
+              "avg_logprob": -0.228956919813913,
+              "words": [
+                {
+                  "start_s": 4.92,
+                  "end_s": 5.4,
+                  "word": " 오래된",
+                  "probability": 0.9863938093185425
+                },
+                {
+                  "start_s": 5.4,
+                  "end_s": 5.7,
+                  "word": " 책을",
+                  "probability": 0.9981773495674133
+                },
+                {
+                  "start_s": 5.7,
+                  "end_s": 5.98,
+                  "word": " 읽는",
+                  "probability": 0.9975614547729492
+                },
+                {
+                  "start_s": 5.98,
+                  "end_s": 6.28,
+                  "word": " 아이가",
+                  "probability": 0.94621941447258
+                },
+                {
+                  "start_s": 6.28,
+                  "end_s": 6.9,
+                  "word": " 창가에",
+                  "probability": 0.9408546686172485
+                },
+                {
+                  "start_s": 6.9,
+                  "end_s": 7.24,
+                  "word": " 앉아",
+                  "probability": 0.998609185218811
+                },
+                {
+                  "start_s": 7.24,
+                  "end_s": 7.8,
+                  "word": " 있었습니다.",
+                  "probability": 0.9835942983627319
+                }
+              ]
+            },
+            {
+              "start_s": 8.9,
+              "end_s": 10.5,
+              "text": " 그 아이는 문득 생각했습니다.",
+              "avg_logprob": -0.228956919813913,
+              "words": [
+                {
+                  "start_s": 8.9,
+                  "end_s": 9.0,
+                  "word": " 그",
+                  "probability": 0.9941173791885376
+                },
+                {
+                  "start_s": 9.0,
+                  "end_s": 9.42,
+                  "word": " 아이는",
+                  "probability": 0.967233270406723
+                },
+                {
+                  "start_s": 9.42,
+                  "end_s": 9.86,
+                  "word": " 문득",
+                  "probability": 0.9846264918645223
+                },
+                {
+                  "start_s": 9.86,
+                  "end_s": 10.5,
+                  "word": " 생각했습니다.",
+                  "probability": 0.9920941591262817
+                }
+              ]
+            },
+            {
+              "start_s": 11.74,
+              "end_s": 14.78,
+              "text": " 우리는 어떤 순간을 오래 기억하게 될까요?",
+              "avg_logprob": -0.228956919813913,
+              "words": [
+                {
+                  "start_s": 11.74,
+                  "end_s": 12.08,
+                  "word": " 우리는",
+                  "probability": 0.8527125120162964
+                },
+                {
+                  "start_s": 12.08,
+                  "end_s": 12.86,
+                  "word": " 어떤",
+                  "probability": 0.9436681866645813
+                },
+                {
+                  "start_s": 12.86,
+                  "end_s": 13.46,
+                  "word": " 순간을",
+                  "probability": 0.9780297577381134
+                },
+                {
+                  "start_s": 13.46,
+                  "end_s": 13.72,
+                  "word": " 오래",
+                  "probability": 0.986663818359375
+                },
+                {
+                  "start_s": 13.72,
+                  "end_s": 14.38,
+                  "word": " 기억하게",
+                  "probability": 0.9974044859409332
+                },
+                {
+                  "start_s": 14.38,
+                  "end_s": 14.78,
+                  "word": " 될까요?",
+                  "probability": 0.9871126711368561
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "whisper_large_v3": {
+      "revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+      "weights_verified": true,
+      "control": {
+        "transcript": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+        "chars": 22,
+        "errors": 0,
+        "cer": 0.0,
+        "segments": [
+          {
+            "start_s": 0.0,
+            "end_s": 4.04,
+            "text": " 곁에 있는 사람의 따뜻한 말, 한마디도 잊고 살아가지요.",
+            "avg_logprob": -0.06282978619520481,
+            "words": [
+              {
+                "start_s": 0.0,
+                "end_s": 0.5,
+                "word": " 곁에",
+                "probability": 0.9982864658037821
+              },
+              {
+                "start_s": 0.5,
+                "end_s": 0.64,
+                "word": " 있는",
+                "probability": 0.9999215602874756
+              },
+              {
+                "start_s": 0.64,
+                "end_s": 1.16,
+                "word": " 사람의",
+                "probability": 0.9996705651283264
+              },
+              {
+                "start_s": 1.16,
+                "end_s": 1.76,
+                "word": " 따뜻한",
+                "probability": 0.9975998103618622
+              },
+              {
+                "start_s": 1.76,
+                "end_s": 2.06,
+                "word": " 말,",
+                "probability": 0.9992915391921997
+              },
+              {
+                "start_s": 2.16,
+                "end_s": 2.96,
+                "word": " 한마디도",
+                "probability": 0.9477383643388748
+              },
+              {
+                "start_s": 2.96,
+                "end_s": 3.32,
+                "word": " 잊고",
+                "probability": 0.9912594556808472
+              },
+              {
+                "start_s": 3.32,
+                "end_s": 4.04,
+                "word": " 살아가지요.",
+                "probability": 0.9867203831672668
+              }
+            ]
+          }
+        ]
+      },
+      "results": {
+        "A_BASE": {
+          "transcript": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.  오래된 책을 읽는 아이가 창가에 앉아 있었습니다.  그 아이는 문득 생각했습니다.  우리는 어떤 순간을 오래 기억하게 될까요?",
+          "chars": 70,
+          "errors": 0,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 3.48,
+              "text": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.",
+              "avg_logprob": -0.09699966699358016,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.54,
+                  "word": " 비가",
+                  "probability": 0.9788948893547058
+                },
+                {
+                  "start_s": 0.54,
+                  "end_s": 0.8,
+                  "word": " 그친",
+                  "probability": 0.9996545612812042
+                },
+                {
+                  "start_s": 0.8,
+                  "end_s": 1.02,
+                  "word": " 뒤",
+                  "probability": 0.9990988969802856
+                },
+                {
+                  "start_s": 1.02,
+                  "end_s": 1.5,
+                  "word": " 작은",
+                  "probability": 0.9785684943199158
+                },
+                {
+                  "start_s": 1.5,
+                  "end_s": 2.06,
+                  "word": " 꽃잎이",
+                  "probability": 0.999674528837204
+                },
+                {
+                  "start_s": 2.06,
+                  "end_s": 2.5,
+                  "word": " 길가에",
+                  "probability": 0.9997046192487081
+                },
+                {
+                  "start_s": 2.5,
+                  "end_s": 2.96,
+                  "word": " 떨어져",
+                  "probability": 0.9998320639133453
+                },
+                {
+                  "start_s": 2.96,
+                  "end_s": 3.48,
+                  "word": " 있었습니다.",
+                  "probability": 0.9997124373912811
+                }
+              ]
+            },
+            {
+              "start_s": 4.72,
+              "end_s": 7.44,
+              "text": " 오래된 책을 읽는 아이가 창가에 앉아 있었습니다.",
+              "avg_logprob": -0.09699966699358016,
+              "words": [
+                {
+                  "start_s": 4.54,
+                  "end_s": 5.0,
+                  "word": " 오래된",
+                  "probability": 0.9994944135348002
+                },
+                {
+                  "start_s": 5.0,
+                  "end_s": 5.34,
+                  "word": " 책을",
+                  "probability": 0.9998435080051422
+                },
+                {
+                  "start_s": 5.34,
+                  "end_s": 5.62,
+                  "word": " 읽는",
+                  "probability": 0.9997438490390778
+                },
+                {
+                  "start_s": 5.62,
+                  "end_s": 5.94,
+                  "word": " 아이가",
+                  "probability": 0.9992464780807495
+                },
+                {
+                  "start_s": 5.94,
+                  "end_s": 6.54,
+                  "word": " 창가에",
+                  "probability": 0.9979716738065084
+                },
+                {
+                  "start_s": 6.54,
+                  "end_s": 6.92,
+                  "word": " 앉아",
+                  "probability": 0.9998277127742767
+                },
+                {
+                  "start_s": 6.92,
+                  "end_s": 7.44,
+                  "word": " 있었습니다.",
+                  "probability": 0.9474759697914124
+                }
+              ]
+            },
+            {
+              "start_s": 7.76,
+              "end_s": 10.12,
+              "text": " 그 아이는 문득 생각했습니다.",
+              "avg_logprob": -0.09699966699358016,
+              "words": [
+                {
+                  "start_s": 7.76,
+                  "end_s": 8.68,
+                  "word": " 그",
+                  "probability": 0.9994634985923767
+                },
+                {
+                  "start_s": 8.68,
+                  "end_s": 9.12,
+                  "word": " 아이는",
+                  "probability": 0.9994609355926514
+                },
+                {
+                  "start_s": 9.12,
+                  "end_s": 9.58,
+                  "word": " 문득",
+                  "probability": 0.9997600317001343
+                },
+                {
+                  "start_s": 9.58,
+                  "end_s": 10.12,
+                  "word": " 생각했습니다.",
+                  "probability": 0.9995992183685303
+                }
+              ]
+            },
+            {
+              "start_s": 11.56,
+              "end_s": 14.02,
+              "text": " 우리는 어떤 순간을 오래 기억하게 될까요?",
+              "avg_logprob": -0.09699966699358016,
+              "words": [
+                {
+                  "start_s": 11.260000000000002,
+                  "end_s": 11.72,
+                  "word": " 우리는",
+                  "probability": 0.9834169745445251
+                },
+                {
+                  "start_s": 11.72,
+                  "end_s": 12.1,
+                  "word": " 어떤",
+                  "probability": 0.9995988011360168
+                },
+                {
+                  "start_s": 12.1,
+                  "end_s": 12.76,
+                  "word": " 순간을",
+                  "probability": 0.9998961687088013
+                },
+                {
+                  "start_s": 12.76,
+                  "end_s": 12.94,
+                  "word": " 오래",
+                  "probability": 0.9971297383308411
+                },
+                {
+                  "start_s": 12.94,
+                  "end_s": 13.54,
+                  "word": " 기억하게",
+                  "probability": 0.9997929036617279
+                },
+                {
+                  "start_s": 13.54,
+                  "end_s": 14.02,
+                  "word": " 될까요?",
+                  "probability": 0.999872624874115
+                }
+              ]
+            }
+          ]
+        },
+        "B_PHON_PROSODY": {
+          "transcript": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.  오래된 책을 읽는 아이가 창가에 앉아 있었습니다.  그 아이는 문득 생각했습니다.  우리는 어떤 순간을 오래 기억하게 될까요?",
+          "chars": 70,
+          "errors": 0,
+          "cer": 0.0,
+          "segments": [
+            {
+              "start_s": 0.0,
+              "end_s": 3.82,
+              "text": " 비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.",
+              "avg_logprob": -0.09274090306153374,
+              "words": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 0.56,
+                  "word": " 비가",
+                  "probability": 0.9917357265949249
+                },
+                {
+                  "start_s": 0.56,
+                  "end_s": 0.84,
+                  "word": " 그친",
+                  "probability": 0.9996091425418854
+                },
+                {
+                  "start_s": 0.84,
+                  "end_s": 1.08,
+                  "word": " 뒤",
+                  "probability": 0.9988000392913818
+                },
+                {
+                  "start_s": 1.08,
+                  "end_s": 1.7,
+                  "word": " 작은",
+                  "probability": 0.8719207048416138
+                },
+                {
+                  "start_s": 1.7,
+                  "end_s": 2.3,
+                  "word": " 꽃잎이",
+                  "probability": 0.9994761943817139
+                },
+                {
+                  "start_s": 2.3,
+                  "end_s": 2.8,
+                  "word": " 길가에",
+                  "probability": 0.9997561971346537
+                },
+                {
+                  "start_s": 2.8,
+                  "end_s": 3.26,
+                  "word": " 떨어져",
+                  "probability": 0.9999083876609802
+                },
+                {
+                  "start_s": 3.26,
+                  "end_s": 3.82,
+                  "word": " 있었습니다.",
+                  "probability": 0.999885082244873
+                }
+              ]
+            },
+            {
+              "start_s": 5.04,
+              "end_s": 7.7,
+              "text": " 오래된 책을 읽는 아이가 창가에 앉아 있었습니다.",
+              "avg_logprob": -0.09274090306153374,
+              "words": [
+                {
+                  "start_s": 4.78,
+                  "end_s": 5.32,
+                  "word": " 오래된",
+                  "probability": 0.9994303981463114
+                },
+                {
+                  "start_s": 5.32,
+                  "end_s": 5.66,
+                  "word": " 책을",
+                  "probability": 0.9997484385967255
+                },
+                {
+                  "start_s": 5.66,
+                  "end_s": 5.9,
+                  "word": " 읽는",
+                  "probability": 0.9996908903121948
+                },
+                {
+                  "start_s": 5.9,
+                  "end_s": 6.22,
+                  "word": " 아이가",
+                  "probability": 0.9991928339004517
+                },
+                {
+                  "start_s": 6.22,
+                  "end_s": 6.8,
+                  "word": " 창가에",
+                  "probability": 0.9973859786987305
+                },
+                {
+                  "start_s": 6.8,
+                  "end_s": 7.16,
+                  "word": " 앉아",
+                  "probability": 0.9998025298118591
+                },
+                {
+                  "start_s": 7.16,
+                  "end_s": 7.7,
+                  "word": " 있었습니다.",
+                  "probability": 0.9813490509986877
+                }
+              ]
+            },
+            {
+              "start_s": 8.3,
+              "end_s": 10.4,
+              "text": " 그 아이는 문득 생각했습니다.",
+              "avg_logprob": -0.09274090306153374,
+              "words": [
+                {
+                  "start_s": 8.3,
+                  "end_s": 8.92,
+                  "word": " 그",
+                  "probability": 0.9995217323303223
+                },
+                {
+                  "start_s": 8.92,
+                  "end_s": 9.34,
+                  "word": " 아이는",
+                  "probability": 0.9993424713611603
+                },
+                {
+                  "start_s": 9.34,
+                  "end_s": 9.8,
+                  "word": " 문득",
+                  "probability": 0.9997956355412801
+                },
+                {
+                  "start_s": 9.8,
+                  "end_s": 10.4,
+                  "word": " 생각했습니다.",
+                  "probability": 0.9995233118534088
+                }
+              ]
+            },
+            {
+              "start_s": 11.8,
+              "end_s": 14.76,
+              "text": " 우리는 어떤 순간을 오래 기억하게 될까요?",
+              "avg_logprob": -0.09274090306153374,
+              "words": [
+                {
+                  "start_s": 11.46,
+                  "end_s": 12.0,
+                  "word": " 우리는",
+                  "probability": 0.9667966961860657
+                },
+                {
+                  "start_s": 12.0,
+                  "end_s": 12.74,
+                  "word": " 어떤",
+                  "probability": 0.9992196559906006
+                },
+                {
+                  "start_s": 12.74,
+                  "end_s": 13.4,
+                  "word": " 순간을",
+                  "probability": 0.9999249577522278
+                },
+                {
+                  "start_s": 13.4,
+                  "end_s": 13.64,
+                  "word": " 오래",
+                  "probability": 0.9974316954612732
+                },
+                {
+                  "start_s": 13.64,
+                  "end_s": 14.28,
+                  "word": " 기억하게",
+                  "probability": 0.9996456503868103
+                },
+                {
+                  "start_s": 14.28,
+                  "end_s": 14.76,
+                  "word": " 될까요?",
+                  "probability": 0.9998802542686462
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "sentence_probes": {
+    "A_BASE": {
+      "sentences": [
+        {
+          "sentence_index": 1,
+          "canonical": "비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.",
+          "recognized": " 비가  그친  뒤  작은  꽃잎이  길가에  떨어져  있었습니다.",
+          "start_s": 0.0,
+          "end_s": 3.48,
+          "gap_from_previous_s": 0.0,
+          "voiced_frames": 200,
+          "sentence_median_hz": 219.93501529546597,
+          "sentence_range_st": 8.042637589909264,
+          "ending_token": " 있었습니다.",
+          "ending_probability": 0.9997124373912811,
+          "last_450ms_voiced_frames": 24,
+          "ending_f0_median_hz": 192.04277162355157,
+          "ending_f0_change_st": -5.624018693692889,
+          "status": "measured alignment proxy"
+        },
+        {
+          "sentence_index": 2,
+          "canonical": "오래된 책을 읽는 아이가 창가에 앉아 있었습니다.",
+          "recognized": " 오래된  책을  읽는  아이가  창가에  앉아  있었습니다.",
+          "start_s": 4.54,
+          "end_s": 7.44,
+          "gap_from_previous_s": 1.06,
+          "voiced_frames": 209,
+          "sentence_median_hz": 213.5044088029858,
+          "sentence_range_st": 9.71538408623246,
+          "ending_token": " 있었습니다.",
+          "ending_probability": 0.9474759697914124,
+          "last_450ms_voiced_frames": 25,
+          "ending_f0_median_hz": 193.59370017724655,
+          "ending_f0_change_st": -5.969309111223129,
+          "status": "measured alignment proxy"
+        },
+        {
+          "sentence_index": 3,
+          "canonical": "그 아이는 문득 생각했습니다.",
+          "recognized": " 그  아이는  문득  생각했습니다.",
+          "start_s": 7.76,
+          "end_s": 10.12,
+          "gap_from_previous_s": 0.3199999999999994,
+          "voiced_frames": 109,
+          "sentence_median_hz": 219.34231017482216,
+          "sentence_range_st": 10.73721359992136,
+          "ending_token": " 생각했습니다.",
+          "ending_probability": 0.9995992183685303,
+          "last_450ms_voiced_frames": 24,
+          "ending_f0_median_hz": 311.1352002791324,
+          "ending_f0_change_st": -2.352861992892799,
+          "status": "measured alignment proxy"
+        },
+        {
+          "sentence_index": 4,
+          "canonical": "우리는 어떤 순간을 오래 기억하게 될까요?",
+          "recognized": " 우리는  어떤  순간을  오래  기억하게  될까요?",
+          "start_s": 11.260000000000002,
+          "end_s": 14.02,
+          "gap_from_previous_s": 1.1400000000000023,
+          "voiced_frames": 173,
+          "sentence_median_hz": 234.90727721480704,
+          "sentence_range_st": 9.174951168473141,
+          "ending_token": " 될까요?",
+          "ending_probability": 0.999872624874115,
+          "last_450ms_voiced_frames": 26,
+          "ending_f0_median_hz": 168.90718009338494,
+          "ending_f0_change_st": -6.382666763678129,
+          "status": "measured alignment proxy"
+        }
+      ],
+      "low_level_intervals": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.37
+        },
+        {
+          "start_s": 3.7,
+          "end_s": 4.7
+        },
+        {
+          "start_s": 7.65,
+          "end_s": 8.66
+        },
+        {
+          "start_s": 10.53,
+          "end_s": 11.55
+        },
+        {
+          "start_s": 14.24,
+          "end_s": 15.2
+        }
+      ],
+      "low_level_s": 4.36,
+      "limitation": "ASR alignment and F0, not proof of emotion or actual sentence ending sound"
+    },
+    "B_PHON_PROSODY": {
+      "sentences": [
+        {
+          "sentence_index": 1,
+          "canonical": "비가 그친 뒤 작은 꽃잎이 길가에 떨어져 있었습니다.",
+          "recognized": " 비가  그친  뒤  작은  꽃잎이  길가에  떨어져  있었습니다.",
+          "start_s": 0.0,
+          "end_s": 3.82,
+          "gap_from_previous_s": 0.0,
+          "voiced_frames": 211,
+          "sentence_median_hz": 216.1206832969264,
+          "sentence_range_st": 10.708050260637581,
+          "ending_token": " 있었습니다.",
+          "ending_probability": 0.999885082244873,
+          "last_450ms_voiced_frames": 28,
+          "ending_f0_median_hz": 179.87054571293135,
+          "ending_f0_change_st": -7.199236373220707,
+          "status": "measured alignment proxy"
+        },
+        {
+          "sentence_index": 2,
+          "canonical": "오래된 책을 읽는 아이가 창가에 앉아 있었습니다.",
+          "recognized": " 오래된  책을  읽는  아이가  창가에  앉아  있었습니다.",
+          "start_s": 4.78,
+          "end_s": 7.7,
+          "gap_from_previous_s": 0.9600000000000004,
+          "voiced_frames": 202,
+          "sentence_median_hz": 212.3977583687696,
+          "sentence_range_st": 9.428799383240374,
+          "ending_token": " 있었습니다.",
+          "ending_probability": 0.9813490509986877,
+          "last_450ms_voiced_frames": 26,
+          "ending_f0_median_hz": 194.4662845362551,
+          "ending_f0_change_st": -6.258780662963797,
+          "status": "measured alignment proxy"
+        },
+        {
+          "sentence_index": 3,
+          "canonical": "그 아이는 문득 생각했습니다.",
+          "recognized": " 그  아이는  문득  생각했습니다.",
+          "start_s": 8.3,
+          "end_s": 10.4,
+          "gap_from_previous_s": 0.6000000000000005,
+          "voiced_frames": 112,
+          "sentence_median_hz": 239.33606442883735,
+          "sentence_range_st": 10.0621429995663,
+          "ending_token": " 생각했습니다.",
+          "ending_probability": 0.9995233118534088,
+          "last_450ms_voiced_frames": 27,
+          "ending_f0_median_hz": 305.07373567742695,
+          "ending_f0_change_st": -1.911313541051531,
+          "status": "measured alignment proxy"
+        },
+        {
+          "sentence_index": 4,
+          "canonical": "우리는 어떤 순간을 오래 기억하게 될까요?",
+          "recognized": " 우리는  어떤  순간을  오래  기억하게  될까요?",
+          "start_s": 11.46,
+          "end_s": 14.76,
+          "gap_from_previous_s": 1.0600000000000005,
+          "voiced_frames": 183,
+          "sentence_median_hz": 220.7211109799951,
+          "sentence_range_st": 8.682366876740426,
+          "ending_token": " 될까요?",
+          "ending_probability": 0.9998802542686462,
+          "last_450ms_voiced_frames": 25,
+          "ending_f0_median_hz": 167.2600323731975,
+          "ending_f0_change_st": -5.6557140506374965,
+          "status": "measured alignment proxy"
+        }
+      ],
+      "low_level_intervals": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.37
+        },
+        {
+          "start_s": 1.23,
+          "end_s": 1.58
+        },
+        {
+          "start_s": 4.02,
+          "end_s": 5.03
+        },
+        {
+          "start_s": 7.91,
+          "end_s": 8.91
+        },
+        {
+          "start_s": 10.78,
+          "end_s": 11.79
+        },
+        {
+          "start_s": 12.28,
+          "end_s": 12.65
+        },
+        {
+          "start_s": 14.98,
+          "end_s": 15.92
+        }
+      ],
+      "low_level_s": 5.050000000000001,
+      "limitation": "ASR alignment and F0, not proof of emotion or actual sentence ending sound"
+    }
+  },
+  "decisions": {
+    "A_BASE": {
+      "checks": {
+        "control_exact": true,
+        "dual_asr_exact": true,
+        "duration_10_25s": true,
+        "dual_pitch": false,
+        "no_clip": true,
+        "spread": true,
+        "jump_no_regression": true,
+        "low_no_regression": true
+      },
+      "technical_gate": false,
+      "asr_errors": [
+        0,
+        0
+      ],
+      "target_duration_15_20s": true
+    },
+    "B_PHON_PROSODY": {
+      "checks": {
+        "control_exact": true,
+        "dual_asr_exact": true,
+        "duration_10_25s": true,
+        "dual_pitch": false,
+        "no_clip": true,
+        "spread": true,
+        "jump_no_regression": true,
+        "low_no_regression": true
+      },
+      "technical_gate": false,
+      "asr_errors": [
+        0,
+        0
+      ],
+      "target_duration_15_20s": true
+    },
+    "B_vs_A": {
+      "high_pct_reduction_pp": 7.330000000000002,
+      "eligible_for_listening": false,
+      "identity": "HOLD"
+    }
+  },
+  "human_listening": "HOLD",
+  "voice_identity": "HOLD",
+  "actual_emotion_and_ending_quality": "HOLD",
+  "commercial_rights": "HOLD",
+  "long_form": "HOLD",
+  "durable_weight_storage": "HOLD",
+  "paid_api_used": false,
+  "runtime": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "praat-parselmouth": "0.4.6",
+    "faster-whisper": "1.1.1",
+    "ctranslate2": "4.9.5",
+    "huggingface-hub": "2.8.0"
+  },
+  "protected_unchanged": true,
+  "anchor_acoustics": {
+    "sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+    "duration_s": 4.8,
+    "peak": 0.7071499824523926,
+    "rms_dbfs": -17.914707757879363,
+    "praat_f0_median_hz": 188.73553676461057,
+    "praat_f0_p10_hz": 144.4941766572592,
+    "praat_f0_p90_hz": 222.7231337254839,
+    "hnr_median_db": 19.259778845506684,
+    "ltas_band_energy_fraction": [
+      {
+        "hz": [
+          0,
+          500
+        ],
+        "fraction": 0.9455300332668446
+      },
+      {
+        "hz": [
+          500,
+          1000
+        ],
+        "fraction": 0.045055277456193296
+      },
+      {
+        "hz": [
+          1000,
+          2000
+        ],
+        "fraction": 0.0049214559479967565
+      },
+      {
+        "hz": [
+          2000,
+          4000
+        ],
+        "fraction": 0.0024894440072192373
+      },
+      {
+        "hz": [
+          4000,
+          8000
+        ],
+        "fraction": 0.0011073166067127646
+      },
+      {
+        "hz": [
+          8000,
+          12000
+        ],
+        "fraction": 0.0008964727094746658
+      }
+    ],
+    "dual_profiles": [
+      {
+        "file": "BF16_PHONETIC.wav",
+        "sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+        "start_s": 0,
+        "end_s": 4.8,
+        "duration_s": 4.8,
+        "peak": 0.70715,
+        "clip_samples": 0,
+        "status": "measured",
+        "voiced_frames": 236,
+        "median_hz": 190.28,
+        "mean_hz": 187.36,
+        "p10_hz": 144.39,
+        "p90_hz": 229.22,
+        "spread_st": 8.002,
+        "voiced_fraction": 0.497,
+        "upper_hz": 249.97,
+        "lower_hz": 132.41,
+        "median_offset_st": 0.0,
+        "high_pct": 8.05,
+        "low_pct": 0.0,
+        "high_intervals": [
+          {
+            "start_s": 2.607,
+            "end_s": 2.797,
+            "flagged_voiced_s": 0.19
+          }
+        ],
+        "low_intervals": [],
+        "jump_pct": 0.0,
+        "pitch_review": false
+      },
+      {
+        "file": "BF16_PHONETIC.wav",
+        "sha256": "9c2ef69dd273debe2777c052434d325a745ed25f5431d34f9621ab9ec48781f3",
+        "start_s": 0,
+        "end_s": 4.8,
+        "duration_s": 4.8,
+        "peak": 0.70715,
+        "clip_samples": 0,
+        "status": "measured",
+        "voiced_frames": 236,
+        "median_hz": 190.28,
+        "mean_hz": 187.36,
+        "p10_hz": 144.39,
+        "p90_hz": 229.22,
+        "spread_st": 8.002,
+        "voiced_fraction": 0.497,
+        "upper_hz": 257.46,
+        "lower_hz": 138.24,
+        "median_offset_st": 0.436,
+        "high_pct": 4.66,
+        "low_pct": 0.0,
+        "high_intervals": [],
+        "low_intervals": [],
+        "jump_pct": 0.0,
+        "pitch_review": false
+      }
+    ],
+    "note": "F0/HNR/spectral proxy only; not speaker identity or perceived naturalness"
+  },
+  "decision": "NO_NEW_ADOPTION_RETAIN_SELECTED_ANCHOR_HOLD"
+}
